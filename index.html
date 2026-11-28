@@ -51242,12 +51242,26 @@
             try {
                 if (!Array.isArray(daten)) throw new Error('Die Datei enthält keine Liste.');
                 poolBody().innerHTML = '<p class="vp-info">Importiere …</p>';
-                const vorhanden = new Set((await firestoreDB.collection(POOL_COLL).get()).docs.map(d => d.id));
+                const vorhanden = new Map((await firestoreDB.collection(POOL_COLL).get()).docs.map(d => [d.id, d.data()]));
                 const liste = getHendrikListe();
-                const imCode = new Set(liste ? liste.vokabeln.map(v => v.fremdsprache) : []);
-                const neu = daten.filter(v => v && v.fremdsprache && v.deutsch)
-                    .map(v => ({ ...v, _id: poolDocId(v.fremdsprache) }))
-                    .filter(v => !vorhanden.has(v._id) && !imCode.has(v.fremdsprache));
+                const imCode = new Set(liste ? liste.vokabeln.filter(v => !v._pool).map(v => v.fremdsprache) : []);
+                const gueltig = daten.filter(v => v && v.fremdsprache && v.deutsch)
+                    .map(v => ({ ...v, _id: v.id || poolDocId(v.fremdsprache) }));
+                const neu = gueltig.filter(v => !vorhanden.has(v._id) && !imCode.has(v.fremdsprache));
+                // Schon importierte Pool-Vokabeln aktualisieren (z. B. Verbformen ergänzt); Status bleibt erhalten
+                const geaendert = gueltig.filter(v => {
+                    const d = vorhanden.get(v._id);
+                    return d && !d.eigene && (d.fremdsprache !== v.fremdsprache || d.deutsch !== v.deutsch || (d.beispiel || '') !== (v.beispiel || ''));
+                });
+                for (let i = 0; i < geaendert.length; i += 400) {
+                    const batch = firestoreDB.batch();
+                    geaendert.slice(i, i + 400).forEach(v => batch.update(firestoreDB.collection(POOL_COLL).doc(v._id), {
+                        fremdsprache: v.fremdsprache,
+                        deutsch: v.deutsch,
+                        beispiel: v.beispiel || ''
+                    }));
+                    await batch.commit();
+                }
                 for (let i = 0; i < neu.length; i += 400) {
                     const batch = firestoreDB.batch();
                     neu.slice(i, i + 400).forEach(v => batch.set(firestoreDB.collection(POOL_COLL).doc(v._id), {
@@ -51260,7 +51274,8 @@
                     }));
                     await batch.commit();
                 }
-                showSubtleToast(`⤒ ${neu.length} Vokabeln importiert (${daten.length - neu.length} übersprungen)`);
+                if (geaendert.length) await ladeAktivePoolVokabeln(); // geänderte Texte sofort in "Wortschatz Hendrik"
+                showSubtleToast(`⤒ ${neu.length} neu, ${geaendert.length} aktualisiert`);
                 openVokabelpool();
             } catch (e) {
                 console.error(e);
@@ -52015,7 +52030,9 @@
                 return;
             }
         
-            if (userAnswer === correctAnswer) {
+            // Zusätze in Klammern (z. B. Verbformen) müssen beim Tippen nicht mit eingegeben werden
+            const ohneKlammern = s => s.replace(/\s*\([^)]*\)/g, '').replace(/\s+/g, ' ').trim();
+            if (userAnswer === correctAnswer || (ohneKlammern(correctAnswer) !== '' && ohneKlammern(userAnswer) === ohneKlammern(correctAnswer))) {
                 points++;
                 alert('🏆 Richtig!' + beispielText());
             } else {

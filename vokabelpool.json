@@ -3,6186 +3,7217 @@
   "fremdsprache": "el diablo",
   "deutsch": "der Teufel",
   "beispiel": "Ese niño tiene el diablo en el cuerpo.",
-  "rang": 1
+  "rang": 1,
+  "id": "el-diablo"
  },
  {
-  "fremdsprache": "desaparecer",
+  "fremdsprache": "desaparecer (desaparezco, desapareces, desaparecido)",
   "deutsch": "verschwinden",
   "beispiel": "Mis llaves han desaparecido otra vez.",
-  "rang": 2
+  "rang": 2,
+  "id": "desaparecer"
  },
  {
   "fremdsprache": "el demonio",
   "deutsch": "der Dämon, der Teufel",
   "beispiel": "¿Qué demonios estás haciendo?",
-  "rang": 3
+  "rang": 3,
+  "id": "el-demonio"
  },
  {
   "fremdsprache": "resultar",
   "deutsch": "sich herausstellen, sich erweisen als",
   "beispiel": "El examen resultó más fácil de lo esperado.",
-  "rang": 4
+  "rang": 4,
+  "id": "resultar"
  },
  {
   "fremdsprache": "el amo / la ama",
   "deutsch": "der Herr, der Besitzer / die Herrin",
   "beispiel": "El perro siempre espera a su amo en la puerta.",
-  "rang": 5
+  "rang": 5,
+  "id": "el-amo-la-ama"
  },
  {
   "fremdsprache": "asesinar",
   "deutsch": "ermorden",
   "beispiel": "El periodista fue asesinado en 1998.",
-  "rang": 6
+  "rang": 6,
+  "id": "asesinar"
  },
  {
   "fremdsprache": "militar",
   "deutsch": "militärisch; der Soldat",
   "beispiel": "Mi abuelo hizo el servicio militar en Zaragoza.",
-  "rang": 7
+  "rang": 7,
+  "id": "militar"
  },
  {
   "fremdsprache": "el informe",
   "deutsch": "der Bericht",
   "beispiel": "Tengo que entregar el informe mensual el viernes.",
-  "rang": 8
+  "rang": 8,
+  "id": "el-informe"
  },
  {
   "fremdsprache": "averiguar",
   "deutsch": "herausfinden, ermitteln",
   "beispiel": "Voy a averiguar a qué hora sale el tren.",
-  "rang": 9
+  "rang": 9,
+  "id": "averiguar"
  },
  {
   "fremdsprache": "salvo",
   "deutsch": "außer, abgesehen von",
   "beispiel": "Trabajo todos los días salvo los domingos.",
-  "rang": 10
+  "rang": 10,
+  "id": "salvo"
  },
  {
   "fremdsprache": "hallar",
   "deutsch": "finden, auffinden",
   "beispiel": "Por fin hallaron una solución al problema.",
-  "rang": 11
+  "rang": 11,
+  "id": "hallar"
  },
  {
   "fremdsprache": "aun",
   "deutsch": "sogar, selbst",
   "beispiel": "Aun así, decidimos seguir adelante.",
-  "rang": 12
+  "rang": 12,
+  "id": "aun"
  },
  {
   "fremdsprache": "besar",
   "deutsch": "küssen",
   "beispiel": "Se besaron en la estación antes de despedirse.",
-  "rang": 13
+  "rang": 13,
+  "id": "besar"
  },
  {
   "fremdsprache": "la nave",
   "deutsch": "das Schiff; die (Fabrik-)Halle",
   "beispiel": "La nueva nave de producción tiene 5000 metros cuadrados.",
-  "rang": 14
+  "rang": 14,
+  "id": "la-nave"
  },
  {
   "fremdsprache": "la serie",
   "deutsch": "die Serie; die Fernsehserie",
   "beispiel": "Estoy viendo una serie española en Netflix.",
-  "rang": 15
+  "rang": 15,
+  "id": "la-serie"
  },
  {
   "fremdsprache": "discutir",
   "deutsch": "streiten; diskutieren",
   "beispiel": "No quiero discutir contigo por tonterías.",
-  "rang": 16
+  "rang": 16,
+  "id": "discutir"
  },
  {
   "fremdsprache": "afirmar",
   "deutsch": "behaupten, bestätigen",
   "beispiel": "El director afirmó que no habrá despidos.",
-  "rang": 17
+  "rang": 17,
+  "id": "afirmar"
  },
  {
   "fremdsprache": "la autoridad",
   "deutsch": "die Behörde; die Autorität",
   "beispiel": "Las autoridades cerraron la carretera por la nieve.",
-  "rang": 18
+  "rang": 18,
+  "id": "la-autoridad"
  },
  {
   "fremdsprache": "el héroe / la heroína",
   "deutsch": "der Held / die Heldin",
   "beispiel": "Los bomberos fueron los héroes del día.",
-  "rang": 19
+  "rang": 19,
+  "id": "el-heroe-la-heroina"
  },
  {
   "fremdsprache": "sobrevivir",
   "deutsch": "überleben",
   "beispiel": "Solo tres personas sobrevivieron al accidente.",
-  "rang": 20
+  "rang": 20,
+  "id": "sobrevivir"
  },
  {
   "fremdsprache": "absoluto/a",
   "deutsch": "absolut, völlig",
   "beispiel": "No tengo la más absoluta idea.",
-  "rang": 21
+  "rang": 21,
+  "id": "absoluto-a"
  },
  {
   "fremdsprache": "provocar",
   "deutsch": "verursachen, provozieren",
   "beispiel": "La lluvia provocó un atasco enorme.",
-  "rang": 22
+  "rang": 22,
+  "id": "provocar"
  },
  {
   "fremdsprache": "la maldición",
   "deutsch": "der Fluch",
   "beispiel": "Parece una maldición: siempre llueve cuando salgo.",
-  "rang": 23
+  "rang": 23,
+  "id": "la-maldicion"
  },
  {
   "fremdsprache": "la comisión",
   "deutsch": "die Kommission; die Provision",
   "beispiel": "El vendedor cobra una comisión del cinco por ciento.",
-  "rang": 24
+  "rang": 24,
+  "id": "la-comision"
  },
  {
   "fremdsprache": "vigilar",
   "deutsch": "überwachen, aufpassen auf",
   "beispiel": "¿Puedes vigilar a los niños un momento?",
-  "rang": 25
+  "rang": 25,
+  "id": "vigilar"
  },
  {
   "fremdsprache": "la victoria",
   "deutsch": "der Sieg",
   "beispiel": "El equipo celebró la victoria en la plaza.",
-  "rang": 26
+  "rang": 26,
+  "id": "la-victoria"
  },
  {
   "fremdsprache": "avisar",
   "deutsch": "Bescheid geben, benachrichtigen, warnen",
   "beispiel": "Avísame cuando llegues a casa.",
-  "rang": 27
+  "rang": 27,
+  "id": "avisar"
  },
  {
   "fremdsprache": "sexual",
   "deutsch": "sexuell",
   "beispiel": "La educación sexual es parte del programa escolar.",
-  "rang": 28
+  "rang": 28,
+  "id": "sexual"
  },
  {
   "fremdsprache": "atreverse a",
   "deutsch": "sich trauen, wagen",
   "beispiel": "No me atrevo a decirle la verdad.",
-  "rang": 29
+  "rang": 29,
+  "id": "atreverse-a"
  },
  {
   "fremdsprache": "el regreso",
   "deutsch": "die Rückkehr",
   "beispiel": "El regreso de las vacaciones siempre es duro.",
-  "rang": 30
+  "rang": 30,
+  "id": "el-regreso"
  },
  {
   "fremdsprache": "de veras",
   "deutsch": "wirklich, im Ernst",
   "beispiel": "¿De veras te vas a vivir a Madrid?",
-  "rang": 31
+  "rang": 31,
+  "id": "de-veras"
  },
  {
   "fremdsprache": "la batalla",
   "deutsch": "die Schlacht, der Kampf",
   "beispiel": "Fue una batalla larga contra la burocracia.",
-  "rang": 32
+  "rang": 32,
+  "id": "la-batalla"
  },
  {
   "fremdsprache": "interno/a",
   "deutsch": "intern, innere(r)",
   "beispiel": "Es un documento de uso interno.",
-  "rang": 33
+  "rang": 33,
+  "id": "interno-a"
  },
  {
-  "fremdsprache": "constituir",
+  "fremdsprache": "constituir (constituyo, constituyes, constituido)",
   "deutsch": "bilden, darstellen, gründen",
   "beispiel": "Las mujeres constituyen la mitad de la plantilla.",
-  "rang": 34
+  "rang": 34,
+  "id": "constituir"
  },
  {
   "fremdsprache": "la pistola",
   "deutsch": "die Pistole",
   "beispiel": "El policía llevaba una pistola en el cinturón.",
-  "rang": 35
+  "rang": 35,
+  "id": "la-pistola"
  },
  {
   "fremdsprache": "el porqué",
   "deutsch": "das Warum, der Grund",
   "beispiel": "Nadie entiende el porqué de su decisión.",
-  "rang": 36
+  "rang": 36,
+  "id": "el-porque"
  },
  {
   "fremdsprache": "el rostro",
   "deutsch": "das Gesicht, das Antlitz",
   "beispiel": "Tenía una sonrisa en el rostro.",
-  "rang": 37
+  "rang": 37,
+  "id": "el-rostro"
  },
  {
   "fremdsprache": "ridículo/a",
   "deutsch": "lächerlich",
   "beispiel": "Me sentí ridículo con ese disfraz.",
-  "rang": 38
+  "rang": 38,
+  "id": "ridiculo-a"
  },
  {
   "fremdsprache": "el ganado",
   "deutsch": "das Vieh",
   "beispiel": "En esta región se cría ganado.",
-  "rang": 39
+  "rang": 39,
+  "id": "el-ganado"
  },
  {
   "fremdsprache": "rodear",
   "deutsch": "umgeben, umringen",
   "beispiel": "La casa está rodeada de árboles.",
-  "rang": 40
+  "rang": 40,
+  "id": "rodear"
  },
  {
   "fremdsprache": "el sujeto",
   "deutsch": "das Subjekt; der Typ, die Person",
   "beispiel": "Un sujeto sospechoso estaba frente al banco.",
-  "rang": 41
+  "rang": 41,
+  "id": "el-sujeto"
  },
  {
   "fremdsprache": "diverso/a",
   "deutsch": "verschieden, vielfältig",
   "beispiel": "Tenemos clientes de diversos países.",
-  "rang": 42
+  "rang": 42,
+  "id": "diverso-a"
  },
  {
   "fremdsprache": "la huella",
   "deutsch": "die Spur; der Fingerabdruck",
   "beispiel": "La policía encontró huellas en la ventana.",
-  "rang": 43
+  "rang": 43,
+  "id": "la-huella"
  },
  {
   "fremdsprache": "mediante",
   "deutsch": "mittels, durch",
   "beispiel": "Se puede pagar mediante transferencia bancaria.",
-  "rang": 44
+  "rang": 44,
+  "id": "mediante"
  },
  {
   "fremdsprache": "imbécil",
   "deutsch": "Idiot, blöd",
   "beispiel": "No seas imbécil y ponte el casco.",
-  "rang": 45
+  "rang": 45,
+  "id": "imbecil"
  },
  {
   "fremdsprache": "el empleo",
   "deutsch": "die Beschäftigung, die Stelle",
   "beispiel": "Encontró empleo en una empresa de logística.",
-  "rang": 46
+  "rang": 46,
+  "id": "el-empleo"
  },
  {
   "fremdsprache": "el trago",
   "deutsch": "der Schluck; der Drink",
   "beispiel": "¿Vamos a tomar un trago después del trabajo?",
-  "rang": 47
+  "rang": 47,
+  "id": "el-trago"
  },
  {
   "fremdsprache": "acusar",
   "deutsch": "beschuldigen, anklagen",
   "beispiel": "Lo acusaron de robar dinero de la caja.",
-  "rang": 48
+  "rang": 48,
+  "id": "acusar"
  },
  {
   "fremdsprache": "el vistazo",
   "deutsch": "der (kurze) Blick",
   "beispiel": "¿Puedes echar un vistazo a mi presentación?",
-  "rang": 49
+  "rang": 49,
+  "id": "el-vistazo"
  },
  {
-  "fremdsprache": "manifestar",
+  "fremdsprache": "manifestar (manifiesto, manifiestas, manifestado)",
   "deutsch": "äußern, zeigen; demonstrieren",
   "beispiel": "Miles de personas se manifestaron en el centro.",
-  "rang": 50
+  "rang": 50,
+  "id": "manifestar"
  },
  {
   "fremdsprache": "quieto/a",
   "deutsch": "still, ruhig, regungslos",
   "beispiel": "¡Quédate quieto, que te hago una foto!",
-  "rang": 51
+  "rang": 51,
+  "id": "quieto-a"
  },
  {
   "fremdsprache": "desnudo/a",
   "deutsch": "nackt",
   "beispiel": "No me gusta dormir desnudo en invierno.",
-  "rang": 52
+  "rang": 52,
+  "id": "desnudo-a"
  },
  {
   "fremdsprache": "la existencia",
   "deutsch": "die Existenz, das Dasein",
   "beispiel": "No sabía de la existencia de ese archivo.",
-  "rang": 53
+  "rang": 53,
+  "id": "la-existencia"
  },
  {
   "fremdsprache": "arrancar",
   "deutsch": "anspringen, starten; herausreißen",
   "beispiel": "El coche no arranca por las mañanas cuando hace frío.",
-  "rang": 54
+  "rang": 54,
+  "id": "arrancar"
  },
  {
   "fremdsprache": "fallar",
   "deutsch": "versagen, ausfallen; scheitern",
   "beispiel": "Falló el sistema y se paró la línea.",
-  "rang": 55
+  "rang": 55,
+  "id": "fallar"
  },
  {
-  "fremdsprache": "rogar",
+  "fremdsprache": "rogar (ruego, ruegas, rogado)",
   "deutsch": "bitten, flehen",
   "beispiel": "Les rogamos que apaguen los móviles.",
-  "rang": 56
+  "rang": 56,
+  "id": "rogar"
  },
  {
   "fremdsprache": "el inspector / la inspectora",
   "deutsch": "der Inspektor, der Prüfer",
   "beispiel": "El inspector de calidad revisó todas las piezas.",
-  "rang": 57
+  "rang": 57,
+  "id": "el-inspector-la-inspectora"
  },
  {
   "fremdsprache": "ciego/a",
   "deutsch": "blind",
   "beispiel": "Es ciego de nacimiento.",
-  "rang": 58
+  "rang": 58,
+  "id": "ciego-a"
  },
  {
-  "fremdsprache": "fingir",
+  "fremdsprache": "fingir (finjo, finges, fingido)",
   "deutsch": "vortäuschen, so tun als ob",
   "beispiel": "Fingió estar enfermo para no ir a la reunión.",
-  "rang": 59
+  "rang": 59,
+  "id": "fingir"
  },
  {
   "fremdsprache": "adorar",
   "deutsch": "anbeten, vergöttern; lieben",
   "beispiel": "Adoro la comida de mi abuela.",
-  "rang": 60
+  "rang": 60,
+  "id": "adorar"
  },
  {
   "fremdsprache": "la dama",
   "deutsch": "die Dame",
   "beispiel": "Las damas primero.",
-  "rang": 61
+  "rang": 61,
+  "id": "la-dama"
  },
  {
   "fremdsprache": "el acusado / la acusada",
   "deutsch": "der/die Angeklagte",
   "beispiel": "El acusado se declaró inocente.",
-  "rang": 62
+  "rang": 62,
+  "id": "el-acusado-la-acusada"
  },
  {
   "fremdsprache": "el conde / la condesa",
   "deutsch": "der Graf / die Gräfin",
   "beispiel": "El conde vivía en un castillo cerca de Toledo.",
-  "rang": 63
+  "rang": 63,
+  "id": "el-conde-la-condesa"
  },
  {
-  "fremdsprache": "atraer",
+  "fremdsprache": "atraer (atraigo, atraes, atraído)",
   "deutsch": "anziehen, anlocken",
   "beispiel": "La feria atrae a miles de visitantes.",
-  "rang": 64
+  "rang": 64,
+  "id": "atraer"
  },
  {
   "fremdsprache": "plantear",
   "deutsch": "aufwerfen, ansprechen, vorschlagen",
   "beispiel": "Quiero plantear una pregunta sobre el presupuesto.",
-  "rang": 65
+  "rang": 65,
+  "id": "plantear"
  },
  {
   "fremdsprache": "el jurado",
   "deutsch": "die Jury; die Geschworenen",
   "beispiel": "El jurado declaró culpable al acusado.",
-  "rang": 66
+  "rang": 66,
+  "id": "el-jurado"
  },
  {
   "fremdsprache": "destacar",
   "deutsch": "hervorheben; herausragen",
   "beispiel": "Hay que destacar el buen trabajo del equipo.",
-  "rang": 67
+  "rang": 67,
+  "id": "destacar"
  },
  {
   "fremdsprache": "arriesgar",
   "deutsch": "riskieren",
   "beispiel": "No quiero arriesgar mi puesto de trabajo.",
-  "rang": 68
+  "rang": 68,
+  "id": "arriesgar"
  },
  {
   "fremdsprache": "el comité",
   "deutsch": "das Komitee, der Ausschuss",
   "beispiel": "El comité de empresa negocia con la dirección.",
-  "rang": 69
+  "rang": 69,
+  "id": "el-comite"
  },
  {
-  "fremdsprache": "tender a",
+  "fremdsprache": "tender a (tiendo, tiendes, tendido)",
   "deutsch": "neigen zu, tendieren zu",
   "beispiel": "Los precios tienden a subir en verano.",
-  "rang": 70
+  "rang": 70,
+  "id": "tender-a"
  },
  {
-  "fremdsprache": "tender",
+  "fremdsprache": "tender (tiendo, tiendes, tendido)",
   "deutsch": "aufhängen (Wäsche); ausbreiten",
   "beispiel": "Tengo que tender la ropa antes de salir.",
-  "rang": 71
+  "rang": 71,
+  "id": "tender"
  },
  {
   "fremdsprache": "operar",
   "deutsch": "operieren; tätig sein",
   "beispiel": "La empresa opera en más de 60 países.",
-  "rang": 72
+  "rang": 72,
+  "id": "operar"
  },
  {
   "fremdsprache": "el prisionero / la prisionera",
   "deutsch": "der/die Gefangene",
   "beispiel": "Liberaron a los prisioneros al final de la guerra.",
-  "rang": 73
+  "rang": 73,
+  "id": "el-prisionero-la-prisionera"
  },
  {
   "fremdsprache": "transformar",
   "deutsch": "verwandeln, umwandeln",
   "beispiel": "La digitalización ha transformado la fábrica.",
-  "rang": 74
+  "rang": 74,
+  "id": "transformar"
  },
  {
   "fremdsprache": "filmar",
   "deutsch": "filmen",
   "beispiel": "Filmaron la película en Almería.",
-  "rang": 75
+  "rang": 75,
+  "id": "filmar"
  },
  {
   "fremdsprache": "el anciano / la anciana",
   "deutsch": "der alte Mann / die alte Frau",
   "beispiel": "Un anciano me preguntó por la estación.",
-  "rang": 76
+  "rang": 76,
+  "id": "el-anciano-la-anciana"
  },
  {
   "fremdsprache": "el talento",
   "deutsch": "das Talent",
   "beispiel": "Tiene mucho talento para la música.",
-  "rang": 77
+  "rang": 77,
+  "id": "el-talento"
  },
  {
   "fremdsprache": "la princesa",
   "deutsch": "die Prinzessin",
   "beispiel": "La princesa de Asturias visitó la ciudad.",
-  "rang": 78
+  "rang": 78,
+  "id": "la-princesa"
  },
  {
   "fremdsprache": "la gloria",
   "deutsch": "der Ruhm; die Herrlichkeit",
   "beispiel": "Esta paella está que da gloria.",
-  "rang": 79
+  "rang": 79,
+  "id": "la-gloria"
  },
  {
   "fremdsprache": "la criatura",
   "deutsch": "das Geschöpf; das kleine Kind",
   "beispiel": "La pobre criatura tenía hambre.",
-  "rang": 80
+  "rang": 80,
+  "id": "la-criatura"
  },
  {
   "fremdsprache": "arrojar",
   "deutsch": "werfen, schleudern; ergeben (Ergebnis)",
   "beispiel": "El análisis arrojó resultados positivos.",
-  "rang": 81
+  "rang": 81,
+  "id": "arrojar"
  },
  {
   "fremdsprache": "el tono",
   "deutsch": "der Ton, der Tonfall",
   "beispiel": "No me hables en ese tono.",
-  "rang": 82
+  "rang": 82,
+  "id": "el-tono"
  },
  {
   "fremdsprache": "el cáncer",
   "deutsch": "der Krebs",
   "beispiel": "Su tía superó un cáncer de mama.",
-  "rang": 83
+  "rang": 83,
+  "id": "el-cancer"
  },
  {
   "fremdsprache": "el milagro",
   "deutsch": "das Wunder",
   "beispiel": "Fue un milagro que nadie resultara herido.",
-  "rang": 84
+  "rang": 84,
+  "id": "el-milagro"
  },
  {
   "fremdsprache": "el instante",
   "deutsch": "der Augenblick",
   "beispiel": "En ese instante sonó el teléfono.",
-  "rang": 85
+  "rang": 85,
+  "id": "el-instante"
  },
  {
   "fremdsprache": "adoptar",
   "deutsch": "adoptieren; übernehmen, ergreifen",
   "beispiel": "El gobierno adoptó nuevas medidas.",
-  "rang": 86
+  "rang": 86,
+  "id": "adoptar"
  },
  {
   "fremdsprache": "la cuerda",
   "deutsch": "das Seil, die Schnur; die Saite",
   "beispiel": "Ata la caja con una cuerda.",
-  "rang": 87
+  "rang": 87,
+  "id": "la-cuerda"
  },
  {
   "fremdsprache": "el pecado",
   "deutsch": "die Sünde",
   "beispiel": "Comer tanto chocolate es un pecado.",
-  "rang": 88
+  "rang": 88,
+  "id": "el-pecado"
  },
  {
   "fremdsprache": "la risa",
   "deutsch": "das Lachen",
   "beispiel": "Me dio mucha risa su comentario.",
-  "rang": 89
+  "rang": 89,
+  "id": "la-risa"
  },
  {
-  "fremdsprache": "extender",
+  "fremdsprache": "extender (extiendo, extiendes, extendido)",
   "deutsch": "ausdehnen, ausbreiten, verlängern",
   "beispiel": "Han extendido el plazo hasta marzo.",
-  "rang": 90
+  "rang": 90,
+  "id": "extender"
  },
  {
   "fremdsprache": "el genio",
   "deutsch": "das Genie; die Laune",
   "beispiel": "¡Eres un genio! / Tiene mal genio por las mañanas.",
-  "rang": 91
+  "rang": 91,
+  "id": "el-genio"
  },
  {
-  "fremdsprache": "lucir",
+  "fremdsprache": "lucir (luzco, luces, lucido)",
   "deutsch": "tragen, zur Schau stellen; gut aussehen",
   "beispiel": "Lucía un vestido rojo en la boda.",
-  "rang": 92
+  "rang": 92,
+  "id": "lucir"
  },
  {
-  "fremdsprache": "concluir",
+  "fremdsprache": "concluir (concluyo, concluyes, concluido)",
   "deutsch": "abschließen, folgern",
   "beispiel": "El estudio concluye que el plan es viable.",
-  "rang": 93
+  "rang": 93,
+  "id": "concluir"
  },
  {
   "fremdsprache": "específico/a",
   "deutsch": "spezifisch, bestimmt",
   "beispiel": "Necesitamos una herramienta específica para esto.",
-  "rang": 94
+  "rang": 94,
+  "id": "especifico-a"
  },
  {
   "fremdsprache": "el asistente / la asistente",
   "deutsch": "der Assistent, die Hilfskraft",
   "beispiel": "Mi asistente organiza las reuniones.",
-  "rang": 95
+  "rang": 95,
+  "id": "el-asistente-la-asistente"
  },
  {
   "fremdsprache": "el bote",
   "deutsch": "das Boot; die Dose; der Jackpot",
   "beispiel": "Fuimos en bote hasta la isla.",
-  "rang": 96
+  "rang": 96,
+  "id": "el-bote"
  },
  {
   "fremdsprache": "el rumor",
   "deutsch": "das Gerücht",
   "beispiel": "Corre el rumor de que van a cerrar la planta.",
-  "rang": 97
+  "rang": 97,
+  "id": "el-rumor"
  },
  {
   "fremdsprache": "la lástima",
   "deutsch": "das Mitleid; schade",
   "beispiel": "¡Qué lástima que no puedas venir!",
-  "rang": 98
+  "rang": 98,
+  "id": "la-lastima"
  },
  {
   "fremdsprache": "conformarse con",
   "deutsch": "sich zufriedengeben mit",
   "beispiel": "Me conformo con un aprobado.",
-  "rang": 99
+  "rang": 99,
+  "id": "conformarse-con"
  },
  {
   "fremdsprache": "capturar",
   "deutsch": "fangen, gefangen nehmen; erfassen",
   "beispiel": "La cámara captura cada detalle.",
-  "rang": 100
+  "rang": 100,
+  "id": "capturar"
  },
  {
   "fremdsprache": "el/la dirigente",
   "deutsch": "die Führungskraft, der Funktionär",
   "beispiel": "Los dirigentes sindicales convocaron una reunión.",
-  "rang": 101
+  "rang": 101,
+  "id": "el-la-dirigente"
  },
  {
   "fremdsprache": "grandioso/a",
   "deutsch": "großartig, grandios",
   "beispiel": "El concierto fue grandioso.",
-  "rang": 102
+  "rang": 102,
+  "id": "grandioso-a"
  },
  {
   "fremdsprache": "el homicidio",
   "deutsch": "der Totschlag, die Tötung",
   "beispiel": "La policía investiga un caso de homicidio.",
-  "rang": 103
+  "rang": 103,
+  "id": "el-homicidio"
  },
  {
   "fremdsprache": "la virgen",
   "deutsch": "die Jungfrau",
   "beispiel": "La Virgen del Pilar es la patrona de Zaragoza.",
-  "rang": 104
+  "rang": 104,
+  "id": "la-virgen"
  },
  {
-  "fremdsprache": "componer",
+  "fremdsprache": "componer (compongo, compones, compuesto)",
   "deutsch": "zusammensetzen; komponieren",
   "beispiel": "El equipo se compone de cinco personas.",
-  "rang": 105
+  "rang": 105,
+  "id": "componer"
  },
  {
   "fremdsprache": "la explosión",
   "deutsch": "die Explosion",
   "beispiel": "Hubo una explosión en una fábrica química.",
-  "rang": 106
+  "rang": 106,
+  "id": "la-explosion"
  },
  {
   "fremdsprache": "el diseño",
   "deutsch": "das Design, die Konstruktion",
   "beispiel": "El diseño de la válvula es nuevo.",
-  "rang": 107
+  "rang": 107,
+  "id": "el-diseno"
  },
  {
   "fremdsprache": "mágico/a",
   "deutsch": "magisch, zauberhaft",
   "beispiel": "Fue una noche mágica.",
-  "rang": 108
+  "rang": 108,
+  "id": "magico-a"
  },
  {
   "fremdsprache": "emitir",
   "deutsch": "ausstrahlen, senden; ausstellen",
   "beispiel": "El banco emitió una nueva tarjeta.",
-  "rang": 109
+  "rang": 109,
+  "id": "emitir"
  },
  {
   "fremdsprache": "judicial",
   "deutsch": "gerichtlich, juristisch",
   "beispiel": "Es un proceso judicial muy largo.",
-  "rang": 110
+  "rang": 110,
+  "id": "judicial"
  },
  {
   "fremdsprache": "consistir en",
   "deutsch": "bestehen aus, darin bestehen",
   "beispiel": "Mi trabajo consiste en planificar la producción.",
-  "rang": 111
+  "rang": 111,
+  "id": "consistir-en"
  },
  {
   "fremdsprache": "pillar",
   "deutsch": "erwischen, fangen (ugs.)",
   "beispiel": "Me pilló la lluvia sin paraguas.",
-  "rang": 112
+  "rang": 112,
+  "id": "pillar"
  },
  {
-  "fremdsprache": "enterrar",
+  "fremdsprache": "enterrar (entierro, entierras, enterrado)",
   "deutsch": "begraben, beerdigen",
   "beispiel": "Enterraron al abuelo en su pueblo.",
-  "rang": 113
+  "rang": 113,
+  "id": "enterrar"
  },
  {
   "fremdsprache": "comunista",
   "deutsch": "kommunistisch; der Kommunist",
   "beispiel": "El partido comunista perdió votos.",
-  "rang": 114
+  "rang": 114,
+  "id": "comunista"
  },
  {
   "fremdsprache": "la desgracia",
   "deutsch": "das Unglück",
   "beispiel": "Por desgracia, no pude asistir.",
-  "rang": 115
+  "rang": 115,
+  "id": "la-desgracia"
  },
  {
   "fremdsprache": "detectar",
   "deutsch": "feststellen, erkennen",
   "beispiel": "El sensor detecta piezas defectuosas.",
-  "rang": 116
+  "rang": 116,
+  "id": "detectar"
  },
  {
   "fremdsprache": "el episodio",
   "deutsch": "die Folge, die Episode",
   "beispiel": "Anoche vi tres episodios seguidos.",
-  "rang": 117
+  "rang": 117,
+  "id": "el-episodio"
  },
  {
   "fremdsprache": "el entrenamiento",
   "deutsch": "das Training",
   "beispiel": "El entrenamiento empieza a las seis.",
-  "rang": 118
+  "rang": 118,
+  "id": "el-entrenamiento"
  },
  {
   "fremdsprache": "examinar",
   "deutsch": "untersuchen, prüfen",
   "beispiel": "El médico me examinó la rodilla.",
-  "rang": 119
+  "rang": 119,
+  "id": "examinar"
  },
  {
   "fremdsprache": "el misterio",
   "deutsch": "das Rätsel, das Geheimnis",
   "beispiel": "Sigue siendo un misterio cómo lo hizo.",
-  "rang": 120
+  "rang": 120,
+  "id": "el-misterio"
  },
  {
   "fremdsprache": "magnífico/a",
   "deutsch": "großartig, hervorragend",
   "beispiel": "Hace un día magnífico.",
-  "rang": 121
+  "rang": 121,
+  "id": "magnifico-a"
  },
  {
   "fremdsprache": "habitual",
   "deutsch": "gewöhnlich, üblich",
   "beispiel": "Nos vemos en el bar habitual.",
-  "rang": 122
+  "rang": 122,
+  "id": "habitual"
  },
  {
   "fremdsprache": "la disposición",
   "deutsch": "die Verfügung; die Bereitschaft; die Anordnung",
   "beispiel": "Estoy a tu disposición para cualquier pregunta.",
-  "rang": 123
+  "rang": 123,
+  "id": "la-disposicion"
  },
  {
   "fremdsprache": "involucrado/a",
   "deutsch": "beteiligt, verwickelt",
   "beispiel": "Hay tres departamentos involucrados en el proyecto.",
-  "rang": 124
+  "rang": 124,
+  "id": "involucrado-a"
  },
  {
   "fremdsprache": "la provincia",
   "deutsch": "die Provinz",
   "beispiel": "Valencia es también una provincia.",
-  "rang": 125
+  "rang": 125,
+  "id": "la-provincia"
  },
  {
   "fremdsprache": "afortunado/a",
   "deutsch": "glücklich, vom Glück begünstigt",
   "beispiel": "Me siento afortunado de tener este trabajo.",
-  "rang": 126
+  "rang": 126,
+  "id": "afortunado-a"
  },
  {
   "fremdsprache": "solucionar",
   "deutsch": "lösen, beheben",
   "beispiel": "Ya hemos solucionado el problema del servidor.",
-  "rang": 127
+  "rang": 127,
+  "id": "solucionar"
  },
  {
   "fremdsprache": "la alianza",
   "deutsch": "das Bündnis; der Ehering",
   "beispiel": "Las dos empresas firmaron una alianza.",
-  "rang": 128
+  "rang": 128,
+  "id": "la-alianza"
  },
  {
   "fremdsprache": "acceder a",
   "deutsch": "zugreifen auf; zustimmen",
   "beispiel": "No puedo acceder a mi cuenta.",
-  "rang": 129
+  "rang": 129,
+  "id": "acceder-a"
  },
  {
   "fremdsprache": "el criterio",
   "deutsch": "das Kriterium; die Urteilskraft",
   "beispiel": "¿Qué criterios usáis para elegir proveedores?",
-  "rang": 130
+  "rang": 130,
+  "id": "el-criterio"
  },
  {
   "fremdsprache": "el debate",
   "deutsch": "die Debatte",
   "beispiel": "Hubo un debate intenso sobre el presupuesto.",
-  "rang": 131
+  "rang": 131,
+  "id": "el-debate"
  },
  {
   "fremdsprache": "la intervención",
   "deutsch": "der Eingriff; der Redebeitrag",
   "beispiel": "La intervención quirúrgica duró dos horas.",
-  "rang": 132
+  "rang": 132,
+  "id": "la-intervencion"
  },
  {
   "fremdsprache": "el distrito",
   "deutsch": "der Bezirk",
   "beispiel": "Vivo en el distrito de Chamberí.",
-  "rang": 133
+  "rang": 133,
+  "id": "el-distrito"
  },
  {
   "fremdsprache": "cobarde",
   "deutsch": "feige; der Feigling",
   "beispiel": "No seas cobarde y habla con ella.",
-  "rang": 134
+  "rang": 134,
+  "id": "cobarde"
  },
  {
   "fremdsprache": "la cirugía",
   "deutsch": "die Chirurgie, die Operation",
   "beispiel": "Necesita cirugía en la rodilla.",
-  "rang": 135
+  "rang": 135,
+  "id": "la-cirugia"
  },
  {
   "fremdsprache": "el/la guarda",
   "deutsch": "der Wächter",
   "beispiel": "El guarda de seguridad abre a las siete.",
-  "rang": 136
+  "rang": 136,
+  "id": "el-la-guarda"
  },
  {
   "fremdsprache": "la ira",
   "deutsch": "der Zorn, die Wut",
   "beispiel": "Sintió una ira enorme.",
-  "rang": 137
+  "rang": 137,
+  "id": "la-ira"
  },
  {
   "fremdsprache": "implicar",
   "deutsch": "bedeuten, mit sich bringen; verwickeln",
   "beispiel": "El cambio implica más trabajo para todos.",
-  "rang": 138
+  "rang": 138,
+  "id": "implicar"
  },
  {
   "fremdsprache": "el sindicato",
   "deutsch": "die Gewerkschaft",
   "beispiel": "El sindicato convocó una huelga.",
-  "rang": 139
+  "rang": 139,
+  "id": "el-sindicato"
  },
  {
   "fremdsprache": "el lío",
   "deutsch": "das Durcheinander; der Ärger",
   "beispiel": "¡Qué lío! No encuentro nada.",
-  "rang": 140
+  "rang": 140,
+  "id": "el-lio"
  },
  {
   "fremdsprache": "la resistencia",
   "deutsch": "der Widerstand; die Ausdauer",
   "beispiel": "El material tiene una alta resistencia al calor.",
-  "rang": 141
+  "rang": 141,
+  "id": "la-resistencia"
  },
  {
   "fremdsprache": "la cubierta",
   "deutsch": "das Deck; die Abdeckung; der Umschlag",
   "beispiel": "Subimos a la cubierta del barco.",
-  "rang": 142
+  "rang": 142,
+  "id": "la-cubierta"
  },
  {
   "fremdsprache": "incorporar",
   "deutsch": "einbauen, aufnehmen",
   "beispiel": "Vamos a incorporar a dos personas nuevas al equipo.",
-  "rang": 143
+  "rang": 143,
+  "id": "incorporar"
  },
  {
   "fremdsprache": "el investigador / la investigadora",
   "deutsch": "der Forscher; der Ermittler",
   "beispiel": "Los investigadores publicaron un estudio nuevo.",
-  "rang": 144
+  "rang": 144,
+  "id": "el-investigador-la-investigadora"
  },
  {
-  "fremdsprache": "ejercer",
+  "fremdsprache": "ejercer (ejerzo, ejerces, ejercido)",
   "deutsch": "ausüben",
   "beispiel": "Ejerce de abogado desde hace diez años.",
-  "rang": 145
+  "rang": 145,
+  "id": "ejercer"
  },
  {
   "fremdsprache": "expulsar",
   "deutsch": "ausweisen, hinauswerfen",
   "beispiel": "Lo expulsaron del colegio.",
-  "rang": 146
+  "rang": 146,
+  "id": "expulsar"
  },
  {
   "fremdsprache": "deprisa",
   "deutsch": "schnell, eilig",
   "beispiel": "¡Vamos, deprisa, que perdemos el tren!",
-  "rang": 147
+  "rang": 147,
+  "id": "deprisa"
  },
  {
   "fremdsprache": "apestar",
   "deutsch": "stinken",
   "beispiel": "Esta basura apesta.",
-  "rang": 148
+  "rang": 148,
+  "id": "apestar"
  },
  {
   "fremdsprache": "la entidad",
   "deutsch": "die Einrichtung, die Institution",
   "beispiel": "Es una entidad sin ánimo de lucro.",
-  "rang": 149
+  "rang": 149,
+  "id": "la-entidad"
  },
  {
   "fremdsprache": "universitario/a",
   "deutsch": "Universitäts-; der Student",
   "beispiel": "Tiene un título universitario.",
-  "rang": 150
+  "rang": 150,
+  "id": "universitario-a"
  },
  {
   "fremdsprache": "permanente",
   "deutsch": "ständig, dauerhaft",
   "beispiel": "Busco un contrato permanente.",
-  "rang": 151
+  "rang": 151,
+  "id": "permanente"
  },
  {
   "fremdsprache": "librar",
   "deutsch": "befreien; frei haben",
   "beispiel": "Los martes libro en el trabajo.",
-  "rang": 152
+  "rang": 152,
+  "id": "librar"
  },
  {
   "fremdsprache": "librarse de",
   "deutsch": "loswerden, davonkommen",
   "beispiel": "Por fin me he librado de ese proyecto.",
-  "rang": 153
+  "rang": 153,
+  "id": "librarse-de"
  },
  {
   "fremdsprache": "el incidente",
   "deutsch": "der Vorfall",
   "beispiel": "No hubo incidentes durante el turno de noche.",
-  "rang": 154
+  "rang": 154,
+  "id": "el-incidente"
  },
  {
   "fremdsprache": "fijo/a",
   "deutsch": "fest, fix",
   "beispiel": "Tiene un sueldo fijo.",
-  "rang": 155
+  "rang": 155,
+  "id": "fijo-a"
  },
  {
   "fremdsprache": "la acusación",
   "deutsch": "die Anklage, die Beschuldigung",
   "beispiel": "Niega todas las acusaciones.",
-  "rang": 156
+  "rang": 156,
+  "id": "la-acusacion"
  },
  {
   "fremdsprache": "la camioneta",
   "deutsch": "der Lieferwagen, der Kleintransporter",
   "beispiel": "Trajeron los muebles en una camioneta.",
-  "rang": 157
+  "rang": 157,
+  "id": "la-camioneta"
  },
  {
   "fremdsprache": "el emperador / la emperatriz",
   "deutsch": "der Kaiser / die Kaiserin",
   "beispiel": "Carlos V fue emperador.",
-  "rang": 158
+  "rang": 158,
+  "id": "el-emperador-la-emperatriz"
  },
  {
   "fremdsprache": "la caza",
   "deutsch": "die Jagd",
   "beispiel": "La temporada de caza empieza en octubre.",
-  "rang": 159
+  "rang": 159,
+  "id": "la-caza"
  },
  {
   "fremdsprache": "la representación",
   "deutsch": "die Vertretung; die Aufführung",
   "beispiel": "Asistí a la reunión en representación de mi jefe.",
-  "rang": 160
+  "rang": 160,
+  "id": "la-representacion"
  },
  {
   "fremdsprache": "la juventud",
   "deutsch": "die Jugend",
   "beispiel": "En mi juventud jugaba al fútbol.",
-  "rang": 161
+  "rang": 161,
+  "id": "la-juventud"
  },
  {
   "fremdsprache": "la coincidencia",
   "deutsch": "der Zufall",
   "beispiel": "¡Qué coincidencia verte aquí!",
-  "rang": 162
+  "rang": 162,
+  "id": "la-coincidencia"
  },
  {
   "fremdsprache": "estatal",
   "deutsch": "staatlich",
   "beispiel": "Trabaja en una empresa estatal.",
-  "rang": 163
+  "rang": 163,
+  "id": "estatal"
  },
  {
   "fremdsprache": "admirar",
   "deutsch": "bewundern",
   "beispiel": "Admiro tu paciencia.",
-  "rang": 164
+  "rang": 164,
+  "id": "admirar"
  },
  {
   "fremdsprache": "cazar",
   "deutsch": "jagen",
   "beispiel": "Mi tío caza en el monte.",
-  "rang": 165
+  "rang": 165,
+  "id": "cazar"
  },
  {
   "fremdsprache": "el saco",
   "deutsch": "der Sack",
   "beispiel": "Compramos un saco de patatas.",
-  "rang": 166
+  "rang": 166,
+  "id": "el-saco"
  },
  {
   "fremdsprache": "la gestión",
   "deutsch": "die Verwaltung, das Management; die Erledigung",
   "beispiel": "Tengo que hacer unas gestiones en el banco.",
-  "rang": 167
+  "rang": 167,
+  "id": "la-gestion"
  },
  {
   "fremdsprache": "mortal",
   "deutsch": "tödlich; sterblich",
   "beispiel": "Fue un accidente mortal.",
-  "rang": 168
+  "rang": 168,
+  "id": "mortal"
  },
  {
   "fremdsprache": "la bestia",
   "deutsch": "die Bestie",
   "beispiel": "Trabaja como una bestia.",
-  "rang": 169
+  "rang": 169,
+  "id": "la-bestia"
  },
  {
   "fremdsprache": "inferior",
   "deutsch": "niedriger, unterer",
   "beispiel": "El precio es inferior al del año pasado.",
-  "rang": 170
+  "rang": 170,
+  "id": "inferior"
  },
  {
-  "fremdsprache": "efectuar",
+  "fremdsprache": "efectuar (efectúo, efectúas, efectuado)",
   "deutsch": "durchführen, vornehmen",
   "beispiel": "El pago se efectuará a final de mes.",
-  "rang": 171
+  "rang": 171,
+  "id": "efectuar"
  },
  {
   "fremdsprache": "la celda",
   "deutsch": "die Zelle",
   "beispiel": "Pasó la noche en una celda.",
-  "rang": 172
+  "rang": 172,
+  "id": "la-celda"
  },
  {
   "fremdsprache": "la alarma",
   "deutsch": "der Alarm; der Wecker",
   "beispiel": "Sonó la alarma de incendios.",
-  "rang": 173
+  "rang": 173,
+  "id": "la-alarma"
  },
  {
   "fremdsprache": "espacial",
   "deutsch": "Raum-, räumlich",
   "beispiel": "La estación espacial internacional.",
-  "rang": 174
+  "rang": 174,
+  "id": "espacial"
  },
  {
   "fremdsprache": "agradar",
   "deutsch": "gefallen",
   "beispiel": "Me agrada trabajar con este equipo.",
-  "rang": 175
+  "rang": 175,
+  "id": "agradar"
  },
  {
   "fremdsprache": "policial",
   "deutsch": "polizeilich, Polizei-",
   "beispiel": "Hubo un gran control policial en la autopista.",
-  "rang": 176
+  "rang": 176,
+  "id": "policial"
  },
  {
   "fremdsprache": "noble",
   "deutsch": "edel, adlig",
   "beispiel": "Es una persona muy noble.",
-  "rang": 177
+  "rang": 177,
+  "id": "noble"
  },
  {
   "fremdsprache": "la iniciativa",
   "deutsch": "die Initiative",
   "beispiel": "Tomó la iniciativa y llamó al cliente.",
-  "rang": 178
+  "rang": 178,
+  "id": "la-iniciativa"
  },
  {
   "fremdsprache": "en torno a",
   "deutsch": "um ... herum, ungefähr",
   "beispiel": "Asistieron en torno a cien personas.",
-  "rang": 179
+  "rang": 179,
+  "id": "en-torno-a"
  },
  {
   "fremdsprache": "desgraciado/a",
   "deutsch": "unglücklich; der Mistkerl",
   "beispiel": "Me siento desgraciado sin ti.",
-  "rang": 180
+  "rang": 180,
+  "id": "desgraciado-a"
  },
  {
   "fremdsprache": "el castigo",
   "deutsch": "die Strafe",
   "beispiel": "El castigo fue quedarse sin postre.",
-  "rang": 181
+  "rang": 181,
+  "id": "el-castigo"
  },
  {
   "fremdsprache": "contentar",
   "deutsch": "zufriedenstellen",
   "beispiel": "Es imposible contentar a todos.",
-  "rang": 182
+  "rang": 182,
+  "id": "contentar"
  },
  {
   "fremdsprache": "el triunfo",
   "deutsch": "der Triumph, der Sieg",
   "beispiel": "Fue un triunfo para todo el equipo.",
-  "rang": 183
+  "rang": 183,
+  "id": "el-triunfo"
  },
  {
   "fremdsprache": "el borde",
   "deutsch": "der Rand, die Kante",
   "beispiel": "Estaba al borde de un ataque de nervios.",
-  "rang": 184
+  "rang": 184,
+  "id": "el-borde"
  },
  {
   "fremdsprache": "el suicidio",
   "deutsch": "der Suizid",
   "beispiel": "El suicidio es un tema tabú en muchas familias.",
-  "rang": 185
+  "rang": 185,
+  "id": "el-suicidio"
  },
  {
   "fremdsprache": "ingresar",
   "deutsch": "einzahlen; eingeliefert werden; eintreten",
   "beispiel": "Ingresé el dinero en mi cuenta.",
-  "rang": 186
+  "rang": 186,
+  "id": "ingresar"
  },
  {
   "fremdsprache": "cruel",
   "deutsch": "grausam",
   "beispiel": "No seas cruel con los animales.",
-  "rang": 187
+  "rang": 187,
+  "id": "cruel"
  },
  {
   "fremdsprache": "brindar",
   "deutsch": "anstoßen; bieten",
   "beispiel": "¡Brindemos por los novios!",
-  "rang": 188
+  "rang": 188,
+  "id": "brindar"
  },
  {
   "fremdsprache": "rescatar",
   "deutsch": "retten, bergen",
   "beispiel": "Rescataron a los montañeros.",
-  "rang": 189
+  "rang": 189,
+  "id": "rescatar"
  },
  {
   "fremdsprache": "semejante",
   "deutsch": "ähnlich; solch",
   "beispiel": "Nunca he visto semejante desorden.",
-  "rang": 190
+  "rang": 190,
+  "id": "semejante"
  },
  {
   "fremdsprache": "el mecanismo",
   "deutsch": "der Mechanismus",
   "beispiel": "El mecanismo de cierre está roto.",
-  "rang": 191
+  "rang": 191,
+  "id": "el-mecanismo"
  },
  {
   "fremdsprache": "la alerta",
   "deutsch": "die Warnung, der Alarm",
   "beispiel": "Hay alerta roja por calor.",
-  "rang": 192
+  "rang": 192,
+  "id": "la-alerta"
  },
  {
   "fremdsprache": "asombroso/a",
   "deutsch": "erstaunlich",
   "beispiel": "Es asombroso lo rápido que aprende.",
-  "rang": 193
+  "rang": 193,
+  "id": "asombroso-a"
  },
  {
   "fremdsprache": "la tribu",
   "deutsch": "der Stamm",
   "beispiel": "Es una tribu indígena del Amazonas.",
-  "rang": 194
+  "rang": 194,
+  "id": "la-tribu"
  },
  {
-  "fremdsprache": "retener",
+  "fremdsprache": "retener (retengo, retienes, retenido)",
   "deutsch": "zurückhalten, einbehalten; sich merken",
   "beispiel": "Me cuesta retener tantos nombres.",
-  "rang": 195
+  "rang": 195,
+  "id": "retener"
  },
  {
   "fremdsprache": "la mancha",
   "deutsch": "der Fleck",
   "beispiel": "Tengo una mancha de vino en la camisa.",
-  "rang": 196
+  "rang": 196,
+  "id": "la-mancha"
  },
  {
   "fremdsprache": "el coma",
   "deutsch": "das Koma",
   "beispiel": "Estuvo dos semanas en coma.",
-  "rang": 197
+  "rang": 197,
+  "id": "el-coma"
  },
  {
   "fremdsprache": "el metal",
   "deutsch": "das Metall",
   "beispiel": "La pieza es de metal.",
-  "rang": 198
+  "rang": 198,
+  "id": "el-metal"
  },
  {
   "fremdsprache": "la sentencia",
   "deutsch": "das Urteil",
   "beispiel": "El juez dictó sentencia ayer.",
-  "rang": 199
+  "rang": 199,
+  "id": "la-sentencia"
  },
  {
   "fremdsprache": "inclinar",
   "deutsch": "neigen",
   "beispiel": "Inclinó la cabeza para saludar.",
-  "rang": 200
+  "rang": 200,
+  "id": "inclinar"
  },
  {
   "fremdsprache": "convocar",
   "deutsch": "einberufen, ausschreiben",
   "beispiel": "Han convocado una reunión urgente.",
-  "rang": 201
+  "rang": 201,
+  "id": "convocar"
  },
  {
   "fremdsprache": "el desafío",
   "deutsch": "die Herausforderung",
   "beispiel": "Este proyecto es un gran desafío.",
-  "rang": 202
+  "rang": 202,
+  "id": "el-desafio"
  },
  {
   "fremdsprache": "el experimento",
   "deutsch": "das Experiment",
   "beispiel": "Hicimos un experimento en el laboratorio.",
-  "rang": 203
+  "rang": 203,
+  "id": "el-experimento"
  },
  {
   "fremdsprache": "calcular",
   "deutsch": "berechnen",
   "beispiel": "Hay que calcular los costes de producción.",
-  "rang": 204
+  "rang": 204,
+  "id": "calcular"
  },
  {
   "fremdsprache": "artístico/a",
   "deutsch": "künstlerisch",
   "beispiel": "Tiene mucha sensibilidad artística.",
-  "rang": 205
+  "rang": 205,
+  "id": "artistico-a"
  },
  {
   "fremdsprache": "modificar",
   "deutsch": "ändern",
   "beispiel": "Tenemos que modificar el plano.",
-  "rang": 206
+  "rang": 206,
+  "id": "modificar"
  },
  {
   "fremdsprache": "asimismo",
   "deutsch": "ebenso, ebenfalls",
   "beispiel": "Asimismo, quiero agradecer su apoyo.",
-  "rang": 207
+  "rang": 207,
+  "id": "asimismo"
  },
  {
   "fremdsprache": "el expediente",
   "deutsch": "die Akte, der Vorgang",
   "beispiel": "Revisaré su expediente mañana.",
-  "rang": 208
+  "rang": 208,
+  "id": "el-expediente"
  },
  {
   "fremdsprache": "el reconocimiento",
   "deutsch": "die Anerkennung; die Erkennung",
   "beispiel": "Recibió un reconocimiento por su trabajo.",
-  "rang": 209
+  "rang": 209,
+  "id": "el-reconocimiento"
  },
  {
-  "fremdsprache": "rodar",
+  "fremdsprache": "rodar (ruedo, ruedas, rodado)",
   "deutsch": "rollen; drehen (Film)",
   "beispiel": "La pelota rodó hasta la calle.",
-  "rang": 210
+  "rang": 210,
+  "id": "rodar"
  },
  {
   "fremdsprache": "sensible",
   "deutsch": "empfindlich, sensibel",
   "beispiel": "Tengo la piel muy sensible.",
-  "rang": 211
+  "rang": 211,
+  "id": "sensible"
  },
  {
   "fremdsprache": "aportar",
   "deutsch": "beitragen, einbringen",
   "beispiel": "Cada uno aporta su experiencia.",
-  "rang": 212
+  "rang": 212,
+  "id": "aportar"
  },
  {
   "fremdsprache": "voluntario/a",
   "deutsch": "freiwillig; der Freiwillige",
   "beispiel": "Trabaja como voluntario en la Cruz Roja.",
-  "rang": 213
+  "rang": 213,
+  "id": "voluntario-a"
  },
  {
   "fremdsprache": "crítico/a",
   "deutsch": "kritisch; der Kritiker",
   "beispiel": "Estamos en una fase crítica del proyecto.",
-  "rang": 214
+  "rang": 214,
+  "id": "critico-a"
  },
  {
   "fremdsprache": "localizar",
   "deutsch": "ausfindig machen, orten",
   "beispiel": "No consigo localizar al proveedor.",
-  "rang": 215
+  "rang": 215,
+  "id": "localizar"
  },
  {
   "fremdsprache": "la fantasía",
   "deutsch": "die Fantasie",
   "beispiel": "Es solo una fantasía.",
-  "rang": 216
+  "rang": 216,
+  "id": "la-fantasia"
  },
  {
   "fremdsprache": "castigar",
   "deutsch": "bestrafen",
   "beispiel": "Castigaron al niño sin televisión.",
-  "rang": 217
+  "rang": 217,
+  "id": "castigar"
  },
  {
   "fremdsprache": "el potencial",
   "deutsch": "das Potenzial",
   "beispiel": "Este mercado tiene mucho potencial.",
-  "rang": 218
+  "rang": 218,
+  "id": "el-potencial"
  },
  {
   "fremdsprache": "burlarse de",
   "deutsch": "sich lustig machen über",
   "beispiel": "No te burles de mí.",
-  "rang": 219
+  "rang": 219,
+  "id": "burlarse-de"
  },
  {
   "fremdsprache": "la sospecha",
   "deutsch": "der Verdacht",
   "beispiel": "Tengo la sospecha de que miente.",
-  "rang": 220
+  "rang": 220,
+  "id": "la-sospecha"
  },
  {
   "fremdsprache": "el consejero / la consejera",
   "deutsch": "der Berater; das Vorstandsmitglied",
   "beispiel": "Es consejero delegado de la empresa.",
-  "rang": 221
+  "rang": 221,
+  "id": "el-consejero-la-consejera"
  },
  {
   "fremdsprache": "el cazador / la cazadora",
   "deutsch": "der Jäger",
   "beispiel": "El cazador volvió sin nada.",
-  "rang": 222
+  "rang": 222,
+  "id": "el-cazador-la-cazadora"
  },
  {
   "fremdsprache": "la onda",
   "deutsch": "die Welle",
   "beispiel": "Las ondas de radio no llegan al sótano.",
-  "rang": 223
+  "rang": 223,
+  "id": "la-onda"
  },
  {
   "fremdsprache": "el titular",
   "deutsch": "die Schlagzeile; der Inhaber",
   "beispiel": "¿Has leído los titulares de hoy?",
-  "rang": 224
+  "rang": 224,
+  "id": "el-titular"
  },
  {
   "fremdsprache": "otorgar",
   "deutsch": "verleihen, gewähren",
   "beispiel": "Le otorgaron el premio Cervantes.",
-  "rang": 225
+  "rang": 225,
+  "id": "otorgar"
  },
  {
   "fremdsprache": "el traidor / la traidora",
   "deutsch": "der Verräter",
   "beispiel": "Lo consideran un traidor.",
-  "rang": 226
+  "rang": 226,
+  "id": "el-traidor-la-traidora"
  },
  {
   "fremdsprache": "el monje / la monja",
   "deutsch": "der Mönch / die Nonne",
   "beispiel": "Los monjes viven en el monasterio.",
-  "rang": 227
+  "rang": 227,
+  "id": "el-monje-la-monja"
  },
  {
   "fremdsprache": "involucrarse",
   "deutsch": "sich einbringen, sich beteiligen",
   "beispiel": "Quiero involucrarme más en el proyecto.",
-  "rang": 228
+  "rang": 228,
+  "id": "involucrarse"
  },
  {
   "fremdsprache": "delicado/a",
   "deutsch": "heikel; zart, empfindlich",
   "beispiel": "Es un tema delicado.",
-  "rang": 229
+  "rang": 229,
+  "id": "delicado-a"
  },
  {
   "fremdsprache": "el juzgado",
   "deutsch": "das Gericht (Gebäude)",
   "beispiel": "Tengo que ir al juzgado el martes.",
-  "rang": 230
+  "rang": 230,
+  "id": "el-juzgado"
  },
  {
   "fremdsprache": "portar",
   "deutsch": "tragen, mit sich führen",
   "beispiel": "Está prohibido portar armas.",
-  "rang": 231
+  "rang": 231,
+  "id": "portar"
  },
  {
   "fremdsprache": "reportar",
   "deutsch": "einbringen; berichten",
   "beispiel": "El negocio reporta grandes beneficios.",
-  "rang": 232
+  "rang": 232,
+  "id": "reportar"
  },
  {
   "fremdsprache": "nombrar",
   "deutsch": "ernennen; nennen",
   "beispiel": "Lo nombraron jefe de planta.",
-  "rang": 233
+  "rang": 233,
+  "id": "nombrar"
  },
  {
   "fremdsprache": "el lector / la lectora",
   "deutsch": "der Leser; das Lesegerät",
   "beispiel": "El lector de códigos no funciona.",
-  "rang": 234
+  "rang": 234,
+  "id": "el-lector-la-lectora"
  },
  {
   "fremdsprache": "sabio/a",
   "deutsch": "weise; der Weise",
   "beispiel": "Es una decisión sabia.",
-  "rang": 235
+  "rang": 235,
+  "id": "sabio-a"
  },
  {
   "fremdsprache": "el ámbito",
   "deutsch": "der Bereich",
   "beispiel": "Trabajo en el ámbito de la logística.",
-  "rang": 236
+  "rang": 236,
+  "id": "el-ambito"
  },
  {
   "fremdsprache": "global",
   "deutsch": "global, gesamt",
   "beispiel": "Es un problema global.",
-  "rang": 237
+  "rang": 237,
+  "id": "global"
  },
  {
   "fremdsprache": "desagradable",
   "deutsch": "unangenehm",
   "beispiel": "Fue una conversación muy desagradable.",
-  "rang": 238
+  "rang": 238,
+  "id": "desagradable"
  },
  {
   "fremdsprache": "el ciclo",
   "deutsch": "der Zyklus, der Takt",
   "beispiel": "El tiempo de ciclo de la máquina es de 30 segundos.",
-  "rang": 239
+  "rang": 239,
+  "id": "el-ciclo"
  },
  {
   "fremdsprache": "el refugio",
   "deutsch": "die Zuflucht; die Berghütte",
   "beispiel": "Dormimos en un refugio de montaña.",
-  "rang": 240
+  "rang": 240,
+  "id": "el-refugio"
  },
  {
   "fremdsprache": "jurídico/a",
   "deutsch": "rechtlich, juristisch",
   "beispiel": "Necesitamos asesoramiento jurídico.",
-  "rang": 241
+  "rang": 241,
+  "id": "juridico-a"
  },
  {
   "fremdsprache": "ejecutar",
   "deutsch": "ausführen; hinrichten",
   "beispiel": "El programa se ejecuta cada noche.",
-  "rang": 242
+  "rang": 242,
+  "id": "ejecutar"
  },
  {
   "fremdsprache": "el antecedente",
   "deutsch": "der Präzedenzfall; die Vorgeschichte",
   "beispiel": "No tiene antecedentes penales.",
-  "rang": 243
+  "rang": 243,
+  "id": "el-antecedente"
  },
  {
   "fremdsprache": "el acontecimiento",
   "deutsch": "das Ereignis",
   "beispiel": "Fue el acontecimiento del año.",
-  "rang": 244
+  "rang": 244,
+  "id": "el-acontecimiento"
  },
  {
   "fremdsprache": "el duque / la duquesa",
   "deutsch": "der Herzog / die Herzogin",
   "beispiel": "La duquesa de Alba era muy conocida.",
-  "rang": 245
+  "rang": 245,
+  "id": "el-duque-la-duquesa"
  },
  {
   "fremdsprache": "verificar",
   "deutsch": "überprüfen",
   "beispiel": "Verifica que todos los datos sean correctos.",
-  "rang": 246
+  "rang": 246,
+  "id": "verificar"
  },
  {
   "fremdsprache": "el arreglo",
   "deutsch": "die Reparatur; die Vereinbarung",
   "beispiel": "El arreglo del coche me costó 300 euros.",
-  "rang": 247
+  "rang": 247,
+  "id": "el-arreglo"
  },
  {
   "fremdsprache": "la asamblea",
   "deutsch": "die Versammlung",
   "beispiel": "La asamblea de vecinos es el jueves.",
-  "rang": 248
+  "rang": 248,
+  "id": "la-asamblea"
  },
  {
   "fremdsprache": "el asalto",
   "deutsch": "der Überfall",
   "beispiel": "Hubo un asalto a un banco.",
-  "rang": 249
+  "rang": 249,
+  "id": "el-asalto"
  },
  {
   "fremdsprache": "la aparición",
   "deutsch": "das Erscheinen, das Auftreten",
   "beispiel": "La aparición del nuevo modelo cambió el mercado.",
-  "rang": 250
+  "rang": 250,
+  "id": "la-aparicion"
  },
  {
   "fremdsprache": "el combustible",
   "deutsch": "der Kraftstoff, der Brennstoff",
   "beispiel": "El hidrógeno es el combustible del futuro.",
-  "rang": 251
+  "rang": 251,
+  "id": "el-combustible"
  },
  {
   "fremdsprache": "abordar",
   "deutsch": "angehen, behandeln; an Bord gehen",
   "beispiel": "Tenemos que abordar este problema cuanto antes.",
-  "rang": 252
+  "rang": 252,
+  "id": "abordar"
  },
  {
   "fremdsprache": "la lógica",
   "deutsch": "die Logik",
   "beispiel": "No veo la lógica de esta decisión.",
-  "rang": 253
+  "rang": 253,
+  "id": "la-logica"
  },
  {
   "fremdsprache": "sólido/a",
   "deutsch": "fest, solide",
   "beispiel": "Tienen una base sólida de clientes.",
-  "rang": 254
+  "rang": 254,
+  "id": "solido-a"
  },
  {
   "fremdsprache": "el impulso",
   "deutsch": "der Impuls, der Antrieb",
   "beispiel": "El nuevo jefe dio un impulso al departamento.",
-  "rang": 255
+  "rang": 255,
+  "id": "el-impulso"
  },
  {
   "fremdsprache": "la protesta",
   "deutsch": "der Protest",
   "beispiel": "Hubo protestas frente al ayuntamiento.",
-  "rang": 256
+  "rang": 256,
+  "id": "la-protesta"
  },
  {
   "fremdsprache": "lejano/a",
   "deutsch": "fern, entfernt",
   "beispiel": "Viene de un país lejano.",
-  "rang": 257
+  "rang": 257,
+  "id": "lejano-a"
  },
  {
   "fremdsprache": "el canto",
   "deutsch": "der Gesang; die Kante",
   "beispiel": "Por la mañana se oye el canto de los pájaros.",
-  "rang": 258
+  "rang": 258,
+  "id": "el-canto"
  },
  {
   "fremdsprache": "la enseñanza",
   "deutsch": "die Lehre, der Unterricht",
   "beispiel": "Trabaja en la enseñanza desde hace años.",
-  "rang": 259
+  "rang": 259,
+  "id": "la-ensenanza"
  },
  {
-  "fremdsprache": "ascender",
+  "fremdsprache": "ascender (asciendo, asciendes, ascendido)",
   "deutsch": "aufsteigen; befördert werden",
   "beispiel": "Lo ascendieron a jefe de turno.",
-  "rang": 260
+  "rang": 260,
+  "id": "ascender"
  },
  {
   "fremdsprache": "centrarse en",
   "deutsch": "sich konzentrieren auf",
   "beispiel": "Vamos a centrarnos en lo importante.",
-  "rang": 261
+  "rang": 261,
+  "id": "centrarse-en"
  },
  {
   "fremdsprache": "el camarada",
   "deutsch": "der Kamerad, der Genosse",
   "beispiel": "Saludó a sus camaradas.",
-  "rang": 262
+  "rang": 262,
+  "id": "el-camarada"
  },
  {
   "fremdsprache": "el vicepresidente / la vicepresidenta",
   "deutsch": "der Vizepräsident",
   "beispiel": "La vicepresidenta dio una rueda de prensa.",
-  "rang": 263
+  "rang": 263,
+  "id": "el-vicepresidente-la-vicepresidenta"
  },
  {
   "fremdsprache": "la sede",
   "deutsch": "der Sitz, die Zentrale",
   "beispiel": "La sede de la empresa está en Stuttgart.",
-  "rang": 264
+  "rang": 264,
+  "id": "la-sede"
  },
  {
   "fremdsprache": "sujetar",
   "deutsch": "festhalten, befestigen",
   "beispiel": "Sujeta bien la escalera.",
-  "rang": 265
+  "rang": 265,
+  "id": "sujetar"
  },
  {
   "fremdsprache": "la recuperación",
   "deutsch": "die Erholung; die Rückgewinnung",
   "beispiel": "La recuperación después de la operación fue lenta.",
-  "rang": 266
+  "rang": 266,
+  "id": "la-recuperacion"
  },
  {
   "fremdsprache": "batir",
   "deutsch": "schlagen (Ei, Rekord)",
   "beispiel": "Bate los huevos con el azúcar.",
-  "rang": 267
+  "rang": 267,
+  "id": "batir"
  },
  {
   "fremdsprache": "el pacto",
   "deutsch": "der Pakt, die Vereinbarung",
   "beispiel": "Hicimos un pacto de silencio.",
-  "rang": 268
+  "rang": 268,
+  "id": "el-pacto"
  },
  {
   "fremdsprache": "derribar",
   "deutsch": "abreißen, niederreißen",
   "beispiel": "Van a derribar el edificio viejo.",
-  "rang": 269
+  "rang": 269,
+  "id": "derribar"
  },
  {
   "fremdsprache": "la interpretación",
   "deutsch": "die Interpretation; das Dolmetschen",
   "beispiel": "Hay varias interpretaciones de la norma.",
-  "rang": 270
+  "rang": 270,
+  "id": "la-interpretacion"
  },
  {
   "fremdsprache": "el secuestro",
   "deutsch": "die Entführung",
   "beispiel": "El secuestro duró tres días.",
-  "rang": 271
+  "rang": 271,
+  "id": "el-secuestro"
  },
  {
   "fremdsprache": "aguardar",
   "deutsch": "abwarten, warten auf",
   "beispiel": "Aguardamos su respuesta.",
-  "rang": 272
+  "rang": 272,
+  "id": "aguardar"
  },
  {
   "fremdsprache": "la novedad",
   "deutsch": "die Neuheit, das Neue",
   "beispiel": "¿Hay alguna novedad sobre el pedido?",
-  "rang": 273
+  "rang": 273,
+  "id": "la-novedad"
  },
  {
   "fremdsprache": "cerebral",
   "deutsch": "Gehirn-",
   "beispiel": "Sufrió un derrame cerebral.",
-  "rang": 274
+  "rang": 274,
+  "id": "cerebral"
  },
  {
   "fremdsprache": "la tragedia",
   "deutsch": "die Tragödie",
   "beispiel": "Fue una tragedia para el pueblo.",
-  "rang": 275
+  "rang": 275,
+  "id": "la-tragedia"
  },
  {
   "fremdsprache": "la falla",
   "deutsch": "der Fehler, die Störung (Lat.am.); die Falla (Valencia)",
   "beispiel": "Las Fallas de Valencia son en marzo.",
-  "rang": 276
+  "rang": 276,
+  "id": "la-falla"
  },
  {
   "fremdsprache": "genético/a",
   "deutsch": "genetisch",
   "beispiel": "Es una enfermedad genética.",
-  "rang": 277
+  "rang": 277,
+  "id": "genetico-a"
  },
  {
   "fremdsprache": "la ejecución",
   "deutsch": "die Ausführung; die Hinrichtung",
   "beispiel": "La ejecución del proyecto llevará un año.",
-  "rang": 278
+  "rang": 278,
+  "id": "la-ejecucion"
  },
  {
   "fremdsprache": "timar",
   "deutsch": "betrügen, übers Ohr hauen",
   "beispiel": "Me timaron en la tienda de móviles.",
-  "rang": 279
+  "rang": 279,
+  "id": "timar"
  },
  {
   "fremdsprache": "combatir",
   "deutsch": "bekämpfen",
   "beispiel": "Hay que combatir el cambio climático.",
-  "rang": 280
+  "rang": 280,
+  "id": "combatir"
  },
  {
   "fremdsprache": "liberal",
   "deutsch": "liberal",
   "beispiel": "Tiene ideas muy liberales.",
-  "rang": 281
+  "rang": 281,
+  "id": "liberal"
  },
  {
   "fremdsprache": "el logro",
   "deutsch": "die Errungenschaft, der Erfolg",
   "beispiel": "Es un gran logro para la empresa.",
-  "rang": 282
+  "rang": 282,
+  "id": "el-logro"
  },
  {
   "fremdsprache": "el cañón",
   "deutsch": "die Kanone; die Schlucht",
   "beispiel": "El Cañón del Colorado es impresionante.",
-  "rang": 283
+  "rang": 283,
+  "id": "el-canon"
  },
  {
   "fremdsprache": "la excelencia",
   "deutsch": "die Exzellenz",
   "beispiel": "Buscamos la excelencia en calidad.",
-  "rang": 284
+  "rang": 284,
+  "id": "la-excelencia"
  },
  {
   "fremdsprache": "forense",
   "deutsch": "forensisch; der Gerichtsmediziner",
   "beispiel": "El forense examinó el cadáver.",
-  "rang": 285
+  "rang": 285,
+  "id": "forense"
  },
  {
   "fremdsprache": "el/la rehén",
   "deutsch": "die Geisel",
   "beispiel": "Liberaron a todos los rehenes.",
-  "rang": 286
+  "rang": 286,
+  "id": "el-la-rehen"
  },
  {
   "fremdsprache": "el pozo",
   "deutsch": "der Brunnen; der Schacht",
   "beispiel": "Sacaban agua del pozo.",
-  "rang": 287
+  "rang": 287,
+  "id": "el-pozo"
  },
  {
   "fremdsprache": "incrementar",
   "deutsch": "erhöhen, steigern",
   "beispiel": "Queremos incrementar la producción un diez por ciento.",
-  "rang": 288
+  "rang": 288,
+  "id": "incrementar"
  },
  {
   "fremdsprache": "parlamentario/a",
   "deutsch": "parlamentarisch; der Abgeordnete",
   "beispiel": "Hubo un debate parlamentario.",
-  "rang": 289
+  "rang": 289,
+  "id": "parlamentario-a"
  },
  {
   "fremdsprache": "el pastor / la pastora",
   "deutsch": "der Hirte; der Pfarrer",
   "beispiel": "El pastor alemán es mi perro favorito.",
-  "rang": 290
+  "rang": 290,
+  "id": "el-pastor-la-pastora"
  },
  {
   "fremdsprache": "sobrar",
   "deutsch": "übrig sein, zu viel sein",
   "beispiel": "Ha sobrado mucha comida.",
-  "rang": 291
+  "rang": 291,
+  "id": "sobrar"
  },
  {
   "fremdsprache": "la flota",
   "deutsch": "die Flotte",
   "beispiel": "La empresa tiene una flota de 200 camiones.",
-  "rang": 292
+  "rang": 292,
+  "id": "la-flota"
  },
  {
   "fremdsprache": "la mejora",
   "deutsch": "die Verbesserung",
   "beispiel": "Hemos propuesto varias mejoras en el proceso.",
-  "rang": 293
+  "rang": 293,
+  "id": "la-mejora"
  },
  {
   "fremdsprache": "recurrir a",
   "deutsch": "zurückgreifen auf",
   "beispiel": "Tuvimos que recurrir a un proveedor externo.",
-  "rang": 294
+  "rang": 294,
+  "id": "recurrir-a"
  },
  {
   "fremdsprache": "chupar",
   "deutsch": "lutschen, saugen",
   "beispiel": "El niño se chupa el dedo.",
-  "rang": 295
+  "rang": 295,
+  "id": "chupar"
  },
  {
-  "fremdsprache": "descender",
+  "fremdsprache": "descender (desciendo, desciendes, descendido)",
   "deutsch": "absteigen, sinken",
   "beispiel": "Las ventas descendieron en el tercer trimestre.",
-  "rang": 296
+  "rang": 296,
+  "id": "descender"
  },
  {
   "fremdsprache": "la lanza",
   "deutsch": "die Lanze",
   "beispiel": "El caballero llevaba una lanza.",
-  "rang": 297
+  "rang": 297,
+  "id": "la-lanza"
  },
  {
   "fremdsprache": "transportar",
   "deutsch": "transportieren",
   "beispiel": "Transportamos las piezas en camión.",
-  "rang": 298
+  "rang": 298,
+  "id": "transportar"
  },
  {
-  "fremdsprache": "favorecer",
+  "fremdsprache": "favorecer (favorezco, favoreces, favorecido)",
   "deutsch": "begünstigen; stehen (Kleidung)",
   "beispiel": "Ese color te favorece mucho.",
-  "rang": 299
+  "rang": 299,
+  "id": "favorecer"
  },
  {
   "fremdsprache": "emocional",
   "deutsch": "emotional",
   "beispiel": "Fue un momento muy emocional.",
-  "rang": 300
+  "rang": 300,
+  "id": "emocional"
  },
  {
   "fremdsprache": "vincular",
   "deutsch": "verknüpfen, verbinden",
   "beispiel": "Hay que vincular el pedido con el material.",
-  "rang": 301
+  "rang": 301,
+  "id": "vincular"
  },
  {
   "fremdsprache": "la asistencia",
   "deutsch": "die Anwesenheit; die Hilfe",
   "beispiel": "La asistencia a la formación es obligatoria.",
-  "rang": 302
+  "rang": 302,
+  "id": "la-asistencia"
  },
  {
   "fremdsprache": "ajeno/a",
   "deutsch": "fremd; nicht betroffen",
   "beispiel": "No toques las cosas ajenas.",
-  "rang": 303
+  "rang": 303,
+  "id": "ajeno-a"
  },
  {
   "fremdsprache": "el funcionamiento",
   "deutsch": "die Funktionsweise, der Betrieb",
   "beispiel": "Explícame el funcionamiento de la máquina.",
-  "rang": 304
+  "rang": 304,
+  "id": "el-funcionamiento"
  },
  {
   "fremdsprache": "el asco",
   "deutsch": "der Ekel",
   "beispiel": "¡Qué asco! Hay un pelo en la sopa.",
-  "rang": 305
+  "rang": 305,
+  "id": "el-asco"
  },
  {
   "fremdsprache": "el entorno",
   "deutsch": "die Umgebung, das Umfeld",
   "beispiel": "Trabajamos en un entorno internacional.",
-  "rang": 306
+  "rang": 306,
+  "id": "el-entorno"
  },
  {
   "fremdsprache": "miserable",
   "deutsch": "elend, erbärmlich",
   "beispiel": "Llevan una vida miserable.",
-  "rang": 307
+  "rang": 307,
+  "id": "miserable"
  },
  {
   "fremdsprache": "íntimo/a",
   "deutsch": "eng, vertraut; intim",
   "beispiel": "Es mi amigo íntimo desde el colegio.",
-  "rang": 308
+  "rang": 308,
+  "id": "intimo-a"
  },
  {
   "fremdsprache": "el oficio",
   "deutsch": "das Handwerk, der Beruf",
   "beispiel": "Aprendió el oficio de carpintero.",
-  "rang": 309
+  "rang": 309,
+  "id": "el-oficio"
  },
  {
   "fremdsprache": "el bloque",
   "deutsch": "der Block",
   "beispiel": "Vivo en un bloque de pisos.",
-  "rang": 310
+  "rang": 310,
+  "id": "el-bloque"
  },
  {
   "fremdsprache": "la derrota",
   "deutsch": "die Niederlage",
   "beispiel": "Fue una derrota dolorosa.",
-  "rang": 311
+  "rang": 311,
+  "id": "la-derrota"
  },
  {
   "fremdsprache": "alterar",
   "deutsch": "verändern; aufregen",
   "beispiel": "No te alteres, no es para tanto.",
-  "rang": 312
+  "rang": 312,
+  "id": "alterar"
  },
  {
   "fremdsprache": "la estupidez",
   "deutsch": "die Dummheit",
   "beispiel": "¡Qué estupidez!",
-  "rang": 313
+  "rang": 313,
+  "id": "la-estupidez"
  },
  {
   "fremdsprache": "el dominio",
   "deutsch": "die Beherrschung; die Domain",
   "beispiel": "Tiene un buen dominio del inglés.",
-  "rang": 314
+  "rang": 314,
+  "id": "el-dominio"
  },
  {
   "fremdsprache": "la posesión",
   "deutsch": "der Besitz",
   "beispiel": "Está en posesión de los documentos.",
-  "rang": 315
+  "rang": 315,
+  "id": "la-posesion"
  },
  {
   "fremdsprache": "el hilo",
   "deutsch": "der Faden",
   "beispiel": "Se me ha perdido el hilo de la conversación.",
-  "rang": 316
+  "rang": 316,
+  "id": "el-hilo"
  },
  {
   "fremdsprache": "el costado",
   "deutsch": "die Seite, die Flanke",
   "beispiel": "Me duele el costado derecho.",
-  "rang": 317
+  "rang": 317,
+  "id": "el-costado"
  },
  {
   "fremdsprache": "programar",
   "deutsch": "programmieren; planen",
   "beispiel": "Hay que programar la producción de la semana.",
-  "rang": 318
+  "rang": 318,
+  "id": "programar"
  },
  {
   "fremdsprache": "impulsar",
   "deutsch": "vorantreiben, fördern",
   "beispiel": "El gobierno quiere impulsar el hidrógeno verde.",
-  "rang": 319
+  "rang": 319,
+  "id": "impulsar"
  },
  {
   "fremdsprache": "el cuartel",
   "deutsch": "die Kaserne",
   "beispiel": "El cuartel está a las afueras.",
-  "rang": 320
+  "rang": 320,
+  "id": "el-cuartel"
  },
  {
   "fremdsprache": "el comando",
   "deutsch": "das Kommando; der Befehl",
   "beispiel": "Escribe el comando en la consola.",
-  "rang": 321
+  "rang": 321,
+  "id": "el-comando"
  },
  {
   "fremdsprache": "la transmisión",
   "deutsch": "die Übertragung; das Getriebe",
   "beispiel": "La transmisión del partido empieza a las nueve.",
-  "rang": 322
+  "rang": 322,
+  "id": "la-transmision"
  },
  {
   "fremdsprache": "el/la portavoz",
   "deutsch": "der Sprecher, die Sprecherin",
   "beispiel": "El portavoz del gobierno habló esta mañana.",
-  "rang": 323
+  "rang": 323,
+  "id": "el-la-portavoz"
  },
  {
   "fremdsprache": "el incremento",
   "deutsch": "der Anstieg, die Erhöhung",
   "beispiel": "Hubo un incremento de costes del 15 %.",
-  "rang": 324
+  "rang": 324,
+  "id": "el-incremento"
  },
  {
   "fremdsprache": "la gravedad",
   "deutsch": "die Schwere; die Schwerkraft",
   "beispiel": "No entendían la gravedad de la situación.",
-  "rang": 325
+  "rang": 325,
+  "id": "la-gravedad"
  },
  {
   "fremdsprache": "espiritual",
   "deutsch": "geistig, spirituell",
   "beispiel": "Es una persona muy espiritual.",
-  "rang": 326
+  "rang": 326,
+  "id": "espiritual"
  },
  {
   "fremdsprache": "literalmente",
   "deutsch": "buchstäblich, wörtlich",
   "beispiel": "Estaba literalmente muerto de cansancio.",
-  "rang": 327
+  "rang": 327,
+  "id": "literalmente"
  },
  {
   "fremdsprache": "estable",
   "deutsch": "stabil",
   "beispiel": "El proceso ya es estable.",
-  "rang": 328
+  "rang": 328,
+  "id": "estable"
  },
  {
   "fremdsprache": "el/la terrorista",
   "deutsch": "der Terrorist",
   "beispiel": "Detuvieron a un grupo de terroristas.",
-  "rang": 329
+  "rang": 329,
+  "id": "el-la-terrorista"
  },
  {
   "fremdsprache": "la custodia",
   "deutsch": "das Sorgerecht; die Verwahrung",
   "beispiel": "Ella tiene la custodia de los niños.",
-  "rang": 330
+  "rang": 330,
+  "id": "la-custodia"
  },
  {
   "fremdsprache": "someter",
   "deutsch": "unterwerfen; unterziehen",
   "beispiel": "Sometieron las piezas a una prueba de presión.",
-  "rang": 331
+  "rang": 331,
+  "id": "someter"
  },
  {
   "fremdsprache": "la medalla",
   "deutsch": "die Medaille",
   "beispiel": "Ganó la medalla de oro.",
-  "rang": 332
+  "rang": 332,
+  "id": "la-medalla"
  },
  {
   "fremdsprache": "educativo/a",
   "deutsch": "Bildungs-, pädagogisch",
   "beispiel": "El sistema educativo español es diferente.",
-  "rang": 333
+  "rang": 333,
+  "id": "educativo-a"
  },
  {
   "fremdsprache": "la concepción",
   "deutsch": "die Auffassung; die Empfängnis",
   "beispiel": "Tenemos concepciones distintas del trabajo en equipo.",
-  "rang": 334
+  "rang": 334,
+  "id": "la-concepcion"
  },
  {
-  "fremdsprache": "carecer de",
+  "fremdsprache": "carecer de (carezco, careces, carecido)",
   "deutsch": "nicht haben, ermangeln",
   "beispiel": "El informe carece de datos concretos.",
-  "rang": 335
+  "rang": 335,
+  "id": "carecer-de"
  },
  {
   "fremdsprache": "compensar",
   "deutsch": "ausgleichen, sich lohnen",
   "beispiel": "No compensa ir en coche, hay mucho tráfico.",
-  "rang": 336
+  "rang": 336,
+  "id": "compensar"
  },
  {
   "fremdsprache": "la liberación",
   "deutsch": "die Befreiung, die Freigabe",
   "beispiel": "La liberación del pedido está pendiente.",
-  "rang": 337
+  "rang": 337,
+  "id": "la-liberacion"
  },
  {
   "fremdsprache": "procurar",
   "deutsch": "versuchen, sich bemühen",
   "beispiel": "Procura llegar puntual mañana.",
-  "rang": 338
+  "rang": 338,
+  "id": "procurar"
  },
  {
   "fremdsprache": "el cálculo",
   "deutsch": "die Berechnung",
   "beispiel": "El cálculo de costes está casi listo.",
-  "rang": 339
+  "rang": 339,
+  "id": "el-calculo"
  },
  {
   "fremdsprache": "torturar",
   "deutsch": "foltern, quälen",
   "beispiel": "Esta música me tortura.",
-  "rang": 340
+  "rang": 340,
+  "id": "torturar"
  },
  {
   "fremdsprache": "cesar",
   "deutsch": "aufhören; entlassen",
   "beispiel": "No cesa de llover desde ayer.",
-  "rang": 341
+  "rang": 341,
+  "id": "cesar"
  },
  {
   "fremdsprache": "acumular",
   "deutsch": "anhäufen, ansammeln",
   "beispiel": "He acumulado muchas horas extra.",
-  "rang": 342
+  "rang": 342,
+  "id": "acumular"
  },
  {
-  "fremdsprache": "atribuir",
+  "fremdsprache": "atribuir (atribuyo, atribuyes, atribuido)",
   "deutsch": "zuschreiben",
   "beispiel": "Atribuyen el error a un fallo humano.",
-  "rang": 343
+  "rang": 343,
+  "id": "atribuir"
  },
  {
-  "fremdsprache": "transferir",
+  "fremdsprache": "transferir (transfiero, transfieres, transferido)",
   "deutsch": "überweisen; übertragen",
   "beispiel": "Te transfiero el dinero mañana.",
-  "rang": 344
+  "rang": 344,
+  "id": "transferir"
  },
  {
   "fremdsprache": "el olvido",
   "deutsch": "das Vergessen, die Vergessenheit",
   "beispiel": "Fue un olvido, lo siento.",
-  "rang": 345
+  "rang": 345,
+  "id": "el-olvido"
  },
  {
   "fremdsprache": "la tripulación",
   "deutsch": "die Besatzung",
   "beispiel": "La tripulación del avión fue muy amable.",
-  "rang": 346
+  "rang": 346,
+  "id": "la-tripulacion"
  },
  {
   "fremdsprache": "proyectar",
   "deutsch": "projizieren; planen",
   "beispiel": "Proyectaron la película en la plaza.",
-  "rang": 347
+  "rang": 347,
+  "id": "proyectar"
  },
  {
   "fremdsprache": "lidiar con",
   "deutsch": "sich herumschlagen mit",
   "beispiel": "Tengo que lidiar con clientes difíciles.",
-  "rang": 348
+  "rang": 348,
+  "id": "lidiar-con"
  },
  {
   "fremdsprache": "calificar",
   "deutsch": "bewerten, benoten; bezeichnen",
   "beispiel": "Calificó la reunión de productiva.",
-  "rang": 349
+  "rang": 349,
+  "id": "calificar"
  },
  {
   "fremdsprache": "el seno",
   "deutsch": "die Brust; der Schoß, das Innere",
   "beispiel": "En el seno de la empresa hay debate.",
-  "rang": 350
+  "rang": 350,
+  "id": "el-seno"
  },
  {
   "fremdsprache": "radical",
   "deutsch": "radikal",
   "beispiel": "Hicimos un cambio radical en el proceso.",
-  "rang": 351
+  "rang": 351,
+  "id": "radical"
  },
  {
   "fremdsprache": "la presa",
   "deutsch": "der Staudamm; die Beute",
   "beispiel": "La presa está llena después de las lluvias.",
-  "rang": 352
+  "rang": 352,
+  "id": "la-presa"
  },
  {
   "fremdsprache": "finalizar",
   "deutsch": "beenden, abschließen",
   "beispiel": "El proyecto finaliza en diciembre.",
-  "rang": 353
+  "rang": 353,
+  "id": "finalizar"
  },
  {
   "fremdsprache": "el obispo",
   "deutsch": "der Bischof",
   "beispiel": "El obispo celebró la misa.",
-  "rang": 354
+  "rang": 354,
+  "id": "el-obispo"
  },
  {
   "fremdsprache": "suplicar",
   "deutsch": "anflehen",
   "beispiel": "Le suplicó que no se fuera.",
-  "rang": 355
+  "rang": 355,
+  "id": "suplicar"
  },
  {
   "fremdsprache": "cuestionar",
   "deutsch": "infrage stellen",
   "beispiel": "Nadie cuestiona su experiencia.",
-  "rang": 356
+  "rang": 356,
+  "id": "cuestionar"
  },
  {
   "fremdsprache": "cuán",
   "deutsch": "wie (sehr)",
   "beispiel": "No sabes cuán difícil es.",
-  "rang": 357
+  "rang": 357,
+  "id": "cuan"
  },
  {
   "fremdsprache": "el drama",
   "deutsch": "das Drama",
   "beispiel": "No hagas un drama de esto.",
-  "rang": 358
+  "rang": 358,
+  "id": "el-drama"
  },
  {
   "fremdsprache": "constitucional",
   "deutsch": "verfassungsmäßig",
   "beispiel": "Es un derecho constitucional.",
-  "rang": 359
+  "rang": 359,
+  "id": "constitucional"
  },
  {
   "fremdsprache": "la paliza",
   "deutsch": "die Tracht Prügel; die Schinderei",
   "beispiel": "Subir la montaña fue una paliza.",
-  "rang": 360
+  "rang": 360,
+  "id": "la-paliza"
  },
  {
   "fremdsprache": "diplomático/a",
   "deutsch": "diplomatisch; der Diplomat",
   "beispiel": "Fue muy diplomático en su respuesta.",
-  "rang": 361
+  "rang": 361,
+  "id": "diplomatico-a"
  },
  {
   "fremdsprache": "masivo/a",
   "deutsch": "massenhaft, Massen-",
   "beispiel": "Hubo una respuesta masiva a la encuesta.",
-  "rang": 362
+  "rang": 362,
+  "id": "masivo-a"
  },
  {
   "fremdsprache": "orgánico/a",
   "deutsch": "organisch, Bio-",
   "beispiel": "Compro verduras orgánicas.",
-  "rang": 363
+  "rang": 363,
+  "id": "organico-a"
  },
  {
   "fremdsprache": "la patrulla",
   "deutsch": "die Streife, die Patrouille",
   "beispiel": "Una patrulla de la policía pasó por la calle.",
-  "rang": 364
+  "rang": 364,
+  "id": "la-patrulla"
  },
  {
   "fremdsprache": "el contexto",
   "deutsch": "der Zusammenhang, der Kontext",
   "beispiel": "Hay que ver la frase en su contexto.",
-  "rang": 365
+  "rang": 365,
+  "id": "el-contexto"
  },
  {
   "fremdsprache": "inconsciente",
   "deutsch": "bewusstlos; unbewusst; leichtsinnig",
   "beispiel": "Lo encontraron inconsciente en el suelo.",
-  "rang": 366
+  "rang": 366,
+  "id": "inconsciente"
  },
  {
   "fremdsprache": "la evaluación",
   "deutsch": "die Bewertung, die Beurteilung",
   "beispiel": "La evaluación anual es en enero.",
-  "rang": 367
+  "rang": 367,
+  "id": "la-evaluacion"
  },
  {
   "fremdsprache": "la confesión",
   "deutsch": "das Geständnis; die Beichte",
   "beispiel": "La policía obtuvo una confesión.",
-  "rang": 368
+  "rang": 368,
+  "id": "la-confesion"
  },
  {
   "fremdsprache": "el aprecio",
   "deutsch": "die Wertschätzung",
   "beispiel": "Te tengo mucho aprecio.",
-  "rang": 369
+  "rang": 369,
+  "id": "el-aprecio"
  },
  {
   "fremdsprache": "aislado/a",
   "deutsch": "isoliert, abgelegen",
   "beispiel": "Viven en un pueblo aislado.",
-  "rang": 370
+  "rang": 370,
+  "id": "aislado-a"
  },
  {
   "fremdsprache": "pisar",
   "deutsch": "treten auf, betreten",
   "beispiel": "No pises el césped.",
-  "rang": 371
+  "rang": 371,
+  "id": "pisar"
  },
  {
   "fremdsprache": "alzar",
   "deutsch": "heben, erheben",
   "beispiel": "Alzó la voz para que todos le oyeran.",
-  "rang": 372
+  "rang": 372,
+  "id": "alzar"
  },
  {
   "fremdsprache": "republicano/a",
   "deutsch": "republikanisch",
   "beispiel": "La bandera republicana tenía tres colores.",
-  "rang": 373
+  "rang": 373,
+  "id": "republicano-a"
  },
  {
   "fremdsprache": "el aplauso",
   "deutsch": "der Beifall",
   "beispiel": "Recibió un gran aplauso.",
-  "rang": 374
+  "rang": 374,
+  "id": "el-aplauso"
  },
  {
   "fremdsprache": "el/la delincuente",
   "deutsch": "der Straftäter, der Kriminelle",
   "beispiel": "Detuvieron al delincuente en el aeropuerto.",
-  "rang": 375
+  "rang": 375,
+  "id": "el-la-delincuente"
  },
  {
   "fremdsprache": "la negativa",
   "deutsch": "die Weigerung, die Absage",
   "beispiel": "Su negativa a colaborar sorprendió a todos.",
-  "rang": 376
+  "rang": 376,
+  "id": "la-negativa"
  },
  {
   "fremdsprache": "el oxígeno",
   "deutsch": "der Sauerstoff",
   "beispiel": "El agua está formada por hidrógeno y oxígeno.",
-  "rang": 377
+  "rang": 377,
+  "id": "el-oxigeno"
  },
  {
   "fremdsprache": "la respiración",
   "deutsch": "die Atmung",
   "beispiel": "Contén la respiración.",
-  "rang": 378
+  "rang": 378,
+  "id": "la-respiracion"
  },
  {
   "fremdsprache": "colaborar",
   "deutsch": "zusammenarbeiten, mitwirken",
   "beispiel": "Colaboramos con un proveedor de Valencia.",
-  "rang": 379
+  "rang": 379,
+  "id": "colaborar"
  },
  {
   "fremdsprache": "el sirviente / la sirvienta",
   "deutsch": "der Diener",
   "beispiel": "El sirviente abrió la puerta.",
-  "rang": 380
+  "rang": 380,
+  "id": "el-sirviente-la-sirvienta"
  },
  {
   "fremdsprache": "cardíaco/a",
   "deutsch": "Herz-",
   "beispiel": "Sufrió un paro cardíaco.",
-  "rang": 381
+  "rang": 381,
+  "id": "cardiaco-a"
  },
  {
   "fremdsprache": "la reducción",
   "deutsch": "die Senkung, die Reduzierung",
   "beispiel": "Buscamos una reducción de costes.",
-  "rang": 382
+  "rang": 382,
+  "id": "la-reduccion"
  },
  {
   "fremdsprache": "el escape",
   "deutsch": "das Entweichen; der Auspuff",
   "beispiel": "Hay un escape de gas.",
-  "rang": 383
+  "rang": 383,
+  "id": "el-escape"
  },
  {
   "fremdsprache": "gráfico/a",
   "deutsch": "grafisch; die Grafik",
   "beispiel": "Este gráfico muestra la evolución de las ventas.",
-  "rang": 384
+  "rang": 384,
+  "id": "grafico-a"
  },
  {
   "fremdsprache": "el acero",
   "deutsch": "der Stahl",
   "beispiel": "La válvula es de acero inoxidable.",
-  "rang": 385
+  "rang": 385,
+  "id": "el-acero"
  },
  {
   "fremdsprache": "apresurarse",
   "deutsch": "sich beeilen",
   "beispiel": "No te apresures, tenemos tiempo.",
-  "rang": 386
+  "rang": 386,
+  "id": "apresurarse"
  },
  {
   "fremdsprache": "adonde",
   "deutsch": "wohin",
   "beispiel": "Iré adonde tú vayas.",
-  "rang": 387
+  "rang": 387,
+  "id": "adonde"
  },
  {
   "fremdsprache": "la desaparición",
   "deutsch": "das Verschwinden",
   "beispiel": "La desaparición del niño preocupó al pueblo.",
-  "rang": 388
+  "rang": 388,
+  "id": "la-desaparicion"
  },
  {
   "fremdsprache": "el relato",
   "deutsch": "die Erzählung, der Bericht",
   "beispiel": "Escribió un relato corto.",
-  "rang": 389
+  "rang": 389,
+  "id": "el-relato"
  },
  {
   "fremdsprache": "el macho",
   "deutsch": "das Männchen; der Macho",
   "beispiel": "El macho es más grande que la hembra.",
-  "rang": 390
+  "rang": 390,
+  "id": "el-macho"
  },
  {
   "fremdsprache": "invisible",
   "deutsch": "unsichtbar",
   "beispiel": "Es un problema invisible pero real.",
-  "rang": 391
+  "rang": 391,
+  "id": "invisible"
  },
  {
   "fremdsprache": "la advertencia",
   "deutsch": "die Warnung",
   "beispiel": "No hizo caso de la advertencia.",
-  "rang": 392
+  "rang": 392,
+  "id": "la-advertencia"
  },
  {
-  "fremdsprache": "influir en",
+  "fremdsprache": "influir en (influyo, influyes, influido)",
   "deutsch": "beeinflussen",
   "beispiel": "El tiempo influye en mi estado de ánimo.",
-  "rang": 393
+  "rang": 393,
+  "id": "influir-en"
  },
  {
   "fremdsprache": "aplastar",
   "deutsch": "zerquetschen, plattdrücken",
   "beispiel": "La caja aplastó los tomates.",
-  "rang": 394
+  "rang": 394,
+  "id": "aplastar"
  },
  {
   "fremdsprache": "tecnológico/a",
   "deutsch": "technologisch",
   "beispiel": "Es una empresa tecnológica.",
-  "rang": 395
+  "rang": 395,
+  "id": "tecnologico-a"
  },
  {
   "fremdsprache": "académico/a",
   "deutsch": "akademisch",
   "beispiel": "Tiene una carrera académica brillante.",
-  "rang": 396
+  "rang": 396,
+  "id": "academico-a"
  },
  {
   "fremdsprache": "el decreto",
   "deutsch": "der Erlass, die Verordnung",
   "beispiel": "El gobierno aprobó un nuevo decreto.",
-  "rang": 397
+  "rang": 397,
+  "id": "el-decreto"
  },
  {
   "fremdsprache": "el abuso",
   "deutsch": "der Missbrauch",
   "beispiel": "Es un abuso de poder.",
-  "rang": 398
+  "rang": 398,
+  "id": "el-abuso"
  },
  {
   "fremdsprache": "afrontar",
   "deutsch": "sich stellen, bewältigen",
   "beispiel": "Hay que afrontar los problemas.",
-  "rang": 399
+  "rang": 399,
+  "id": "afrontar"
  },
  {
   "fremdsprache": "la escritura",
   "deutsch": "die Schrift; die Urkunde",
   "beispiel": "Firmamos la escritura de la casa.",
-  "rang": 400
+  "rang": 400,
+  "id": "la-escritura"
  },
  {
   "fremdsprache": "el rango",
   "deutsch": "der Rang; der Bereich",
   "beispiel": "El valor está dentro del rango de tolerancia.",
-  "rang": 401
+  "rang": 401,
+  "id": "el-rango"
  },
  {
   "fremdsprache": "apuñalar",
   "deutsch": "erstechen",
   "beispiel": "Lo apuñalaron en la calle.",
-  "rang": 402
+  "rang": 402,
+  "id": "apunalar"
  },
  {
   "fremdsprache": "la traición",
   "deutsch": "der Verrat",
   "beispiel": "Lo vivió como una traición.",
-  "rang": 403
+  "rang": 403,
+  "id": "la-traicion"
  },
  {
   "fremdsprache": "el escudo",
   "deutsch": "das Wappen; der Schild",
   "beispiel": "El escudo de la ciudad es un león.",
-  "rang": 404
+  "rang": 404,
+  "id": "el-escudo"
  },
  {
-  "fremdsprache": "padecer",
+  "fremdsprache": "padecer (padezco, padeces, padecido)",
   "deutsch": "leiden (an)",
   "beispiel": "Padece de diabetes.",
-  "rang": 405
+  "rang": 405,
+  "id": "padecer"
  },
  {
   "fremdsprache": "el retiro",
   "deutsch": "der Ruhestand; der Rückzug",
   "beispiel": "Disfruta de su retiro en la costa.",
-  "rang": 406
+  "rang": 406,
+  "id": "el-retiro"
  },
  {
-  "fremdsprache": "distribuir",
+  "fremdsprache": "distribuir (distribuyo, distribuyes, distribuido)",
   "deutsch": "verteilen",
   "beispiel": "Distribuimos los productos en toda Europa.",
-  "rang": 407
+  "rang": 407,
+  "id": "distribuir"
  },
  {
   "fremdsprache": "ejemplar",
   "deutsch": "vorbildlich; das Exemplar",
   "beispiel": "Es un trabajador ejemplar.",
-  "rang": 408
+  "rang": 408,
+  "id": "ejemplar"
  },
  {
   "fremdsprache": "el muelle",
   "deutsch": "der Kai; die Feder",
   "beispiel": "El barco está en el muelle.",
-  "rang": 409
+  "rang": 409,
+  "id": "el-muelle"
  },
  {
   "fremdsprache": "la creencia",
   "deutsch": "der Glaube, die Überzeugung",
   "beispiel": "Respeto todas las creencias.",
-  "rang": 410
+  "rang": 410,
+  "id": "la-creencia"
  },
  {
   "fremdsprache": "el rasgo",
   "deutsch": "der Zug, das Merkmal",
   "beispiel": "Tiene rasgos de su padre.",
-  "rang": 411
+  "rang": 411,
+  "id": "el-rasgo"
  },
  {
   "fremdsprache": "el vidrio",
   "deutsch": "das Glas",
   "beispiel": "Separa el vidrio del resto de la basura.",
-  "rang": 412
+  "rang": 412,
+  "id": "el-vidrio"
  },
  {
   "fremdsprache": "la renta",
   "deutsch": "das Einkommen; die Miete",
   "beispiel": "Tengo que hacer la declaración de la renta.",
-  "rang": 413
+  "rang": 413,
+  "id": "la-renta"
  },
  {
   "fremdsprache": "la tristeza",
   "deutsch": "die Traurigkeit",
   "beispiel": "Sintió una gran tristeza.",
-  "rang": 414
+  "rang": 414,
+  "id": "la-tristeza"
  },
  {
   "fremdsprache": "egoísta",
   "deutsch": "egoistisch",
   "beispiel": "No seas egoísta y comparte.",
-  "rang": 415
+  "rang": 415,
+  "id": "egoista"
  },
  {
   "fremdsprache": "presidir",
   "deutsch": "vorsitzen",
   "beispiel": "El director preside la reunión.",
-  "rang": 416
+  "rang": 416,
+  "id": "presidir"
  },
  {
   "fremdsprache": "el embarazo",
   "deutsch": "die Schwangerschaft",
   "beispiel": "El embarazo fue sin complicaciones.",
-  "rang": 417
+  "rang": 417,
+  "id": "el-embarazo"
  },
  {
   "fremdsprache": "existente",
   "deutsch": "bestehend, vorhanden",
   "beispiel": "Aprovechamos la infraestructura existente.",
-  "rang": 418
+  "rang": 418,
+  "id": "existente"
  },
  {
   "fremdsprache": "el protocolo",
   "deutsch": "das Protokoll",
   "beispiel": "Seguimos el protocolo de seguridad.",
-  "rang": 419
+  "rang": 419,
+  "id": "el-protocolo"
  },
  {
   "fremdsprache": "protestar",
   "deutsch": "protestieren, sich beschweren",
   "beispiel": "Los vecinos protestaron por el ruido.",
-  "rang": 420
+  "rang": 420,
+  "id": "protestar"
  },
  {
   "fremdsprache": "la caridad",
   "deutsch": "die Wohltätigkeit",
   "beispiel": "Donaron el dinero a caridad.",
-  "rang": 421
+  "rang": 421,
+  "id": "la-caridad"
  },
  {
   "fremdsprache": "el esquema",
   "deutsch": "das Schema, die Übersicht",
   "beispiel": "Haz un esquema del proceso.",
-  "rang": 422
+  "rang": 422,
+  "id": "el-esquema"
  },
  {
   "fremdsprache": "la jugada",
   "deutsch": "der Spielzug; der Schachzug",
   "beispiel": "Fue una buena jugada.",
-  "rang": 423
+  "rang": 423,
+  "id": "la-jugada"
  },
  {
   "fremdsprache": "desplazar",
   "deutsch": "verschieben, verdrängen",
   "beispiel": "Desplazamos la reunión al jueves.",
-  "rang": 424
+  "rang": 424,
+  "id": "desplazar"
  },
  {
   "fremdsprache": "desplazarse",
   "deutsch": "sich fortbewegen, pendeln",
   "beispiel": "Me desplazo al trabajo en coche.",
-  "rang": 425
+  "rang": 425,
+  "id": "desplazarse"
  },
  {
   "fremdsprache": "remoto/a",
   "deutsch": "entfernt, abgelegen",
   "beispiel": "Trabajo en remoto dos días a la semana.",
-  "rang": 426
+  "rang": 426,
+  "id": "remoto-a"
  },
  {
   "fremdsprache": "tierno/a",
   "deutsch": "zart; zärtlich, liebevoll",
   "beispiel": "La carne está muy tierna.",
-  "rang": 427
+  "rang": 427,
+  "id": "tierno-a"
  },
  {
   "fremdsprache": "el municipio",
   "deutsch": "die Gemeinde",
   "beispiel": "Neunkirchen es un municipio del Sarre.",
-  "rang": 428
+  "rang": 428,
+  "id": "el-municipio"
  },
  {
   "fremdsprache": "inspirar",
   "deutsch": "inspirieren; einatmen",
   "beispiel": "Su historia me inspiró.",
-  "rang": 429
+  "rang": 429,
+  "id": "inspirar"
  },
  {
   "fremdsprache": "el niñero / la niñera",
   "deutsch": "der Babysitter",
   "beispiel": "Buscamos una niñera para los sábados.",
-  "rang": 430
+  "rang": 430,
+  "id": "el-ninero-la-ninera"
  },
  {
   "fremdsprache": "la rutina",
   "deutsch": "die Routine",
   "beispiel": "Me gusta tener una rutina por la mañana.",
-  "rang": 431
+  "rang": 431,
+  "id": "la-rutina"
  },
  {
   "fremdsprache": "la orilla",
   "deutsch": "das Ufer",
   "beispiel": "Paseamos por la orilla del río.",
-  "rang": 432
+  "rang": 432,
+  "id": "la-orilla"
  },
  {
   "fremdsprache": "el comunicado",
   "deutsch": "die Mitteilung, das Kommuniqué",
   "beispiel": "La empresa publicó un comunicado.",
-  "rang": 433
+  "rang": 433,
+  "id": "el-comunicado"
  },
  {
   "fremdsprache": "supremo/a",
   "deutsch": "oberste(r), höchste(r)",
   "beispiel": "El Tribunal Supremo dictó sentencia.",
-  "rang": 434
+  "rang": 434,
+  "id": "supremo-a"
  },
  {
   "fremdsprache": "soplar",
   "deutsch": "blasen, wehen",
   "beispiel": "Sopla mucho viento hoy.",
-  "rang": 435
+  "rang": 435,
+  "id": "soplar"
  },
  {
-  "fremdsprache": "evaluar",
+  "fremdsprache": "evaluar (evalúo, evalúas, evaluado)",
   "deutsch": "bewerten, auswerten",
   "beispiel": "Tenemos que evaluar los riesgos.",
-  "rang": 436
+  "rang": 436,
+  "id": "evaluar"
  },
  {
   "fremdsprache": "la secuencia",
   "deutsch": "die Abfolge, die Sequenz",
   "beispiel": "La secuencia de montaje es importante.",
-  "rang": 437
+  "rang": 437,
+  "id": "la-secuencia"
  },
  {
   "fremdsprache": "la realización",
   "deutsch": "die Durchführung, die Umsetzung",
   "beispiel": "La realización del proyecto llevó dos años.",
-  "rang": 438
+  "rang": 438,
+  "id": "la-realizacion"
  },
  {
   "fremdsprache": "el huésped / la huésped",
   "deutsch": "der Gast",
   "beispiel": "El hotel tiene cien huéspedes.",
-  "rang": 439
+  "rang": 439,
+  "id": "el-huesped-la-huesped"
  },
  {
   "fremdsprache": "el refuerzo",
   "deutsch": "die Verstärkung",
   "beispiel": "Necesitamos refuerzos en el turno de noche.",
-  "rang": 440
+  "rang": 440,
+  "id": "el-refuerzo"
  },
  {
   "fremdsprache": "designar",
   "deutsch": "ernennen, bestimmen",
   "beispiel": "Lo designaron responsable del proyecto.",
-  "rang": 441
+  "rang": 441,
+  "id": "designar"
  },
  {
   "fremdsprache": "el varón",
   "deutsch": "der Mann (männlich)",
   "beispiel": "Tienen dos hijos varones.",
-  "rang": 442
+  "rang": 442,
+  "id": "el-varon"
  },
  {
   "fremdsprache": "gozar de",
   "deutsch": "genießen",
   "beispiel": "Goza de buena salud.",
-  "rang": 443
+  "rang": 443,
+  "id": "gozar-de"
  },
  {
   "fremdsprache": "el pirata",
   "deutsch": "der Pirat",
   "beispiel": "Los piratas atacaron el barco.",
-  "rang": 444
+  "rang": 444,
+  "id": "el-pirata"
  },
  {
   "fremdsprache": "el/la residente",
   "deutsch": "der Bewohner; der Assistenzarzt",
   "beispiel": "Los residentes del edificio se quejaron.",
-  "rang": 445
+  "rang": 445,
+  "id": "el-la-residente"
  },
  {
   "fremdsprache": "la tortura",
   "deutsch": "die Folter, die Qual",
   "beispiel": "Esta reunión es una tortura.",
-  "rang": 446
+  "rang": 446,
+  "id": "la-tortura"
  },
  {
   "fremdsprache": "la plataforma",
   "deutsch": "die Plattform",
   "beispiel": "Usamos una plataforma digital para los pedidos.",
-  "rang": 447
+  "rang": 447,
+  "id": "la-plataforma"
  },
  {
   "fremdsprache": "explorar",
   "deutsch": "erkunden",
   "beispiel": "Queremos explorar nuevos mercados.",
-  "rang": 448
+  "rang": 448,
+  "id": "explorar"
  },
  {
   "fremdsprache": "el pasaje",
   "deutsch": "das Ticket (Flug/Schiff); die Passage",
   "beispiel": "Compré el pasaje a Bogotá.",
-  "rang": 449
+  "rang": 449,
+  "id": "el-pasaje"
  },
  {
   "fremdsprache": "el récord",
   "deutsch": "der Rekord",
   "beispiel": "Batió el récord mundial.",
-  "rang": 450
+  "rang": 450,
+  "id": "el-record"
  },
  {
   "fremdsprache": "severo/a",
   "deutsch": "streng; schwer",
   "beispiel": "El profesor era muy severo.",
-  "rang": 451
+  "rang": 451,
+  "id": "severo-a"
  },
  {
   "fremdsprache": "desperdiciar",
   "deutsch": "verschwenden",
   "beispiel": "No desperdicies la comida.",
-  "rang": 452
+  "rang": 452,
+  "id": "desperdiciar"
  },
  {
   "fremdsprache": "el delegado / la delegada",
   "deutsch": "der Delegierte, der Vertreter",
   "beispiel": "Es el delegado sindical de la planta.",
-  "rang": 453
+  "rang": 453,
+  "id": "el-delegado-la-delegada"
  },
  {
   "fremdsprache": "el suceso",
   "deutsch": "das Ereignis, der Vorfall",
   "beispiel": "La sección de sucesos del periódico.",
-  "rang": 454
+  "rang": 454,
+  "id": "el-suceso"
  },
  {
   "fremdsprache": "la esencia",
   "deutsch": "das Wesen, die Essenz",
   "beispiel": "Esa es la esencia del problema.",
-  "rang": 455
+  "rang": 455,
+  "id": "la-esencia"
  },
  {
   "fremdsprache": "figurar",
   "deutsch": "erscheinen, aufgeführt sein",
   "beispiel": "Su nombre no figura en la lista.",
-  "rang": 456
+  "rang": 456,
+  "id": "figurar"
  },
  {
   "fremdsprache": "comunitario/a",
   "deutsch": "Gemeinschafts-; EU-",
   "beispiel": "Es una norma comunitaria.",
-  "rang": 457
+  "rang": 457,
+  "id": "comunitario-a"
  },
  {
   "fremdsprache": "el apartado",
   "deutsch": "der Abschnitt; das Postfach",
   "beispiel": "Ver el apartado 3 del contrato.",
-  "rang": 458
+  "rang": 458,
+  "id": "el-apartado"
  },
  {
   "fremdsprache": "el coraje",
   "deutsch": "der Mut; die Wut",
   "beispiel": "Hace falta coraje para decir la verdad.",
-  "rang": 459
+  "rang": 459,
+  "id": "el-coraje"
  },
  {
   "fremdsprache": "la autorización",
   "deutsch": "die Genehmigung",
   "beispiel": "Necesitas autorización para entrar.",
-  "rang": 460
+  "rang": 460,
+  "id": "la-autorizacion"
  },
  {
   "fremdsprache": "la cualidad",
   "deutsch": "die Eigenschaft",
   "beispiel": "La paciencia es una de sus cualidades.",
-  "rang": 461
+  "rang": 461,
+  "id": "la-cualidad"
  },
  {
   "fremdsprache": "financiar",
   "deutsch": "finanzieren",
   "beispiel": "El banco financia el proyecto.",
-  "rang": 462
+  "rang": 462,
+  "id": "financiar"
  },
  {
   "fremdsprache": "la cima",
   "deutsch": "der Gipfel",
   "beispiel": "Llegamos a la cima del Teide.",
-  "rang": 463
+  "rang": 463,
+  "id": "la-cima"
  },
  {
   "fremdsprache": "oriental",
   "deutsch": "östlich, orientalisch",
   "beispiel": "Viven en la parte oriental de la ciudad.",
-  "rang": 464
+  "rang": 464,
+  "id": "oriental"
  },
  {
   "fremdsprache": "la angustia",
   "deutsch": "die Angst, die Beklemmung",
   "beispiel": "Sentí angustia antes del examen.",
-  "rang": 465
+  "rang": 465,
+  "id": "la-angustia"
  },
  {
   "fremdsprache": "la localidad",
   "deutsch": "der Ort; die Eintrittskarte",
   "beispiel": "Es una pequeña localidad de Galicia.",
-  "rang": 466
+  "rang": 466,
+  "id": "la-localidad"
  },
  {
-  "fremdsprache": "enloquecer",
+  "fremdsprache": "enloquecer (enloquezco, enloqueces, enloquecido)",
   "deutsch": "verrückt werden",
   "beispiel": "Este ruido me hace enloquecer.",
-  "rang": 467
+  "rang": 467,
+  "id": "enloquecer"
  },
  {
   "fremdsprache": "penetrar",
   "deutsch": "eindringen",
   "beispiel": "El agua penetró por el techo.",
-  "rang": 468
+  "rang": 468,
+  "id": "penetrar"
  },
  {
   "fremdsprache": "doméstico/a",
   "deutsch": "häuslich, Haus-",
   "beispiel": "Las tareas domésticas se reparten.",
-  "rang": 469
+  "rang": 469,
+  "id": "domestico-a"
  },
  {
   "fremdsprache": "la renuncia",
   "deutsch": "der Verzicht; die Kündigung",
   "beispiel": "Presentó su renuncia ayer.",
-  "rang": 470
+  "rang": 470,
+  "id": "la-renuncia"
  },
  {
   "fremdsprache": "el callejón",
   "deutsch": "die Gasse",
   "beispiel": "Es un callejón sin salida.",
-  "rang": 471
+  "rang": 471,
+  "id": "el-callejon"
  },
  {
   "fremdsprache": "el misil",
   "deutsch": "die Rakete (Waffe)",
   "beispiel": "Lanzaron un misil.",
-  "rang": 472
+  "rang": 472,
+  "id": "el-misil"
  },
  {
   "fremdsprache": "el/la psiquiatra",
   "deutsch": "der Psychiater",
   "beispiel": "Va al psiquiatra cada mes.",
-  "rang": 473
+  "rang": 473,
+  "id": "el-la-psiquiatra"
  },
  {
   "fremdsprache": "el importe",
   "deutsch": "der Betrag",
   "beispiel": "El importe total es de 450 euros.",
-  "rang": 474
+  "rang": 474,
+  "id": "el-importe"
  },
  {
   "fremdsprache": "la integración",
   "deutsch": "die Integration",
   "beispiel": "La integración de los nuevos empleados fue rápida.",
-  "rang": 475
+  "rang": 475,
+  "id": "la-integracion"
  },
  {
   "fremdsprache": "el trastorno",
   "deutsch": "die Störung",
   "beispiel": "Tiene un trastorno del sueño.",
-  "rang": 476
+  "rang": 476,
+  "id": "el-trastorno"
  },
  {
   "fremdsprache": "la jaula",
   "deutsch": "der Käfig",
   "beispiel": "El pájaro está en la jaula.",
-  "rang": 477
+  "rang": 477,
+  "id": "la-jaula"
  },
  {
   "fremdsprache": "creciente",
   "deutsch": "wachsend, zunehmend",
   "beispiel": "Hay una demanda creciente de hidrógeno.",
-  "rang": 478
+  "rang": 478,
+  "id": "creciente"
  },
  {
   "fremdsprache": "la galaxia",
   "deutsch": "die Galaxie",
   "beispiel": "Nuestra galaxia es la Vía Láctea.",
-  "rang": 479
+  "rang": 479,
+  "id": "la-galaxia"
  },
  {
   "fremdsprache": "el pagaré",
   "deutsch": "der Schuldschein",
   "beispiel": "Firmó un pagaré a 90 días.",
-  "rang": 480
+  "rang": 480,
+  "id": "el-pagare"
  },
  {
   "fremdsprache": "el azar",
   "deutsch": "der Zufall",
   "beispiel": "Lo encontré por azar.",
-  "rang": 481
+  "rang": 481,
+  "id": "el-azar"
  },
  {
   "fremdsprache": "la ubicación",
   "deutsch": "der Standort, die Lage",
   "beispiel": "Envíame tu ubicación.",
-  "rang": 482
+  "rang": 482,
+  "id": "la-ubicacion"
  },
  {
   "fremdsprache": "el hígado",
   "deutsch": "die Leber",
   "beispiel": "El alcohol daña el hígado.",
-  "rang": 483
+  "rang": 483,
+  "id": "el-higado"
  },
  {
   "fremdsprache": "la pandilla",
   "deutsch": "die Clique, die Bande",
   "beispiel": "Salgo con mi pandilla de siempre.",
-  "rang": 484
+  "rang": 484,
+  "id": "la-pandilla"
  },
  {
-  "fremdsprache": "acoger",
+  "fremdsprache": "acoger (acojo, acoges, acogido)",
   "deutsch": "aufnehmen",
   "beispiel": "La ciudad acoge a muchos refugiados.",
-  "rang": 485
+  "rang": 485,
+  "id": "acoger"
  },
  {
   "fremdsprache": "el engaño",
   "deutsch": "der Betrug, die Täuschung",
   "beispiel": "Todo fue un engaño.",
-  "rang": 486
+  "rang": 486,
+  "id": "el-engano"
  },
  {
-  "fremdsprache": "interferir",
+  "fremdsprache": "interferir (interfiero, interfieres, interferido)",
   "deutsch": "sich einmischen, stören",
   "beispiel": "No quiero interferir en tu decisión.",
-  "rang": 487
+  "rang": 487,
+  "id": "interferir"
  },
  {
   "fremdsprache": "la miseria",
   "deutsch": "das Elend; der Hungerlohn",
   "beispiel": "Le pagan una miseria.",
-  "rang": 488
+  "rang": 488,
+  "id": "la-miseria"
  },
  {
   "fremdsprache": "el convenio",
   "deutsch": "das Abkommen; der Tarifvertrag",
   "beispiel": "El convenio colectivo se firmó ayer.",
-  "rang": 489
+  "rang": 489,
+  "id": "el-convenio"
  },
  {
   "fremdsprache": "el rechazo",
   "deutsch": "die Ablehnung",
   "beispiel": "Hubo un rechazo general a la propuesta.",
-  "rang": 490
+  "rang": 490,
+  "id": "el-rechazo"
  },
  {
   "fremdsprache": "la radiación",
   "deutsch": "die Strahlung",
   "beispiel": "La radiación solar es fuerte hoy.",
-  "rang": 491
+  "rang": 491,
+  "id": "la-radiacion"
  },
  {
   "fremdsprache": "prender",
   "deutsch": "anzünden; anschalten (Lat.am.)",
   "beispiel": "Prende la luz, por favor.",
-  "rang": 492
+  "rang": 492,
+  "id": "prender"
  },
  {
   "fremdsprache": "contemporáneo/a",
   "deutsch": "zeitgenössisch",
   "beispiel": "Me gusta el arte contemporáneo.",
-  "rang": 493
+  "rang": 493,
+  "id": "contemporaneo-a"
  },
  {
   "fremdsprache": "acariciar",
   "deutsch": "streicheln",
   "beispiel": "El niño acariciaba al gato.",
-  "rang": 494
+  "rang": 494,
+  "id": "acariciar"
  },
  {
   "fremdsprache": "la porquería",
   "deutsch": "der Mist, der Dreck",
   "beispiel": "Esta impresora es una porquería.",
-  "rang": 495
+  "rang": 495,
+  "id": "la-porqueria"
  },
  {
   "fremdsprache": "la modificación",
   "deutsch": "die Änderung",
   "beispiel": "Hicimos una modificación en el diseño.",
-  "rang": 496
+  "rang": 496,
+  "id": "la-modificacion"
  },
  {
   "fremdsprache": "el chófer",
   "deutsch": "der Fahrer, der Chauffeur",
   "beispiel": "El chófer nos llevó al aeropuerto.",
-  "rang": 497
+  "rang": 497,
+  "id": "el-chofer"
  },
  {
-  "fremdsprache": "espiar",
+  "fremdsprache": "espiar (espío, espías, espiado)",
   "deutsch": "spionieren",
   "beispiel": "Me siento espiado.",
-  "rang": 498
+  "rang": 498,
+  "id": "espiar"
  },
  {
   "fremdsprache": "administrar",
   "deutsch": "verwalten",
   "beispiel": "Ella administra el dinero de la familia.",
-  "rang": 499
+  "rang": 499,
+  "id": "administrar"
  },
  {
   "fremdsprache": "difundir",
   "deutsch": "verbreiten",
   "beispiel": "La noticia se difundió rápidamente.",
-  "rang": 500
+  "rang": 500,
+  "id": "difundir"
  },
  {
   "fremdsprache": "inevitable",
   "deutsch": "unvermeidlich",
   "beispiel": "Un retraso es inevitable.",
-  "rang": 501
+  "rang": 501,
+  "id": "inevitable"
  },
  {
   "fremdsprache": "la coartada",
   "deutsch": "das Alibi",
   "beispiel": "El sospechoso tiene coartada.",
-  "rang": 502
+  "rang": 502,
+  "id": "la-coartada"
  },
  {
   "fremdsprache": "la inmunidad",
   "deutsch": "die Immunität",
   "beispiel": "La vacuna da inmunidad.",
-  "rang": 503
+  "rang": 503,
+  "id": "la-inmunidad"
  },
  {
   "fremdsprache": "elaborar",
   "deutsch": "ausarbeiten, herstellen",
   "beispiel": "Estamos elaborando un nuevo plan.",
-  "rang": 504
+  "rang": 504,
+  "id": "elaborar"
  },
  {
   "fremdsprache": "donar",
   "deutsch": "spenden",
   "beispiel": "Dono sangre dos veces al año.",
-  "rang": 505
+  "rang": 505,
+  "id": "donar"
  },
  {
   "fremdsprache": "la emisión",
   "deutsch": "die Ausstrahlung; die Emission",
   "beispiel": "Hay que reducir las emisiones de CO₂.",
-  "rang": 506
+  "rang": 506,
+  "id": "la-emision"
  },
  {
   "fremdsprache": "el chaval / la chavala",
   "deutsch": "der Junge, das Mädchen (ugs.)",
   "beispiel": "Es un chaval muy majo.",
-  "rang": 507
+  "rang": 507,
+  "id": "el-chaval-la-chavala"
  },
  {
   "fremdsprache": "el creador / la creadora",
   "deutsch": "der Schöpfer, der Urheber",
   "beispiel": "El creador de la serie es español.",
-  "rang": 508
+  "rang": 508,
+  "id": "el-creador-la-creadora"
  },
  {
   "fremdsprache": "la votación",
   "deutsch": "die Abstimmung",
   "beispiel": "La votación será el martes.",
-  "rang": 509
+  "rang": 509,
+  "id": "la-votacion"
  },
  {
   "fremdsprache": "aproximarse",
   "deutsch": "sich nähern",
   "beispiel": "Se aproxima una tormenta.",
-  "rang": 510
+  "rang": 510,
+  "id": "aproximarse"
  },
  {
   "fremdsprache": "el/la concejal",
   "deutsch": "der Stadtrat (Person)",
   "beispiel": "El concejal de urbanismo inauguró la calle.",
-  "rang": 511
+  "rang": 511,
+  "id": "el-la-concejal"
  },
  {
   "fremdsprache": "ambiental",
   "deutsch": "Umwelt-",
   "beispiel": "Tiene un gran impacto ambiental.",
-  "rang": 512
+  "rang": 512,
+  "id": "ambiental"
  },
  {
   "fremdsprache": "grosero/a",
   "deutsch": "unhöflich, grob",
   "beispiel": "No seas grosero con el camarero.",
-  "rang": 513
+  "rang": 513,
+  "id": "grosero-a"
  },
  {
   "fremdsprache": "activar",
   "deutsch": "aktivieren",
   "beispiel": "Activa la alarma antes de salir.",
-  "rang": 514
+  "rang": 514,
+  "id": "activar"
  },
  {
   "fremdsprache": "el síndrome",
   "deutsch": "das Syndrom",
   "beispiel": "Sufre síndrome de burnout.",
-  "rang": 515
+  "rang": 515,
+  "id": "el-sindrome"
  },
  {
-  "fremdsprache": "desafiar",
+  "fremdsprache": "desafiar (desafío, desafías, desafiado)",
   "deutsch": "herausfordern, trotzen",
   "beispiel": "Desafió a su jefe en la reunión.",
-  "rang": 516
+  "rang": 516,
+  "id": "desafiar"
  },
  {
   "fremdsprache": "asomarse",
   "deutsch": "sich hinauslehnen, hinausschauen",
   "beispiel": "No te asomes por la ventana.",
-  "rang": 517
+  "rang": 517,
+  "id": "asomarse"
  },
  {
   "fremdsprache": "el/la cómplice",
   "deutsch": "der Komplize",
   "beispiel": "Fue cómplice del robo.",
-  "rang": 518
+  "rang": 518,
+  "id": "el-la-complice"
  },
  {
   "fremdsprache": "el hechizo",
   "deutsch": "der Zauber",
   "beispiel": "Rompió el hechizo.",
-  "rang": 519
+  "rang": 519,
+  "id": "el-hechizo"
  },
  {
   "fremdsprache": "sindical",
   "deutsch": "gewerkschaftlich",
   "beispiel": "Es representante sindical.",
-  "rang": 520
+  "rang": 520,
+  "id": "sindical"
  },
  {
   "fremdsprache": "el terrorismo",
   "deutsch": "der Terrorismus",
   "beispiel": "La lucha contra el terrorismo.",
-  "rang": 521
+  "rang": 521,
+  "id": "el-terrorismo"
  },
  {
   "fremdsprache": "africano/a",
   "deutsch": "afrikanisch",
   "beispiel": "La cultura africana es muy rica.",
-  "rang": 522
+  "rang": 522,
+  "id": "africano-a"
  },
  {
   "fremdsprache": "el casino",
   "deutsch": "das Casino",
   "beispiel": "Perdió todo su dinero en el casino.",
-  "rang": 523
+  "rang": 523,
+  "id": "el-casino"
  },
  {
   "fremdsprache": "crudo/a",
   "deutsch": "roh; hart",
   "beispiel": "No me gusta el pescado crudo.",
-  "rang": 524
+  "rang": 524,
+  "id": "crudo-a"
  },
  {
   "fremdsprache": "destacado/a",
   "deutsch": "herausragend",
   "beispiel": "Es un científico destacado.",
-  "rang": 525
+  "rang": 525,
+  "id": "destacado-a"
  },
  {
   "fremdsprache": "el novato / la novata",
   "deutsch": "der Neuling",
   "beispiel": "Soy novato en esto.",
-  "rang": 526
+  "rang": 526,
+  "id": "el-novato-la-novata"
  },
  {
   "fremdsprache": "alcohólico/a",
   "deutsch": "alkoholisch; der Alkoholiker",
   "beispiel": "Bebidas sin alcohol o alcohólicas.",
-  "rang": 527
+  "rang": 527,
+  "id": "alcoholico-a"
  },
  {
   "fremdsprache": "el trono",
   "deutsch": "der Thron",
   "beispiel": "El rey subió al trono en 2014.",
-  "rang": 528
+  "rang": 528,
+  "id": "el-trono"
  },
  {
   "fremdsprache": "originar",
   "deutsch": "verursachen, hervorrufen",
   "beispiel": "El fallo originó un retraso.",
-  "rang": 529
+  "rang": 529,
+  "id": "originar"
  },
  {
   "fremdsprache": "la instancia",
   "deutsch": "der Antrag; die Instanz",
   "beispiel": "En última instancia decide el jefe.",
-  "rang": 530
+  "rang": 530,
+  "id": "la-instancia"
  },
  {
   "fremdsprache": "el desorden",
   "deutsch": "die Unordnung",
   "beispiel": "Hay mucho desorden en el almacén.",
-  "rang": 531
+  "rang": 531,
+  "id": "el-desorden"
  },
  {
   "fremdsprache": "clavar",
   "deutsch": "einschlagen, nageln",
   "beispiel": "Clava el cuadro en la pared.",
-  "rang": 532
+  "rang": 532,
+  "id": "clavar"
  },
  {
   "fremdsprache": "el tumor",
   "deutsch": "der Tumor",
   "beispiel": "Le operaron de un tumor.",
-  "rang": 533
+  "rang": 533,
+  "id": "el-tumor"
  },
  {
   "fremdsprache": "el consumidor / la consumidora",
   "deutsch": "der Verbraucher",
   "beispiel": "Los consumidores buscan precios bajos.",
-  "rang": 534
+  "rang": 534,
+  "id": "el-consumidor-la-consumidora"
  },
  {
   "fremdsprache": "la corporación",
   "deutsch": "der Konzern, die Körperschaft",
   "beispiel": "Trabaja para una gran corporación.",
-  "rang": 535
+  "rang": 535,
+  "id": "la-corporacion"
  },
  {
   "fremdsprache": "amoroso/a",
   "deutsch": "Liebes-; liebevoll",
   "beispiel": "Tiene problemas amorosos.",
-  "rang": 536
+  "rang": 536,
+  "id": "amoroso-a"
  },
  {
   "fremdsprache": "productivo/a",
   "deutsch": "produktiv",
   "beispiel": "Fue un día muy productivo.",
-  "rang": 537
+  "rang": 537,
+  "id": "productivo-a"
  },
  {
   "fremdsprache": "el hoyo",
   "deutsch": "das Loch, die Grube",
   "beispiel": "Hay un hoyo en la carretera.",
-  "rang": 538
+  "rang": 538,
+  "id": "el-hoyo"
  },
  {
   "fremdsprache": "el bicho",
   "deutsch": "das Tier, das Insekt (ugs.)",
   "beispiel": "Hay un bicho en la cocina.",
-  "rang": 539
+  "rang": 539,
+  "id": "el-bicho"
  },
  {
   "fremdsprache": "extremadamente",
   "deutsch": "äußerst",
   "beispiel": "Es extremadamente importante.",
-  "rang": 540
+  "rang": 540,
+  "id": "extremadamente"
  },
  {
   "fremdsprache": "la cosecha",
   "deutsch": "die Ernte",
   "beispiel": "La cosecha de uva fue buena este año.",
-  "rang": 541
+  "rang": 541,
+  "id": "la-cosecha"
  },
  {
   "fremdsprache": "absorber",
   "deutsch": "aufsaugen, absorbieren",
   "beispiel": "Esta tela absorbe el agua.",
-  "rang": 542
+  "rang": 542,
+  "id": "absorber"
  },
  {
   "fremdsprache": "la autonomía",
   "deutsch": "die Autonomie; die Reichweite (Akku)",
   "beispiel": "El coche tiene 400 km de autonomía.",
-  "rang": 543
+  "rang": 543,
+  "id": "la-autonomia"
  },
  {
-  "fremdsprache": "fiarse de",
+  "fremdsprache": "fiarse de (me fío, te fías, fiado)",
   "deutsch": "vertrauen",
   "beispiel": "No me fío de él.",
-  "rang": 544
+  "rang": 544,
+  "id": "fiarse-de"
  },
  {
   "fremdsprache": "la cicatriz",
   "deutsch": "die Narbe",
   "beispiel": "Tiene una cicatriz en la frente.",
-  "rang": 545
+  "rang": 545,
+  "id": "la-cicatriz"
  },
  {
   "fremdsprache": "la fianza",
   "deutsch": "die Kaution",
   "beispiel": "Pagamos dos meses de fianza por el piso.",
-  "rang": 546
+  "rang": 546,
+  "id": "la-fianza"
  },
  {
   "fremdsprache": "la ética",
   "deutsch": "die Ethik",
   "beispiel": "La ética profesional es importante.",
-  "rang": 547
+  "rang": 547,
+  "id": "la-etica"
  },
  {
   "fremdsprache": "el polo",
   "deutsch": "der Pol; das Poloshirt; das Eis am Stiel",
   "beispiel": "Quiero un polo de limón.",
-  "rang": 548
+  "rang": 548,
+  "id": "el-polo"
  },
  {
   "fremdsprache": "primitivo/a",
   "deutsch": "primitiv, ursprünglich",
   "beispiel": "Usaban herramientas primitivas.",
-  "rang": 549
+  "rang": 549,
+  "id": "primitivo-a"
  },
  {
-  "fremdsprache": "enfriar",
+  "fremdsprache": "enfriar (enfrío, enfrías, enfriado)",
   "deutsch": "abkühlen",
   "beispiel": "Deja enfriar la tarta.",
-  "rang": 550
+  "rang": 550,
+  "id": "enfriar"
  },
  {
   "fremdsprache": "el bono",
   "deutsch": "der Gutschein; die Anleihe; die Zeitkarte",
   "beispiel": "Compré un bono de diez viajes.",
-  "rang": 551
+  "rang": 551,
+  "id": "el-bono"
  },
  {
   "fremdsprache": "el preso / la presa",
   "deutsch": "der Häftling",
   "beispiel": "Los presos salen al patio a las diez.",
-  "rang": 552
+  "rang": 552,
+  "id": "el-preso-la-presa"
  },
  {
-  "fremdsprache": "reventar",
+  "fremdsprache": "reventar (reviento, revientas, reventado)",
   "deutsch": "platzen; kaputtmachen",
   "beispiel": "Reventó una rueda en la autopista.",
-  "rang": 553
+  "rang": 553,
+  "id": "reventar"
  },
  {
   "fremdsprache": "la ruptura",
   "deutsch": "der Bruch, die Trennung",
   "beispiel": "Después de la ruptura se mudó.",
-  "rang": 554
+  "rang": 554,
+  "id": "la-ruptura"
  },
  {
   "fremdsprache": "desmayarse",
   "deutsch": "in Ohnmacht fallen",
   "beispiel": "Se desmayó por el calor.",
-  "rang": 555
+  "rang": 555,
+  "id": "desmayarse"
  },
  {
   "fremdsprache": "el horizonte",
   "deutsch": "der Horizont",
   "beispiel": "El sol desaparece en el horizonte.",
-  "rang": 556
+  "rang": 556,
+  "id": "el-horizonte"
  },
  {
   "fremdsprache": "idéntico/a",
   "deutsch": "identisch",
   "beispiel": "Las dos piezas son idénticas.",
-  "rang": 557
+  "rang": 557,
+  "id": "identico-a"
  },
  {
   "fremdsprache": "emprender",
   "deutsch": "unternehmen, in Angriff nehmen",
   "beispiel": "Quiere emprender un negocio propio.",
-  "rang": 558
+  "rang": 558,
+  "id": "emprender"
  },
  {
   "fremdsprache": "el testamento",
   "deutsch": "das Testament",
   "beispiel": "Dejó todo en su testamento a sus hijos.",
-  "rang": 559
+  "rang": 559,
+  "id": "el-testamento"
  },
  {
   "fremdsprache": "fastidiar",
   "deutsch": "ärgern, nerven",
   "beispiel": "Me fastidia esperar.",
-  "rang": 560
+  "rang": 560,
+  "id": "fastidiar"
  },
  {
-  "fremdsprache": "complacer",
+  "fremdsprache": "complacer (complazco, complaces, complacido)",
   "deutsch": "erfreuen, gefallen",
   "beispiel": "Nos complace informarle que…",
-  "rang": 561
+  "rang": 561,
+  "id": "complacer"
  },
  {
   "fremdsprache": "el marqués / la marquesa",
   "deutsch": "der Marquis",
   "beispiel": "El palacio del marqués es un museo.",
-  "rang": 562
+  "rang": 562,
+  "id": "el-marques-la-marquesa"
  },
  {
   "fremdsprache": "la utilización",
   "deutsch": "die Nutzung",
   "beispiel": "La utilización de la máquina es sencilla.",
-  "rang": 563
+  "rang": 563,
+  "id": "la-utilizacion"
  },
  {
   "fremdsprache": "decisivo/a",
   "deutsch": "entscheidend",
   "beispiel": "Fue un momento decisivo.",
-  "rang": 564
+  "rang": 564,
+  "id": "decisivo-a"
  },
  {
   "fremdsprache": "informativo/a",
   "deutsch": "informativ; die Nachrichtensendung",
   "beispiel": "Vi el informativo de las nueve.",
-  "rang": 565
+  "rang": 565,
+  "id": "informativo-a"
  },
  {
   "fremdsprache": "el homenaje",
   "deutsch": "die Ehrung, die Hommage",
   "beispiel": "Le hicieron un homenaje al jubilarse.",
-  "rang": 566
+  "rang": 566,
+  "id": "el-homenaje"
  },
  {
   "fremdsprache": "el alivio",
   "deutsch": "die Erleichterung",
   "beispiel": "¡Qué alivio!",
-  "rang": 567
+  "rang": 567,
+  "id": "el-alivio"
  },
  {
   "fremdsprache": "presunto/a",
   "deutsch": "mutmaßlich",
   "beispiel": "El presunto autor fue detenido.",
-  "rang": 568
+  "rang": 568,
+  "id": "presunto-a"
  },
  {
   "fremdsprache": "el duelo",
   "deutsch": "die Trauer; das Duell",
   "beispiel": "Está de duelo por su padre.",
-  "rang": 569
+  "rang": 569,
+  "id": "el-duelo"
  },
  {
   "fremdsprache": "paralelo/a",
   "deutsch": "parallel",
   "beispiel": "Trabajamos en dos proyectos en paralelo.",
-  "rang": 570
+  "rang": 570,
+  "id": "paralelo-a"
  },
  {
   "fremdsprache": "el afecto",
   "deutsch": "die Zuneigung",
   "beispiel": "Le tengo mucho afecto.",
-  "rang": 571
+  "rang": 571,
+  "id": "el-afecto"
  },
  {
   "fremdsprache": "la certeza",
   "deutsch": "die Gewissheit",
   "beispiel": "No lo sé con certeza.",
-  "rang": 572
+  "rang": 572,
+  "id": "la-certeza"
  },
  {
   "fremdsprache": "la ansiedad",
   "deutsch": "die Angst, die Angstzustände",
   "beispiel": "Sufre ansiedad antes de hablar en público.",
-  "rang": 573
+  "rang": 573,
+  "id": "la-ansiedad"
  },
  {
   "fremdsprache": "la exigencia",
   "deutsch": "die Anforderung",
   "beispiel": "Las exigencias del cliente son altas.",
-  "rang": 574
+  "rang": 574,
+  "id": "la-exigencia"
  },
  {
   "fremdsprache": "testificar",
   "deutsch": "aussagen (vor Gericht)",
   "beispiel": "Tuvo que testificar en el juicio.",
-  "rang": 575
+  "rang": 575,
+  "id": "testificar"
  },
  {
   "fremdsprache": "asaltar",
   "deutsch": "überfallen",
   "beispiel": "Asaltaron una gasolinera.",
-  "rang": 576
+  "rang": 576,
+  "id": "asaltar"
  },
  {
   "fremdsprache": "el fragmento",
   "deutsch": "das Fragment, der Ausschnitt",
   "beispiel": "Leímos un fragmento del libro.",
-  "rang": 577
+  "rang": 577,
+  "id": "el-fragmento"
  },
  {
-  "fremdsprache": "inscribirse",
+  "fremdsprache": "inscribirse (me inscribo, te inscribes, inscrito)",
   "deutsch": "sich anmelden",
   "beispiel": "Me inscribí en un curso de español.",
-  "rang": 578
+  "rang": 578,
+  "id": "inscribirse"
  },
  {
   "fremdsprache": "el eco",
   "deutsch": "das Echo",
   "beispiel": "Se oía el eco en la cueva.",
-  "rang": 579
+  "rang": 579,
+  "id": "el-eco"
  },
  {
-  "fremdsprache": "desconocer",
+  "fremdsprache": "desconocer (desconozco, desconoces, desconocido)",
   "deutsch": "nicht wissen, nicht kennen",
   "beispiel": "Desconozco el motivo.",
-  "rang": 580
+  "rang": 580,
+  "id": "desconocer"
  },
  {
   "fremdsprache": "hondo/a",
   "deutsch": "tief",
   "beispiel": "Respira hondo.",
-  "rang": 581
+  "rang": 581,
+  "id": "hondo-a"
  },
  {
   "fremdsprache": "la convención",
   "deutsch": "die Konvention; die Tagung",
   "beispiel": "La convención anual es en Madrid.",
-  "rang": 582
+  "rang": 582,
+  "id": "la-convencion"
  },
  {
   "fremdsprache": "el vínculo",
   "deutsch": "die Verbindung, die Bindung",
   "beispiel": "Tienen un vínculo muy fuerte.",
-  "rang": 583
+  "rang": 583,
+  "id": "el-vinculo"
  },
  {
   "fremdsprache": "la maniobra",
   "deutsch": "das Manöver",
   "beispiel": "Hizo una maniobra peligrosa.",
-  "rang": 584
+  "rang": 584,
+  "id": "la-maniobra"
  },
  {
   "fremdsprache": "denominar",
   "deutsch": "bezeichnen, benennen",
   "beispiel": "Se denomina “tiempo de ciclo”.",
-  "rang": 585
+  "rang": 585,
+  "id": "denominar"
  },
  {
   "fremdsprache": "el almirante",
   "deutsch": "der Admiral",
   "beispiel": "El almirante dio la orden.",
-  "rang": 586
+  "rang": 586,
+  "id": "el-almirante"
  },
  {
   "fremdsprache": "optar por",
   "deutsch": "sich entscheiden für",
   "beispiel": "Optamos por el proveedor más barato.",
-  "rang": 587
+  "rang": 587,
+  "id": "optar-por"
  },
  {
   "fremdsprache": "gubernamental",
   "deutsch": "Regierungs-",
   "beispiel": "Es una organización no gubernamental.",
-  "rang": 588
+  "rang": 588,
+  "id": "gubernamental"
  },
  {
   "fremdsprache": "procedente de",
   "deutsch": "kommend aus",
   "beispiel": "El vuelo procedente de Lima llega tarde.",
-  "rang": 589
+  "rang": 589,
+  "id": "procedente-de"
  },
  {
   "fremdsprache": "cooperar",
   "deutsch": "kooperieren, zusammenarbeiten",
   "beispiel": "Todos cooperaron para terminar a tiempo.",
-  "rang": 590
+  "rang": 590,
+  "id": "cooperar"
  },
  {
   "fremdsprache": "el servidor",
   "deutsch": "der Server; der Diener",
   "beispiel": "El servidor está caído.",
-  "rang": 591
+  "rang": 591,
+  "id": "el-servidor"
  },
  {
   "fremdsprache": "la sabiduría",
   "deutsch": "die Weisheit",
   "beispiel": "La sabiduría popular dice…",
-  "rang": 592
+  "rang": 592,
+  "id": "la-sabiduria"
  },
  {
   "fremdsprache": "transcurrir",
   "deutsch": "vergehen, verlaufen",
   "beispiel": "La reunión transcurrió sin problemas.",
-  "rang": 593
+  "rang": 593,
+  "id": "transcurrir"
  },
  {
   "fremdsprache": "la fusión",
   "deutsch": "die Fusion; das Schmelzen",
   "beispiel": "La fusión de las dos empresas fue en 2020.",
-  "rang": 594
+  "rang": 594,
+  "id": "la-fusion"
  },
  {
   "fremdsprache": "imitar",
   "deutsch": "nachahmen",
   "beispiel": "Imita muy bien a su jefe.",
-  "rang": 595
+  "rang": 595,
+  "id": "imitar"
  },
  {
   "fremdsprache": "agitar",
   "deutsch": "schütteln; aufwühlen",
   "beispiel": "Agitar antes de usar.",
-  "rang": 596
+  "rang": 596,
+  "id": "agitar"
  },
  {
   "fremdsprache": "el/la comerciante",
   "deutsch": "der Händler, der Kaufmann",
   "beispiel": "Los comerciantes del centro se quejan.",
-  "rang": 597
+  "rang": 597,
+  "id": "el-la-comerciante"
  },
  {
   "fremdsprache": "la cuota",
   "deutsch": "der Beitrag; die Quote",
   "beispiel": "Pago una cuota mensual en el gimnasio.",
-  "rang": 598
+  "rang": 598,
+  "id": "la-cuota"
  },
  {
   "fremdsprache": "tenso/a",
   "deutsch": "angespannt",
   "beispiel": "El ambiente estaba tenso.",
-  "rang": 599
+  "rang": 599,
+  "id": "tenso-a"
  },
  {
-  "fremdsprache": "reconstruir",
+  "fremdsprache": "reconstruir (reconstruyo, reconstruyes, reconstruido)",
   "deutsch": "wieder aufbauen",
   "beispiel": "Reconstruyeron el puente.",
-  "rang": 600
+  "rang": 600,
+  "id": "reconstruir"
  },
  {
-  "fremdsprache": "seducir",
+  "fremdsprache": "seducir (seduzco, seduces, seducido)",
   "deutsch": "verführen; reizen",
   "beispiel": "No me seduce la idea.",
-  "rang": 601
+  "rang": 601,
+  "id": "seducir"
  },
  {
   "fremdsprache": "excepcional",
   "deutsch": "außergewöhnlich",
   "beispiel": "Fue un año excepcional.",
-  "rang": 602
+  "rang": 602,
+  "id": "excepcional"
  },
  {
   "fremdsprache": "la delegación",
   "deutsch": "die Delegation; die Niederlassung",
   "beispiel": "Tenemos una delegación en Barcelona.",
-  "rang": 603
+  "rang": 603,
+  "id": "la-delegacion"
  },
  {
   "fremdsprache": "homosexual",
   "deutsch": "homosexuell",
   "beispiel": "El matrimonio homosexual es legal en España.",
-  "rang": 604
+  "rang": 604,
+  "id": "homosexual"
  },
  {
   "fremdsprache": "estimular",
   "deutsch": "anregen",
   "beispiel": "El café estimula.",
-  "rang": 605
+  "rang": 605,
+  "id": "estimular"
  },
  {
   "fremdsprache": "la conspiración",
   "deutsch": "die Verschwörung",
   "beispiel": "Cree en teorías de la conspiración.",
-  "rang": 606
+  "rang": 606,
+  "id": "la-conspiracion"
  },
  {
   "fremdsprache": "la hembra",
   "deutsch": "das Weibchen",
   "beispiel": "La hembra pone los huevos.",
-  "rang": 607
+  "rang": 607,
+  "id": "la-hembra"
  },
  {
-  "fremdsprache": "insinuar",
+  "fremdsprache": "insinuar (insinúo, insinúas, insinuado)",
   "deutsch": "andeuten",
   "beispiel": "¿Qué insinúas?",
-  "rang": 608
+  "rang": 608,
+  "id": "insinuar"
  },
  {
   "fremdsprache": "la transición",
   "deutsch": "der Übergang",
   "beispiel": "La transición a la nueva máquina fue lenta.",
-  "rang": 609
+  "rang": 609,
+  "id": "la-transicion"
  },
  {
   "fremdsprache": "empresarial",
   "deutsch": "unternehmerisch, Unternehmens-",
   "beispiel": "Estudió administración empresarial.",
-  "rang": 610
+  "rang": 610,
+  "id": "empresarial"
  },
  {
   "fremdsprache": "el barro",
   "deutsch": "der Schlamm; der Ton (Material)",
   "beispiel": "Las botas están llenas de barro.",
-  "rang": 611
+  "rang": 611,
+  "id": "el-barro"
  },
  {
   "fremdsprache": "abusar de",
   "deutsch": "missbrauchen; übertreiben",
   "beispiel": "No abuses del azúcar.",
-  "rang": 612
+  "rang": 612,
+  "id": "abusar-de"
  },
  {
   "fremdsprache": "circular",
   "deutsch": "zirkulieren; fahren",
   "beispiel": "Por esta calle no se puede circular.",
-  "rang": 613
+  "rang": 613,
+  "id": "circular"
  },
  {
   "fremdsprache": "terrestre",
   "deutsch": "irdisch, Land-",
   "beispiel": "El transporte terrestre es más barato.",
-  "rang": 614
+  "rang": 614,
+  "id": "terrestre"
  },
  {
   "fremdsprache": "el culto",
   "deutsch": "der Kult; der Gottesdienst",
   "beispiel": "Existe un culto a la personalidad del líder.",
-  "rang": 615
+  "rang": 615,
+  "id": "el-culto"
  },
  {
   "fremdsprache": "los celos",
   "deutsch": "die Eifersucht",
   "beispiel": "Tiene celos de su hermano.",
-  "rang": 616
+  "rang": 616,
+  "id": "los-celos"
  },
  {
   "fremdsprache": "aferrarse a",
   "deutsch": "sich klammern an",
   "beispiel": "Se aferra a sus viejas costumbres.",
-  "rang": 617
+  "rang": 617,
+  "id": "aferrarse-a"
  },
  {
   "fremdsprache": "la percepción",
   "deutsch": "die Wahrnehmung",
   "beispiel": "La percepción del cliente es importante.",
-  "rang": 618
+  "rang": 618,
+  "id": "la-percepcion"
  },
  {
   "fremdsprache": "la comprensión",
   "deutsch": "das Verständnis",
   "beispiel": "Gracias por tu comprensión.",
-  "rang": 619
+  "rang": 619,
+  "id": "la-comprension"
  },
  {
   "fremdsprache": "la totalidad",
   "deutsch": "die Gesamtheit",
   "beispiel": "La totalidad de los empleados votó.",
-  "rang": 620
+  "rang": 620,
+  "id": "la-totalidad"
  },
  {
   "fremdsprache": "el interrogatorio",
   "deutsch": "das Verhör",
   "beispiel": "El interrogatorio duró horas.",
-  "rang": 621
+  "rang": 621,
+  "id": "el-interrogatorio"
  },
  {
   "fremdsprache": "modesto/a",
   "deutsch": "bescheiden",
   "beispiel": "Es muy modesto.",
-  "rang": 622
+  "rang": 622,
+  "id": "modesto-a"
  },
  {
   "fremdsprache": "la flecha",
   "deutsch": "der Pfeil",
   "beispiel": "Sigue las flechas.",
-  "rang": 623
+  "rang": 623,
+  "id": "la-flecha"
  },
  {
   "fremdsprache": "la separación",
   "deutsch": "die Trennung",
   "beispiel": "La separación de residuos es obligatoria.",
-  "rang": 624
+  "rang": 624,
+  "id": "la-separacion"
  },
  {
   "fremdsprache": "la dependencia",
   "deutsch": "die Abhängigkeit; die Räumlichkeit",
   "beispiel": "Hay que reducir la dependencia del gas.",
-  "rang": 625
+  "rang": 625,
+  "id": "la-dependencia"
  },
  {
   "fremdsprache": "la etiqueta",
   "deutsch": "das Etikett; die Etikette",
   "beispiel": "Lee la etiqueta antes de comprar.",
-  "rang": 626
+  "rang": 626,
+  "id": "la-etiqueta"
  },
  {
   "fremdsprache": "la píldora",
   "deutsch": "die Pille",
   "beispiel": "Toma una píldora para dormir.",
-  "rang": 627
+  "rang": 627,
+  "id": "la-pildora"
  },
  {
   "fremdsprache": "el verso",
   "deutsch": "der Vers",
   "beispiel": "Escribe versos desde joven.",
-  "rang": 628
+  "rang": 628,
+  "id": "el-verso"
  },
  {
   "fremdsprache": "exhibir",
   "deutsch": "ausstellen, zeigen",
   "beispiel": "Exhibieron el coche nuevo en la feria.",
-  "rang": 629
+  "rang": 629,
+  "id": "exhibir"
  },
  {
   "fremdsprache": "atropellar",
   "deutsch": "überfahren",
   "beispiel": "Un coche atropelló a un perro.",
-  "rang": 630
+  "rang": 630,
+  "id": "atropellar"
  },
  {
   "fremdsprache": "agacharse",
   "deutsch": "sich bücken",
   "beispiel": "Me agaché para coger la moneda.",
-  "rang": 631
+  "rang": 631,
+  "id": "agacharse"
  },
  {
   "fremdsprache": "la alteración",
   "deutsch": "die Veränderung, die Störung",
   "beispiel": "Hubo una alteración del orden público.",
-  "rang": 632
+  "rang": 632,
+  "id": "la-alteracion"
  },
  {
   "fremdsprache": "el flujo",
   "deutsch": "der Fluss, der Strom",
   "beispiel": "El flujo de material es continuo.",
-  "rang": 633
+  "rang": 633,
+  "id": "el-flujo"
  },
  {
   "fremdsprache": "el consuelo",
   "deutsch": "der Trost",
   "beispiel": "Es un pequeño consuelo.",
-  "rang": 634
+  "rang": 634,
+  "id": "el-consuelo"
  },
  {
   "fremdsprache": "derramar",
   "deutsch": "verschütten, vergießen",
   "beispiel": "Derramé el café en el teclado.",
-  "rang": 635
+  "rang": 635,
+  "id": "derramar"
  },
  {
   "fremdsprache": "favorable",
   "deutsch": "günstig",
   "beispiel": "Las condiciones son favorables.",
-  "rang": 636
+  "rang": 636,
+  "id": "favorable"
  },
  {
   "fremdsprache": "el manifiesto",
   "deutsch": "das Manifest",
   "beispiel": "Publicaron un manifiesto.",
-  "rang": 637
+  "rang": 637,
+  "id": "el-manifiesto"
  },
  {
   "fremdsprache": "delatar",
   "deutsch": "verraten, anzeigen",
   "beispiel": "Lo delató su compañero.",
-  "rang": 638
+  "rang": 638,
+  "id": "delatar"
  },
  {
   "fremdsprache": "el/la traficante",
   "deutsch": "der Händler (illegal)",
   "beispiel": "Detuvieron a un traficante de drogas.",
-  "rang": 639
+  "rang": 639,
+  "id": "el-la-traficante"
  },
  {
   "fremdsprache": "paralizar",
   "deutsch": "lähmen, stilllegen",
   "beispiel": "La huelga paralizó la producción.",
-  "rang": 640
+  "rang": 640,
+  "id": "paralizar"
  },
  {
   "fremdsprache": "estrenar",
   "deutsch": "erstmals nutzen; uraufführen",
   "beispiel": "Hoy estreno zapatos.",
-  "rang": 641
+  "rang": 641,
+  "id": "estrenar"
  },
  {
   "fremdsprache": "visible",
   "deutsch": "sichtbar",
   "beispiel": "El defecto no es visible a simple vista.",
-  "rang": 642
+  "rang": 642,
+  "id": "visible"
  },
  {
   "fremdsprache": "el cohete",
   "deutsch": "die Rakete",
   "beispiel": "Lanzaron un cohete al espacio.",
-  "rang": 643
+  "rang": 643,
+  "id": "el-cohete"
  },
  {
   "fremdsprache": "espléndido/a",
   "deutsch": "prächtig, großzügig",
   "beispiel": "Hace un día espléndido.",
-  "rang": 644
+  "rang": 644,
+  "id": "esplendido-a"
  },
  {
   "fremdsprache": "agrícola",
   "deutsch": "landwirtschaftlich",
   "beispiel": "Es una región agrícola.",
-  "rang": 645
+  "rang": 645,
+  "id": "agricola"
  },
  {
   "fremdsprache": "en vano",
   "deutsch": "vergeblich",
   "beispiel": "Lo intentamos en vano.",
-  "rang": 646
+  "rang": 646,
+  "id": "en-vano"
  },
  {
   "fremdsprache": "la afirmación",
   "deutsch": "die Behauptung",
   "beispiel": "Esa afirmación no es correcta.",
-  "rang": 647
+  "rang": 647,
+  "id": "la-afirmacion"
  },
  {
   "fremdsprache": "nacionalista",
   "deutsch": "nationalistisch",
   "beispiel": "Es un partido nacionalista.",
-  "rang": 648
+  "rang": 648,
+  "id": "nacionalista"
  },
  {
   "fremdsprache": "la cobertura",
   "deutsch": "die Abdeckung; der Empfang (Handy)",
   "beispiel": "Aquí no hay cobertura.",
-  "rang": 649
+  "rang": 649,
+  "id": "la-cobertura"
  },
  {
   "fremdsprache": "discreto/a",
   "deutsch": "diskret, unauffällig",
   "beispiel": "Sé discreto, por favor.",
-  "rang": 650
+  "rang": 650,
+  "id": "discreto-a"
  },
  {
   "fremdsprache": "psíquico/a",
   "deutsch": "psychisch",
   "beispiel": "Tiene problemas psíquicos.",
-  "rang": 651
+  "rang": 651,
+  "id": "psiquico-a"
  },
  {
   "fremdsprache": "el timbre",
   "deutsch": "die Klingel",
   "beispiel": "Toca el timbre.",
-  "rang": 652
+  "rang": 652,
+  "id": "el-timbre"
  },
  {
   "fremdsprache": "desprenderse de",
   "deutsch": "sich trennen von; sich lösen",
   "beispiel": "Me desprendí de muchos libros viejos.",
-  "rang": 653
+  "rang": 653,
+  "id": "desprenderse-de"
  },
  {
   "fremdsprache": "la beca",
   "deutsch": "das Stipendium",
   "beispiel": "Consiguió una beca para estudiar en Alemania.",
-  "rang": 654
+  "rang": 654,
+  "id": "la-beca"
  },
  {
   "fremdsprache": "la crónica",
   "deutsch": "die Chronik, die Reportage",
   "beispiel": "Leí la crónica del partido.",
-  "rang": 655
+  "rang": 655,
+  "id": "la-cronica"
  },
  {
   "fremdsprache": "el vientre",
   "deutsch": "der Bauch",
   "beispiel": "Tenía dolor de vientre.",
-  "rang": 656
+  "rang": 656,
+  "id": "el-vientre"
  },
  {
   "fremdsprache": "la precisión",
   "deutsch": "die Genauigkeit",
   "beispiel": "Esta máquina trabaja con mucha precisión.",
-  "rang": 657
+  "rang": 657,
+  "id": "la-precision"
  },
  {
   "fremdsprache": "el cigarro",
   "deutsch": "die Zigarette, die Zigarre",
   "beispiel": "Se fumó un cigarro.",
-  "rang": 658
+  "rang": 658,
+  "id": "el-cigarro"
  },
  {
   "fremdsprache": "la brigada",
   "deutsch": "die Brigade, der Trupp",
   "beispiel": "Llegó la brigada de bomberos.",
-  "rang": 659
+  "rang": 659,
+  "id": "la-brigada"
  },
  {
   "fremdsprache": "la concesión",
   "deutsch": "die Konzession; das Zugeständnis",
   "beispiel": "Hicimos algunas concesiones al cliente.",
-  "rang": 660
+  "rang": 660,
+  "id": "la-concesion"
  },
  {
   "fremdsprache": "honrado/a",
   "deutsch": "ehrlich, rechtschaffen",
   "beispiel": "Es una persona honrada.",
-  "rang": 661
+  "rang": 661,
+  "id": "honrado-a"
  },
  {
   "fremdsprache": "la fiscalía",
   "deutsch": "die Staatsanwaltschaft",
   "beispiel": "La fiscalía pide cinco años de cárcel.",
-  "rang": 662
+  "rang": 662,
+  "id": "la-fiscalia"
  },
  {
   "fremdsprache": "la rehabilitación",
   "deutsch": "die Reha; die Sanierung",
   "beispiel": "Está en rehabilitación tras la operación.",
-  "rang": 663
+  "rang": 663,
+  "id": "la-rehabilitacion"
  },
  {
   "fremdsprache": "la proyección",
   "deutsch": "die Projektion, die Vorführung",
   "beispiel": "La proyección de la película empieza a las ocho.",
-  "rang": 664
+  "rang": 664,
+  "id": "la-proyeccion"
  },
  {
   "fremdsprache": "el cuerno",
   "deutsch": "das Horn",
   "beispiel": "El toro tiene cuernos grandes.",
-  "rang": 665
+  "rang": 665,
+  "id": "el-cuerno"
  },
  {
   "fremdsprache": "el masaje",
   "deutsch": "die Massage",
   "beispiel": "Me di un masaje en la espalda.",
-  "rang": 666
+  "rang": 666,
+  "id": "el-masaje"
  },
  {
   "fremdsprache": "inaugurar",
   "deutsch": "eröffnen, einweihen",
   "beispiel": "Inauguraron la nueva planta.",
-  "rang": 667
+  "rang": 667,
+  "id": "inaugurar"
  },
  {
   "fremdsprache": "madrileño/a",
   "deutsch": "aus Madrid",
   "beispiel": "Mi cuñado es madrileño.",
-  "rang": 668
+  "rang": 668,
+  "id": "madrileno-a"
  },
  {
   "fremdsprache": "el tiroteo",
   "deutsch": "die Schießerei",
   "beispiel": "Hubo un tiroteo en el centro.",
-  "rang": 669
+  "rang": 669,
+  "id": "el-tiroteo"
  },
  {
   "fremdsprache": "estirar",
   "deutsch": "dehnen, strecken",
   "beispiel": "Estira las piernas antes de correr.",
-  "rang": 670
+  "rang": 670,
+  "id": "estirar"
  },
  {
   "fremdsprache": "la compasión",
   "deutsch": "das Mitgefühl",
   "beispiel": "Siente compasión por los animales.",
-  "rang": 671
+  "rang": 671,
+  "id": "la-compasion"
  },
  {
   "fremdsprache": "la autopsia",
   "deutsch": "die Autopsie",
   "beispiel": "La autopsia reveló la causa de la muerte.",
-  "rang": 672
+  "rang": 672,
+  "id": "la-autopsia"
  },
  {
-  "fremdsprache": "liar",
+  "fremdsprache": "liar (lío, lías, liado)",
   "deutsch": "einwickeln; verwirren",
   "beispiel": "No me líes, que ya estoy confundido.",
-  "rang": 673
+  "rang": 673,
+  "id": "liar"
  },
  {
-  "fremdsprache": "liarse",
+  "fremdsprache": "liarse (me lío, te lías, liado)",
   "deutsch": "sich verheddern, durcheinanderkommen",
   "beispiel": "Me lié con las fechas.",
-  "rang": 674
+  "rang": 674,
+  "id": "liarse"
  },
  {
   "fremdsprache": "ordinario/a",
   "deutsch": "gewöhnlich; ordinär",
   "beispiel": "Es una reunión ordinaria.",
-  "rang": 675
+  "rang": 675,
+  "id": "ordinario-a"
  },
  {
   "fremdsprache": "evolucionar",
   "deutsch": "sich entwickeln",
   "beispiel": "La tecnología evoluciona rápidamente.",
-  "rang": 676
+  "rang": 676,
+  "id": "evolucionar"
  },
  {
   "fremdsprache": "desempeñar",
   "deutsch": "ausüben (Funktion)",
   "beispiel": "Desempeña el cargo de jefe de compras.",
-  "rang": 677
+  "rang": 677,
+  "id": "desempenar"
  },
  {
   "fremdsprache": "respectivo/a",
   "deutsch": "jeweilig",
   "beispiel": "Cada uno volvió a su respectiva casa.",
-  "rang": 678
+  "rang": 678,
+  "id": "respectivo-a"
  },
  {
   "fremdsprache": "la explotación",
   "deutsch": "die Ausbeutung; der Betrieb",
   "beispiel": "Es una explotación agrícola.",
-  "rang": 679
+  "rang": 679,
+  "id": "la-explotacion"
  },
  {
   "fremdsprache": "el reglamento",
   "deutsch": "die Vorschrift, die Ordnung",
   "beispiel": "Según el reglamento interno…",
-  "rang": 680
+  "rang": 680,
+  "id": "el-reglamento"
  },
  {
   "fremdsprache": "el observador / la observadora",
   "deutsch": "der Beobachter",
   "beispiel": "Es un buen observador.",
-  "rang": 681
+  "rang": 681,
+  "id": "el-observador-la-observadora"
  },
  {
   "fremdsprache": "el domicilio",
   "deutsch": "der Wohnsitz",
   "beispiel": "Indique su domicilio actual.",
-  "rang": 682
+  "rang": 682,
+  "id": "el-domicilio"
  },
  {
-  "fremdsprache": "deducir",
+  "fremdsprache": "deducir (deduzco, deduces, deducido)",
   "deutsch": "ableiten, folgern; abziehen",
   "beispiel": "De esto deduzco que no vendrá.",
-  "rang": 683
+  "rang": 683,
+  "id": "deducir"
  },
  {
   "fremdsprache": "leve",
   "deutsch": "leicht, gering",
   "beispiel": "Tuvo una lesión leve.",
-  "rang": 684
+  "rang": 684,
+  "id": "leve"
  },
  {
   "fremdsprache": "el estatuto",
   "deutsch": "die Satzung, das Statut",
   "beispiel": "Los estatutos de la asociación.",
-  "rang": 685
+  "rang": 685,
+  "id": "el-estatuto"
  },
  {
   "fremdsprache": "la mafia",
   "deutsch": "die Mafia",
   "beispiel": "La mafia controla el puerto.",
-  "rang": 686
+  "rang": 686,
+  "id": "la-mafia"
  },
  {
   "fremdsprache": "proclamar",
   "deutsch": "verkünden, ausrufen",
   "beispiel": "Fue proclamado campeón.",
-  "rang": 687
+  "rang": 687,
+  "id": "proclamar"
  },
  {
   "fremdsprache": "procesar",
   "deutsch": "verarbeiten; anklagen",
   "beispiel": "El sistema procesa mil pedidos al día.",
-  "rang": 688
+  "rang": 688,
+  "id": "procesar"
  },
  {
   "fremdsprache": "válido/a",
   "deutsch": "gültig",
   "beispiel": "El pasaporte ya no es válido.",
-  "rang": 689
+  "rang": 689,
+  "id": "valido-a"
  },
  {
-  "fremdsprache": "proseguir",
+  "fremdsprache": "proseguir (prosigo, prosigues, proseguido)",
   "deutsch": "fortsetzen",
   "beispiel": "Prosigamos con la reunión.",
-  "rang": 690
+  "rang": 690,
+  "id": "proseguir"
  },
  {
   "fremdsprache": "oportuno/a",
   "deutsch": "passend, günstig",
   "beispiel": "No es el momento oportuno.",
-  "rang": 691
+  "rang": 691,
+  "id": "oportuno-a"
  },
  {
   "fremdsprache": "ideológico/a",
   "deutsch": "ideologisch",
   "beispiel": "Hay diferencias ideológicas entre los partidos.",
-  "rang": 692
+  "rang": 692,
+  "id": "ideologico-a"
  },
  {
   "fremdsprache": "la precaución",
   "deutsch": "die Vorsicht",
   "beispiel": "Conduce con precaución.",
-  "rang": 693
+  "rang": 693,
+  "id": "la-precaucion"
  },
  {
   "fremdsprache": "energético/a",
   "deutsch": "Energie-; energiegeladen",
   "beispiel": "La transición energética necesita hidrógeno.",
-  "rang": 694
+  "rang": 694,
+  "id": "energetico-a"
  },
  {
   "fremdsprache": "alterado/a",
   "deutsch": "aufgeregt; verändert",
   "beispiel": "Estaba muy alterado después del accidente.",
-  "rang": 695
+  "rang": 695,
+  "id": "alterado-a"
  },
  {
   "fremdsprache": "a mediados de",
   "deutsch": "Mitte (Zeitraum)",
   "beispiel": "Nos vemos a mediados de noviembre.",
-  "rang": 696
+  "rang": 696,
+  "id": "a-mediados-de"
  },
  {
   "fremdsprache": "afortunadamente",
   "deutsch": "glücklicherweise",
   "beispiel": "Afortunadamente, nadie se hizo daño.",
-  "rang": 697
+  "rang": 697,
+  "id": "afortunadamente"
  },
  {
   "fremdsprache": "la furgoneta",
   "deutsch": "der Transporter",
   "beispiel": "Alquilamos una furgoneta para la mudanza.",
-  "rang": 698
+  "rang": 698,
+  "id": "la-furgoneta"
  },
  {
   "fremdsprache": "el magistrado / la magistrada",
   "deutsch": "der Richter",
   "beispiel": "El magistrado archivó el caso.",
-  "rang": 699
+  "rang": 699,
+  "id": "el-magistrado-la-magistrada"
  },
  {
   "fremdsprache": "realista",
   "deutsch": "realistisch",
   "beispiel": "Hay que ser realista con los plazos.",
-  "rang": 700
+  "rang": 700,
+  "id": "realista"
  },
  {
   "fremdsprache": "el padrino / la madrina",
   "deutsch": "der Pate / die Patin; der Trauzeuge",
   "beispiel": "Mi hermano es el padrino de mi hija.",
-  "rang": 701
+  "rang": 701,
+  "id": "el-padrino-la-madrina"
  },
  {
   "fremdsprache": "condicional",
   "deutsch": "bedingt; auf Bewährung",
   "beispiel": "Salió en libertad condicional.",
-  "rang": 702
+  "rang": 702,
+  "id": "condicional"
  },
  {
   "fremdsprache": "legislativo/a",
   "deutsch": "gesetzgebend",
   "beispiel": "El poder legislativo.",
-  "rang": 703
+  "rang": 703,
+  "id": "legislativo-a"
  },
  {
   "fremdsprache": "perjudicar",
   "deutsch": "schaden",
   "beispiel": "Fumar perjudica la salud.",
-  "rang": 704
+  "rang": 704,
+  "id": "perjudicar"
  },
  {
   "fremdsprache": "la secretaría",
   "deutsch": "das Sekretariat",
   "beispiel": "Pregunta en la secretaría.",
-  "rang": 705
+  "rang": 705,
+  "id": "la-secretaria"
  },
  {
   "fremdsprache": "monetario/a",
   "deutsch": "Währungs-, Geld-",
   "beispiel": "La política monetaria del BCE.",
-  "rang": 706
+  "rang": 706,
+  "id": "monetario-a"
  },
  {
   "fremdsprache": "el submarino",
   "deutsch": "das U-Boot",
   "beispiel": "El submarino amarillo.",
-  "rang": 707
+  "rang": 707,
+  "id": "el-submarino"
  },
  {
   "fremdsprache": "la utilidad",
   "deutsch": "der Nutzen",
   "beispiel": "¿Qué utilidad tiene esta herramienta?",
-  "rang": 708
+  "rang": 708,
+  "id": "la-utilidad"
  },
  {
-  "fremdsprache": "reforzar",
+  "fremdsprache": "reforzar (refuerzo, refuerzas, reforzado)",
   "deutsch": "verstärken",
   "beispiel": "Hay que reforzar el control de calidad.",
-  "rang": 709
+  "rang": 709,
+  "id": "reforzar"
  },
  {
   "fremdsprache": "la banca",
   "deutsch": "das Bankwesen",
   "beispiel": "Trabaja en la banca.",
-  "rang": 710
+  "rang": 710,
+  "id": "la-banca"
  },
  {
   "fremdsprache": "remitir",
   "deutsch": "übersenden; nachlassen",
   "beispiel": "Le remito el documento adjunto.",
-  "rang": 711
+  "rang": 711,
+  "id": "remitir"
  },
  {
-  "fremdsprache": "interponer",
+  "fremdsprache": "interponer (interpongo, interpones, interpuesto)",
   "deutsch": "einlegen (Rechtsmittel)",
   "beispiel": "Interpusieron un recurso.",
-  "rang": 712
+  "rang": 712,
+  "id": "interponer"
  },
  {
   "fremdsprache": "la quema",
   "deutsch": "das Verbrennen",
   "beispiel": "Está prohibida la quema de rastrojos.",
-  "rang": 713
+  "rang": 713,
+  "id": "la-quema"
  },
  {
   "fremdsprache": "el nido",
   "deutsch": "das Nest",
   "beispiel": "Hay un nido en el tejado.",
-  "rang": 714
+  "rang": 714,
+  "id": "el-nido"
  },
  {
   "fremdsprache": "provincial",
   "deutsch": "Provinz-",
   "beispiel": "La carretera provincial está cortada.",
-  "rang": 715
+  "rang": 715,
+  "id": "provincial"
  },
  {
   "fremdsprache": "infectado/a",
   "deutsch": "infiziert",
   "beispiel": "La herida está infectada.",
-  "rang": 716
+  "rang": 716,
+  "id": "infectado-a"
  },
  {
   "fremdsprache": "el veterano / la veterana",
   "deutsch": "der Veteran; alter Hase",
   "beispiel": "Es un veterano de la empresa.",
-  "rang": 717
+  "rang": 717,
+  "id": "el-veterano-la-veterana"
  },
  {
   "fremdsprache": "el fundador / la fundadora",
   "deutsch": "der Gründer",
   "beispiel": "El fundador de Bosch fue Robert Bosch.",
-  "rang": 718
+  "rang": 718,
+  "id": "el-fundador-la-fundadora"
  },
  {
   "fremdsprache": "el bloqueo",
   "deutsch": "die Blockade, die Sperre",
   "beispiel": "El bloqueo del pedido se levantó.",
-  "rang": 719
+  "rang": 719,
+  "id": "el-bloqueo"
  },
  {
   "fremdsprache": "la variación",
   "deutsch": "die Schwankung, die Abweichung",
   "beispiel": "Hay variaciones en las medidas.",
-  "rang": 720
+  "rang": 720,
+  "id": "la-variacion"
  },
  {
   "fremdsprache": "la audición",
   "deutsch": "das Hören; das Vorsingen",
   "beispiel": "Hizo una audición para el coro.",
-  "rang": 721
+  "rang": 721,
+  "id": "la-audicion"
  },
  {
   "fremdsprache": "la recta",
   "deutsch": "die Gerade",
   "beispiel": "Estamos en la recta final del proyecto.",
-  "rang": 722
+  "rang": 722,
+  "id": "la-recta"
  },
  {
   "fremdsprache": "la órbita",
   "deutsch": "die Umlaufbahn",
   "beispiel": "El satélite está en órbita.",
-  "rang": 723
+  "rang": 723,
+  "id": "la-orbita"
  },
  {
   "fremdsprache": "abundante",
   "deutsch": "reichlich",
   "beispiel": "La comida fue abundante.",
-  "rang": 724
+  "rang": 724,
+  "id": "abundante"
  },
  {
   "fremdsprache": "la inspección",
   "deutsch": "die Prüfung, die Inspektion",
   "beispiel": "La inspección de entrada detectó fallos.",
-  "rang": 725
+  "rang": 725,
+  "id": "la-inspeccion"
  },
  {
   "fremdsprache": "multiplicar",
   "deutsch": "multiplizieren, vervielfachen",
   "beispiel": "Las ventas se multiplicaron por tres.",
-  "rang": 726
+  "rang": 726,
+  "id": "multiplicar"
  },
  {
   "fremdsprache": "sentimental",
   "deutsch": "sentimental; Beziehungs-",
   "beispiel": "Tiene problemas sentimentales.",
-  "rang": 727
+  "rang": 727,
+  "id": "sentimental"
  },
  {
   "fremdsprache": "la bondad",
   "deutsch": "die Güte",
   "beispiel": "Agradezco tu bondad.",
-  "rang": 728
+  "rang": 728,
+  "id": "la-bondad"
  },
  {
   "fremdsprache": "la psicología",
   "deutsch": "die Psychologie",
   "beispiel": "Estudió psicología en Granada.",
-  "rang": 729
+  "rang": 729,
+  "id": "la-psicologia"
  },
  {
   "fremdsprache": "encubierto/a",
   "deutsch": "verdeckt",
   "beispiel": "Es un agente encubierto.",
-  "rang": 730
+  "rang": 730,
+  "id": "encubierto-a"
  },
  {
   "fremdsprache": "arriesgado/a",
   "deutsch": "riskant",
   "beispiel": "Es una inversión arriesgada.",
-  "rang": 731
+  "rang": 731,
+  "id": "arriesgado-a"
  },
  {
   "fremdsprache": "la esfera",
   "deutsch": "die Kugel; die Sphäre",
   "beispiel": "En la esfera política…",
-  "rang": 732
+  "rang": 732,
+  "id": "la-esfera"
  },
  {
   "fremdsprache": "relevante",
   "deutsch": "relevant",
   "beispiel": "Esa información no es relevante.",
-  "rang": 733
+  "rang": 733,
+  "id": "relevante"
  },
  {
   "fremdsprache": "estrellarse",
   "deutsch": "zerschellen, verunglücken",
   "beispiel": "El avión se estrelló en el mar.",
-  "rang": 734
+  "rang": 734,
+  "id": "estrellarse"
  },
  {
   "fremdsprache": "la inspiración",
   "deutsch": "die Inspiration",
   "beispiel": "Busco inspiración para la presentación.",
-  "rang": 735
+  "rang": 735,
+  "id": "la-inspiracion"
  },
  {
   "fremdsprache": "el barril",
   "deutsch": "das Fass",
   "beispiel": "El precio del barril de petróleo subió.",
-  "rang": 736
+  "rang": 736,
+  "id": "el-barril"
  },
  {
   "fremdsprache": "el apetito",
   "deutsch": "der Appetit",
   "beispiel": "No tengo apetito.",
-  "rang": 737
+  "rang": 737,
+  "id": "el-apetito"
  },
  {
   "fremdsprache": "el administrador / la administradora",
   "deutsch": "der Verwalter, der Administrator",
   "beispiel": "El administrador del sistema cambió las contraseñas.",
-  "rang": 738
+  "rang": 738,
+  "id": "el-administrador-la-administradora"
  },
  {
   "fremdsprache": "residir",
   "deutsch": "wohnen, ansässig sein",
   "beispiel": "Reside en Alemania desde 2010.",
-  "rang": 739
+  "rang": 739,
+  "id": "residir"
  },
  {
   "fremdsprache": "el ladrillo",
   "deutsch": "der Ziegelstein",
   "beispiel": "Una casa de ladrillo.",
-  "rang": 740
+  "rang": 740,
+  "id": "el-ladrillo"
  },
  {
-  "fremdsprache": "remover",
+  "fremdsprache": "remover (remuevo, remueves, removido)",
   "deutsch": "umrühren; aufwühlen",
   "beispiel": "Remueve la salsa de vez en cuando.",
-  "rang": 741
+  "rang": 741,
+  "id": "remover"
  },
  {
   "fremdsprache": "la persecución",
   "deutsch": "die Verfolgung",
   "beispiel": "Hubo una persecución policial.",
-  "rang": 742
+  "rang": 742,
+  "id": "la-persecucion"
  },
  {
   "fremdsprache": "disputar",
   "deutsch": "austragen, streiten um",
   "beispiel": "Disputaron la final en Sevilla.",
-  "rang": 743
+  "rang": 743,
+  "id": "disputar"
  },
  {
   "fremdsprache": "la corrección",
   "deutsch": "die Korrektur",
   "beispiel": "Hice algunas correcciones al texto.",
-  "rang": 744
+  "rang": 744,
+  "id": "la-correccion"
  },
  {
   "fremdsprache": "el juramento",
   "deutsch": "der Eid",
   "beispiel": "Hizo juramento de su cargo.",
-  "rang": 745
+  "rang": 745,
+  "id": "el-juramento"
  },
  {
   "fremdsprache": "el buque",
   "deutsch": "das Schiff",
   "beispiel": "Un buque de carga llegó al puerto.",
-  "rang": 746
+  "rang": 746,
+  "id": "el-buque"
  },
  {
   "fremdsprache": "el admirador / la admiradora",
   "deutsch": "der Bewunderer, der Fan",
   "beispiel": "Tiene muchos admiradores.",
-  "rang": 747
+  "rang": 747,
+  "id": "el-admirador-la-admiradora"
  },
  {
   "fremdsprache": "el cachorro",
   "deutsch": "der Welpe",
   "beispiel": "Adoptamos un cachorro.",
-  "rang": 748
+  "rang": 748,
+  "id": "el-cachorro"
  },
  {
   "fremdsprache": "respaldar",
   "deutsch": "unterstützen",
   "beispiel": "El jefe respaldó mi propuesta.",
-  "rang": 749
+  "rang": 749,
+  "id": "respaldar"
  },
  {
   "fremdsprache": "el estímulo",
   "deutsch": "der Anreiz, der Reiz",
   "beispiel": "Es un estímulo para seguir.",
-  "rang": 750
+  "rang": 750,
+  "id": "el-estimulo"
  },
  {
   "fremdsprache": "la polémica",
   "deutsch": "die Kontroverse",
   "beispiel": "La decisión generó polémica.",
-  "rang": 751
+  "rang": 751,
+  "id": "la-polemica"
  },
  {
   "fremdsprache": "la cucharada",
   "deutsch": "der Esslöffel (Menge)",
   "beispiel": "Añade dos cucharadas de azúcar.",
-  "rang": 752
+  "rang": 752,
+  "id": "la-cucharada"
  },
  {
   "fremdsprache": "la sirena",
   "deutsch": "die Sirene; die Meerjungfrau",
   "beispiel": "Se oyó la sirena de la ambulancia.",
-  "rang": 753
+  "rang": 753,
+  "id": "la-sirena"
  },
  {
   "fremdsprache": "institucional",
   "deutsch": "institutionell",
   "beispiel": "Es un acto institucional.",
-  "rang": 754
+  "rang": 754,
+  "id": "institucional"
  },
  {
   "fremdsprache": "restante",
   "deutsch": "restlich",
   "beispiel": "Los días restantes los paso en casa.",
-  "rang": 755
+  "rang": 755,
+  "id": "restante"
  },
  {
   "fremdsprache": "estratégico/a",
   "deutsch": "strategisch",
   "beispiel": "Es un proyecto estratégico.",
-  "rang": 756
+  "rang": 756,
+  "id": "estrategico-a"
  },
  {
   "fremdsprache": "geográfico/a",
   "deutsch": "geografisch",
   "beispiel": "La situación geográfica es ideal.",
-  "rang": 757
+  "rang": 757,
+  "id": "geografico-a"
  },
  {
   "fremdsprache": "el ataúd",
   "deutsch": "der Sarg",
   "beispiel": "Llevaron el ataúd a la iglesia.",
-  "rang": 758
+  "rang": 758,
+  "id": "el-ataud"
  },
  {
   "fremdsprache": "atascado/a",
   "deutsch": "festgefahren, verstopft",
   "beispiel": "El cajón está atascado.",
-  "rang": 759
+  "rang": 759,
+  "id": "atascado-a"
  },
  {
   "fremdsprache": "la hemorragia",
   "deutsch": "die Blutung",
   "beispiel": "Tuvo una hemorragia interna.",
-  "rang": 760
+  "rang": 760,
+  "id": "la-hemorragia"
  },
  {
   "fremdsprache": "el nudo",
   "deutsch": "der Knoten",
   "beispiel": "Hazme un nudo en la corbata.",
-  "rang": 761
+  "rang": 761,
+  "id": "el-nudo"
  },
  {
   "fremdsprache": "el clavo",
   "deutsch": "der Nagel; die Gewürznelke",
   "beispiel": "Diste en el clavo.",
-  "rang": 762
+  "rang": 762,
+  "id": "el-clavo"
  },
  {
   "fremdsprache": "incendiar",
   "deutsch": "in Brand setzen",
   "beispiel": "Incendiaron un coche.",
-  "rang": 763
+  "rang": 763,
+  "id": "incendiar"
  },
  {
   "fremdsprache": "sanguíneo/a",
   "deutsch": "Blut-",
   "beispiel": "¿Cuál es tu grupo sanguíneo?",
-  "rang": 764
+  "rang": 764,
+  "id": "sanguineo-a"
  },
  {
   "fremdsprache": "el reparto",
   "deutsch": "die Verteilung; die Zustellung; die Besetzung",
   "beispiel": "El reparto de paquetes es por la mañana.",
-  "rang": 765
+  "rang": 765,
+  "id": "el-reparto"
  },
  {
   "fremdsprache": "la infraestructura",
   "deutsch": "die Infrastruktur",
   "beispiel": "La infraestructura de hidrógeno es aún escasa.",
-  "rang": 766
+  "rang": 766,
+  "id": "la-infraestructura"
  },
  {
   "fremdsprache": "la obsesión",
   "deutsch": "die Besessenheit",
   "beispiel": "Tiene obsesión por el orden.",
-  "rang": 767
+  "rang": 767,
+  "id": "la-obsesion"
  },
  {
   "fremdsprache": "el mandato",
   "deutsch": "das Mandat, die Amtszeit",
   "beispiel": "Su mandato termina en 2027.",
-  "rang": 768
+  "rang": 768,
+  "id": "el-mandato"
  },
  {
   "fremdsprache": "la limitación",
   "deutsch": "die Einschränkung",
   "beispiel": "Tiene limitaciones de movilidad.",
-  "rang": 769
+  "rang": 769,
+  "id": "la-limitacion"
  },
  {
   "fremdsprache": "la documentación",
   "deutsch": "die Unterlagen",
   "beispiel": "Traiga la documentación del coche.",
-  "rang": 770
+  "rang": 770,
+  "id": "la-documentacion"
  },
  {
-  "fremdsprache": "asentarse",
+  "fremdsprache": "asentarse (me asiento, te asientas, asentado)",
   "deutsch": "sich niederlassen",
   "beispiel": "Se asentaron cerca del río.",
-  "rang": 771
+  "rang": 771,
+  "id": "asentarse"
  },
  {
   "fremdsprache": "el prestigio",
   "deutsch": "das Ansehen",
   "beispiel": "Es una empresa de prestigio.",
-  "rang": 772
+  "rang": 772,
+  "id": "el-prestigio"
  },
  {
   "fremdsprache": "estrangular",
   "deutsch": "erwürgen",
   "beispiel": "Casi lo estrangula.",
-  "rang": 773
+  "rang": 773,
+  "id": "estrangular"
  },
  {
-  "fremdsprache": "desplegar",
+  "fremdsprache": "desplegar (despliego, despliegas, desplegado)",
   "deutsch": "entfalten; ausrollen (Software)",
   "beispiel": "Desplegamos la nueva versión el lunes.",
-  "rang": 774
+  "rang": 774,
+  "id": "desplegar"
  },
  {
   "fremdsprache": "el montaje",
   "deutsch": "die Montage; der Schnitt",
   "beispiel": "La línea de montaje está parada.",
-  "rang": 775
+  "rang": 775,
+  "id": "el-montaje"
  },
  {
   "fremdsprache": "la emisora",
   "deutsch": "der Sender",
   "beispiel": "Escucho una emisora de radio española.",
-  "rang": 776
+  "rang": 776,
+  "id": "la-emisora"
  },
  {
   "fremdsprache": "el difunto / la difunta",
   "deutsch": "der/die Verstorbene",
   "beispiel": "Rezaron por el difunto.",
-  "rang": 777
+  "rang": 777,
+  "id": "el-difunto-la-difunta"
  },
  {
   "fremdsprache": "brutal",
   "deutsch": "brutal; der Wahnsinn (ugs.)",
   "beispiel": "El concierto fue brutal.",
-  "rang": 778
+  "rang": 778,
+  "id": "brutal"
  },
  {
   "fremdsprache": "aterrorizar",
   "deutsch": "in Angst versetzen",
   "beispiel": "La tormenta aterrorizó a los niños.",
-  "rang": 779
+  "rang": 779,
+  "id": "aterrorizar"
  },
  {
   "fremdsprache": "sobrio/a",
   "deutsch": "nüchtern; schlicht",
   "beispiel": "Prefiero un diseño sobrio.",
-  "rang": 780
+  "rang": 780,
+  "id": "sobrio-a"
  },
  {
   "fremdsprache": "el apuro",
   "deutsch": "die Notlage, die Verlegenheit",
   "beispiel": "Me sacaste de un apuro.",
-  "rang": 781
+  "rang": 781,
+  "id": "el-apuro"
  },
  {
   "fremdsprache": "considerable",
   "deutsch": "beträchtlich",
   "beispiel": "Hubo un aumento considerable de precios.",
-  "rang": 782
+  "rang": 782,
+  "id": "considerable"
  },
  {
   "fremdsprache": "el aborto",
   "deutsch": "die Abtreibung; die Fehlgeburt",
   "beispiel": "El aborto es legal en España.",
-  "rang": 783
+  "rang": 783,
+  "id": "el-aborto"
  },
  {
   "fremdsprache": "el matón",
   "deutsch": "der Schläger",
   "beispiel": "El matón del colegio.",
-  "rang": 784
+  "rang": 784,
+  "id": "el-maton"
  },
  {
   "fremdsprache": "equivalente",
   "deutsch": "gleichwertig; die Entsprechung",
   "beispiel": "¿Cuál es el equivalente en euros?",
-  "rang": 785
+  "rang": 785,
+  "id": "equivalente"
  },
  {
   "fremdsprache": "el colaborador / la colaboradora",
   "deutsch": "der Mitarbeiter",
   "beispiel": "Agradezco a todos mis colaboradores.",
-  "rang": 786
+  "rang": 786,
+  "id": "el-colaborador-la-colaboradora"
  },
  {
   "fremdsprache": "ejercitar",
   "deutsch": "üben, trainieren",
   "beispiel": "Hay que ejercitar la memoria.",
-  "rang": 787
+  "rang": 787,
+  "id": "ejercitar"
  },
  {
   "fremdsprache": "blando/a",
   "deutsch": "weich",
   "beispiel": "Este colchón es demasiado blando.",
-  "rang": 788
+  "rang": 788,
+  "id": "blando-a"
  },
  {
   "fremdsprache": "consolidar",
   "deutsch": "festigen",
   "beispiel": "Queremos consolidar nuestra posición en el mercado.",
-  "rang": 789
+  "rang": 789,
+  "id": "consolidar"
  },
  {
   "fremdsprache": "el triple",
   "deutsch": "das Dreifache",
   "beispiel": "Cuesta el triple que antes.",
-  "rang": 790
+  "rang": 790,
+  "id": "el-triple"
  },
  {
   "fremdsprache": "el anfitrión / la anfitriona",
   "deutsch": "der Gastgeber",
   "beispiel": "Los anfitriones nos recibieron con cava.",
-  "rang": 791
+  "rang": 791,
+  "id": "el-anfitrion-la-anfitriona"
  },
  {
   "fremdsprache": "devorar",
   "deutsch": "verschlingen",
   "beispiel": "Devoró el libro en dos días.",
-  "rang": 792
+  "rang": 792,
+  "id": "devorar"
  },
  {
   "fremdsprache": "el cumplimiento",
   "deutsch": "die Erfüllung, die Einhaltung",
   "beispiel": "El cumplimiento de las normas es obligatorio.",
-  "rang": 793
+  "rang": 793,
+  "id": "el-cumplimiento"
  },
  {
   "fremdsprache": "la nuez",
   "deutsch": "die Walnuss",
   "beispiel": "Una tarta de nueces.",
-  "rang": 794
+  "rang": 794,
+  "id": "la-nuez"
  },
  {
   "fremdsprache": "la suspensión",
   "deutsch": "die Aussetzung; die Federung",
   "beispiel": "La suspensión del coche hace ruido.",
-  "rang": 795
+  "rang": 795,
+  "id": "la-suspension"
  },
  {
   "fremdsprache": "acosar",
   "deutsch": "belästigen, bedrängen",
   "beispiel": "Lo acosaban en el trabajo.",
-  "rang": 796
+  "rang": 796,
+  "id": "acosar"
  },
  {
-  "fremdsprache": "quebrar",
+  "fremdsprache": "quebrar (quiebro, quiebras, quebrado)",
   "deutsch": "brechen; pleitegehen",
   "beispiel": "La empresa quebró en 2009.",
-  "rang": 797
+  "rang": 797,
+  "id": "quebrar"
  },
  {
   "fremdsprache": "el residuo",
   "deutsch": "der Abfall, der Rückstand",
   "beispiel": "Hay que separar los residuos.",
-  "rang": 798
+  "rang": 798,
+  "id": "el-residuo"
  },
  {
   "fremdsprache": "derrumbarse",
   "deutsch": "einstürzen; zusammenbrechen",
   "beispiel": "El edificio se derrumbó.",
-  "rang": 799
+  "rang": 799,
+  "id": "derrumbarse"
  },
  {
   "fremdsprache": "arrodillarse",
   "deutsch": "niederknien",
   "beispiel": "Se arrodilló para pedirle matrimonio.",
-  "rang": 800
+  "rang": 800,
+  "id": "arrodillarse"
  },
  {
   "fremdsprache": "el asilo",
   "deutsch": "das Asyl; das Altenheim",
   "beispiel": "Pidió asilo político.",
-  "rang": 801
+  "rang": 801,
+  "id": "el-asilo"
  },
  {
   "fremdsprache": "la chimenea",
   "deutsch": "der Kamin, der Schornstein",
   "beispiel": "Encendimos la chimenea.",
-  "rang": 802
+  "rang": 802,
+  "id": "la-chimenea"
  },
  {
   "fremdsprache": "la furia",
   "deutsch": "die Wut",
   "beispiel": "Salió con furia.",
-  "rang": 803
+  "rang": 803,
+  "id": "la-furia"
  },
  {
   "fremdsprache": "la orina",
   "deutsch": "der Urin",
   "beispiel": "Análisis de orina.",
-  "rang": 804
+  "rang": 804,
+  "id": "la-orina"
  },
  {
   "fremdsprache": "el fanático / la fanática",
   "deutsch": "der Fanatiker; der Fan",
   "beispiel": "Es un fanático del fútbol.",
-  "rang": 805
+  "rang": 805,
+  "id": "el-fanatico-la-fanatica"
  },
  {
   "fremdsprache": "inyectar",
   "deutsch": "spritzen, injizieren",
   "beispiel": "El plástico se inyecta en el molde.",
-  "rang": 806
+  "rang": 806,
+  "id": "inyectar"
  },
  {
   "fremdsprache": "la intimidad",
   "deutsch": "die Privatsphäre",
   "beispiel": "Respeta mi intimidad.",
-  "rang": 807
+  "rang": 807,
+  "id": "la-intimidad"
  },
  {
   "fremdsprache": "presumir de",
   "deutsch": "angeben mit",
   "beispiel": "Siempre presume de su coche.",
-  "rang": 808
+  "rang": 808,
+  "id": "presumir-de"
  },
  {
   "fremdsprache": "la portada",
   "deutsch": "die Titelseite, das Cover",
   "beispiel": "Salió en la portada del periódico.",
-  "rang": 809
+  "rang": 809,
+  "id": "la-portada"
  },
  {
   "fremdsprache": "el vagabundo / la vagabunda",
   "deutsch": "der Obdachlose, der Landstreicher",
   "beispiel": "Un vagabundo dormía en el banco.",
-  "rang": 810
+  "rang": 810,
+  "id": "el-vagabundo-la-vagabunda"
  },
  {
   "fremdsprache": "la complicación",
   "deutsch": "die Komplikation",
   "beispiel": "Surgieron complicaciones.",
-  "rang": 811
+  "rang": 811,
+  "id": "la-complicacion"
  },
  {
   "fremdsprache": "repugnante",
   "deutsch": "ekelhaft",
   "beispiel": "Este olor es repugnante.",
-  "rang": 812
+  "rang": 812,
+  "id": "repugnante"
  },
  {
   "fremdsprache": "el trofeo",
   "deutsch": "die Trophäe",
   "beispiel": "Levantaron el trofeo.",
-  "rang": 813
+  "rang": 813,
+  "id": "el-trofeo"
  },
  {
   "fremdsprache": "la determinación",
   "deutsch": "die Entschlossenheit; die Bestimmung",
   "beispiel": "Actuó con determinación.",
-  "rang": 814
+  "rang": 814,
+  "id": "la-determinacion"
  },
  {
   "fremdsprache": "el brindis",
   "deutsch": "der Toast, der Trinkspruch",
   "beispiel": "Hizo un brindis por los novios.",
-  "rang": 815
+  "rang": 815,
+  "id": "el-brindis"
  },
  {
   "fremdsprache": "el estreno",
   "deutsch": "die Premiere",
   "beispiel": "El estreno de la película es el viernes.",
-  "rang": 816
+  "rang": 816,
+  "id": "el-estreno"
  },
  {
   "fremdsprache": "el maletín",
   "deutsch": "die Aktentasche",
   "beispiel": "Dejó el maletín en el tren.",
-  "rang": 817
+  "rang": 817,
+  "id": "el-maletin"
  },
  {
   "fremdsprache": "la subasta",
   "deutsch": "die Versteigerung",
   "beispiel": "Compró el cuadro en una subasta.",
-  "rang": 818
+  "rang": 818,
+  "id": "la-subasta"
  },
  {
   "fremdsprache": "el traslado",
   "deutsch": "der Umzug, die Versetzung",
   "beispiel": "Pidió el traslado a otra planta.",
-  "rang": 819
+  "rang": 819,
+  "id": "el-traslado"
  },
  {
   "fremdsprache": "vergonzoso/a",
   "deutsch": "beschämend; schüchtern",
   "beispiel": "Es vergonzoso cómo nos trataron.",
-  "rang": 820
+  "rang": 820,
+  "id": "vergonzoso-a"
  },
  {
   "fremdsprache": "el indicio",
   "deutsch": "das Anzeichen, das Indiz",
   "beispiel": "Hay indicios de mejora.",
-  "rang": 821
+  "rang": 821,
+  "id": "el-indicio"
  },
  {
   "fremdsprache": "latir",
   "deutsch": "schlagen (Herz)",
   "beispiel": "Me latía el corazón muy rápido.",
-  "rang": 822
+  "rang": 822,
+  "id": "latir"
  },
  {
   "fremdsprache": "la noción",
   "deutsch": "der Begriff, die Ahnung",
   "beispiel": "No tengo noción del tiempo.",
-  "rang": 823
+  "rang": 823,
+  "id": "la-nocion"
  },
  {
   "fremdsprache": "la expedición",
   "deutsch": "die Expedition; der Versand",
   "beispiel": "La expedición sale del almacén a las seis.",
-  "rang": 824
+  "rang": 824,
+  "id": "la-expedicion"
  },
  {
   "fremdsprache": "el planteamiento",
   "deutsch": "der Ansatz",
   "beispiel": "El planteamiento del problema es correcto.",
-  "rang": 825
+  "rang": 825,
+  "id": "el-planteamiento"
  },
  {
   "fremdsprache": "racional",
   "deutsch": "rational",
   "beispiel": "Hay que tomar una decisión racional.",
-  "rang": 826
+  "rang": 826,
+  "id": "racional"
  },
  {
   "fremdsprache": "el protector / la protectora",
   "deutsch": "der Beschützer; der Schutz",
   "beispiel": "Protector solar, por favor.",
-  "rang": 827
+  "rang": 827,
+  "id": "el-protector-la-protectora"
  },
  {
   "fremdsprache": "el coco",
   "deutsch": "die Kokosnuss; der Kopf (ugs.)",
   "beispiel": "Me estás comiendo el coco.",
-  "rang": 828
+  "rang": 828,
+  "id": "el-coco"
  },
  {
   "fremdsprache": "expandir",
   "deutsch": "ausweiten",
   "beispiel": "La empresa quiere expandirse a México.",
-  "rang": 829
+  "rang": 829,
+  "id": "expandir"
  },
  {
   "fremdsprache": "el abandono",
   "deutsch": "das Verlassen, die Verwahrlosung",
   "beispiel": "El edificio está en estado de abandono.",
-  "rang": 830
+  "rang": 830,
+  "id": "el-abandono"
  },
  {
   "fremdsprache": "el centenar",
   "deutsch": "das Hundert (ca.)",
   "beispiel": "Vinieron un centenar de personas.",
-  "rang": 831
+  "rang": 831,
+  "id": "el-centenar"
  },
  {
   "fremdsprache": "el retorno",
   "deutsch": "die Rückkehr; die Rendite",
   "beispiel": "El retorno de la inversión es de dos años.",
-  "rang": 832
+  "rang": 832,
+  "id": "el-retorno"
  },
  {
   "fremdsprache": "la demostración",
   "deutsch": "die Vorführung; der Beweis",
   "beispiel": "Hicimos una demostración del producto.",
-  "rang": 833
+  "rang": 833,
+  "id": "la-demostracion"
  },
  {
   "fremdsprache": "asiático/a",
   "deutsch": "asiatisch",
   "beispiel": "Me gusta la comida asiática.",
-  "rang": 834
+  "rang": 834,
+  "id": "asiatico-a"
  },
  {
-  "fremdsprache": "regir",
+  "fremdsprache": "regir (rijo, riges, regido)",
   "deutsch": "gelten; regieren",
   "beispiel": "Estas normas rigen desde enero.",
-  "rang": 835
+  "rang": 835,
+  "id": "regir"
  },
  {
   "fremdsprache": "el presentimiento",
   "deutsch": "die Vorahnung",
   "beispiel": "Tengo un mal presentimiento.",
-  "rang": 836
+  "rang": 836,
+  "id": "el-presentimiento"
  },
  {
   "fremdsprache": "la difusión",
   "deutsch": "die Verbreitung",
   "beispiel": "La difusión de la noticia fue rápida.",
-  "rang": 837
+  "rang": 837,
+  "id": "la-difusion"
  },
  {
   "fremdsprache": "honrar",
   "deutsch": "ehren",
   "beispiel": "Nos honra con su visita.",
-  "rang": 838
+  "rang": 838,
+  "id": "honrar"
  },
  {
   "fremdsprache": "imprescindible",
   "deutsch": "unverzichtbar",
   "beispiel": "Es imprescindible llevar casco.",
-  "rang": 839
+  "rang": 839,
+  "id": "imprescindible"
  },
  {
-  "fremdsprache": "contraer",
+  "fremdsprache": "contraer (contraigo, contraes, contraído)",
   "deutsch": "zusammenziehen; sich zuziehen; eingehen (Ehe)",
   "beispiel": "Contrajo una infección.",
-  "rang": 840
+  "rang": 840,
+  "id": "contraer"
  },
  {
   "fremdsprache": "el radar",
   "deutsch": "der Radar, der Blitzer",
   "beispiel": "Me pilló el radar a 130.",
-  "rang": 841
+  "rang": 841,
+  "id": "el-radar"
  },
  {
   "fremdsprache": "intacto/a",
   "deutsch": "unversehrt",
   "beispiel": "El paquete llegó intacto.",
-  "rang": 842
+  "rang": 842,
+  "id": "intacto-a"
  },
  {
   "fremdsprache": "la gala",
   "deutsch": "die Gala",
   "beispiel": "La gala de los Goya.",
-  "rang": 843
+  "rang": 843,
+  "id": "la-gala"
  },
  {
   "fremdsprache": "la bandeja",
   "deutsch": "das Tablett; das Fach",
   "beispiel": "La bandeja de entrada está llena.",
-  "rang": 844
+  "rang": 844,
+  "id": "la-bandeja"
  },
  {
   "fremdsprache": "convencional",
   "deutsch": "konventionell",
   "beispiel": "Coches convencionales y eléctricos.",
-  "rang": 845
+  "rang": 845,
+  "id": "convencional"
  },
  {
   "fremdsprache": "rudo/a",
   "deutsch": "grob, rau",
   "beispiel": "Es un hombre rudo pero amable.",
-  "rang": 846
+  "rang": 846,
+  "id": "rudo-a"
  },
  {
   "fremdsprache": "despreciar",
   "deutsch": "verachten",
   "beispiel": "No desprecies su ayuda.",
-  "rang": 847
+  "rang": 847,
+  "id": "despreciar"
  },
  {
   "fremdsprache": "amistoso/a",
   "deutsch": "freundschaftlich",
   "beispiel": "Un partido amistoso.",
-  "rang": 848
+  "rang": 848,
+  "id": "amistoso-a"
  },
  {
   "fremdsprache": "vulgar",
   "deutsch": "gewöhnlich; vulgär",
   "beispiel": "Es un comentario vulgar.",
-  "rang": 849
+  "rang": 849,
+  "id": "vulgar"
  },
  {
   "fremdsprache": "respectivamente",
   "deutsch": "beziehungsweise, jeweils",
   "beispiel": "Tienen 30 y 35 años respectivamente.",
-  "rang": 850
+  "rang": 850,
+  "id": "respectivamente"
  },
  {
   "fremdsprache": "la enfermería",
   "deutsch": "die Krankenstation; die Krankenpflege",
   "beispiel": "Llévalo a la enfermería.",
-  "rang": 851
+  "rang": 851,
+  "id": "la-enfermeria"
  },
  {
   "fremdsprache": "la ideología",
   "deutsch": "die Ideologie",
   "beispiel": "No comparto su ideología.",
-  "rang": 852
+  "rang": 852,
+  "id": "la-ideologia"
  },
  {
   "fremdsprache": "prolongar",
   "deutsch": "verlängern",
   "beispiel": "Prolongaron la reunión una hora.",
-  "rang": 853
+  "rang": 853,
+  "id": "prolongar"
  },
  {
   "fremdsprache": "alabar",
   "deutsch": "loben",
   "beispiel": "Todos alabaron su trabajo.",
-  "rang": 854
+  "rang": 854,
+  "id": "alabar"
  },
  {
   "fremdsprache": "descifrar",
   "deutsch": "entziffern",
   "beispiel": "No puedo descifrar su letra.",
-  "rang": 855
+  "rang": 855,
+  "id": "descifrar"
  },
  {
   "fremdsprache": "la cerradura",
   "deutsch": "das Schloss (Tür)",
   "beispiel": "Cambiamos la cerradura.",
-  "rang": 856
+  "rang": 856,
+  "id": "la-cerradura"
  },
  {
-  "fremdsprache": "conmover",
+  "fremdsprache": "conmover (conmuevo, conmueves, conmovido)",
   "deutsch": "rühren, bewegen",
   "beispiel": "Su historia me conmovió.",
-  "rang": 857
+  "rang": 857,
+  "id": "conmover"
  },
  {
   "fremdsprache": "la candidatura",
   "deutsch": "die Kandidatur, die Bewerbung",
   "beispiel": "Presentó su candidatura.",
-  "rang": 858
+  "rang": 858,
+  "id": "la-candidatura"
  },
  {
   "fremdsprache": "el puñado",
   "deutsch": "die Handvoll",
   "beispiel": "Un puñado de arroz.",
-  "rang": 859
+  "rang": 859,
+  "id": "el-punado"
  },
  {
   "fremdsprache": "ahorcar",
   "deutsch": "erhängen",
   "beispiel": "Lo ahorcaron en la plaza en 1650.",
-  "rang": 860
+  "rang": 860,
+  "id": "ahorcar"
  },
  {
   "fremdsprache": "la contradicción",
   "deutsch": "der Widerspruch",
   "beispiel": "Hay una contradicción en sus palabras.",
-  "rang": 861
+  "rang": 861,
+  "id": "la-contradiccion"
  },
  {
   "fremdsprache": "el fugitivo / la fugitiva",
   "deutsch": "der Flüchtige",
   "beispiel": "Buscan al fugitivo.",
-  "rang": 862
+  "rang": 862,
+  "id": "el-fugitivo-la-fugitiva"
  },
  {
   "fremdsprache": "la contribución",
   "deutsch": "der Beitrag",
   "beispiel": "Gracias por tu contribución.",
-  "rang": 863
+  "rang": 863,
+  "id": "la-contribucion"
  },
  {
   "fremdsprache": "sereno/a",
   "deutsch": "ruhig, gelassen",
   "beispiel": "Se mantuvo sereno.",
-  "rang": 864
+  "rang": 864,
+  "id": "sereno-a"
  },
  {
   "fremdsprache": "la ofensiva",
   "deutsch": "die Offensive",
   "beispiel": "Lanzaron una ofensiva comercial.",
-  "rang": 865
+  "rang": 865,
+  "id": "la-ofensiva"
  },
  {
   "fremdsprache": "dominante",
   "deutsch": "dominant, vorherrschend",
   "beispiel": "Es la opinión dominante.",
-  "rang": 866
+  "rang": 866,
+  "id": "dominante"
  },
  {
   "fremdsprache": "el gatillo",
   "deutsch": "der Abzug (Waffe)",
   "beispiel": "Apretó el gatillo.",
-  "rang": 867
+  "rang": 867,
+  "id": "el-gatillo"
  },
  {
   "fremdsprache": "la decena",
   "deutsch": "etwa zehn",
   "beispiel": "Una decena de personas esperaban.",
-  "rang": 868
+  "rang": 868,
+  "id": "la-decena"
  },
  {
   "fremdsprache": "el altar",
   "deutsch": "der Altar",
   "beispiel": "Se casaron frente al altar.",
-  "rang": 869
+  "rang": 869,
+  "id": "el-altar"
  },
  {
   "fremdsprache": "la salvación",
   "deutsch": "die Rettung",
   "beispiel": "Fue mi salvación.",
-  "rang": 870
+  "rang": 870,
+  "id": "la-salvacion"
  },
  {
   "fremdsprache": "arrebatar",
   "deutsch": "entreißen",
   "beispiel": "Le arrebataron el bolso.",
-  "rang": 871
+  "rang": 871,
+  "id": "arrebatar"
  },
  {
   "fremdsprache": "ardiente",
   "deutsch": "brennend, glühend",
   "beispiel": "Un deseo ardiente.",
-  "rang": 872
+  "rang": 872,
+  "id": "ardiente"
  },
  {
-  "fremdsprache": "maldecir",
+  "fremdsprache": "maldecir (maldigo, maldices, maldecido)",
   "deutsch": "verfluchen",
   "beispiel": "Maldijo su mala suerte.",
-  "rang": 873
+  "rang": 873,
+  "id": "maldecir"
  },
  {
   "fremdsprache": "repentino/a",
   "deutsch": "plötzlich",
   "beispiel": "Un cambio repentino de tiempo.",
-  "rang": 874
+  "rang": 874,
+  "id": "repentino-a"
  },
  {
   "fremdsprache": "liquidar",
   "deutsch": "abwickeln, ausverkaufen; begleichen",
   "beispiel": "Liquidaron todo el stock.",
-  "rang": 875
+  "rang": 875,
+  "id": "liquidar"
  },
  {
   "fremdsprache": "el guerrero / la guerrera",
   "deutsch": "der Krieger",
   "beispiel": "Es un guerrero.",
-  "rang": 876
+  "rang": 876,
+  "id": "el-guerrero-la-guerrera"
  },
  {
   "fremdsprache": "el tejado",
   "deutsch": "das Dach",
   "beispiel": "Hay un gato en el tejado.",
-  "rang": 877
+  "rang": 877,
+  "id": "el-tejado"
  },
  {
   "fremdsprache": "el bando",
   "deutsch": "die Seite, die Partei; der Erlass",
   "beispiel": "¿De qué bando estás?",
-  "rang": 878
+  "rang": 878,
+  "id": "el-bando"
  },
  {
   "fremdsprache": "el jinete",
   "deutsch": "der Reiter",
   "beispiel": "El jinete cayó del caballo.",
-  "rang": 879
+  "rang": 879,
+  "id": "el-jinete"
  },
  {
   "fremdsprache": "el mozo / la moza",
   "deutsch": "der Bursche; der Gehilfe",
   "beispiel": "Mozo de almacén.",
-  "rang": 880
+  "rang": 880,
+  "id": "el-mozo-la-moza"
  },
  {
   "fremdsprache": "la normalidad",
   "deutsch": "die Normalität",
   "beispiel": "Volvimos a la normalidad.",
-  "rang": 881
+  "rang": 881,
+  "id": "la-normalidad"
  },
  {
   "fremdsprache": "el convento",
   "deutsch": "das Kloster",
   "beispiel": "Las monjas del convento hacen dulces.",
-  "rang": 882
+  "rang": 882,
+  "id": "el-convento"
  },
  {
   "fremdsprache": "moderado/a",
   "deutsch": "gemäßigt, mäßig",
   "beispiel": "Precios moderados.",
-  "rang": 883
+  "rang": 883,
+  "id": "moderado-a"
  },
  {
   "fremdsprache": "el artefacto",
   "deutsch": "der Sprengsatz; das Gerät",
   "beispiel": "Explotó un artefacto.",
-  "rang": 884
+  "rang": 884,
+  "id": "el-artefacto"
  },
  {
   "fremdsprache": "imaginario/a",
   "deutsch": "eingebildet, imaginär",
   "beispiel": "Un amigo imaginario.",
-  "rang": 885
+  "rang": 885,
+  "id": "imaginario-a"
  },
  {
   "fremdsprache": "la financiación",
   "deutsch": "die Finanzierung",
   "beispiel": "Buscamos financiación para el proyecto.",
-  "rang": 886
+  "rang": 886,
+  "id": "la-financiacion"
  },
  {
   "fremdsprache": "el rencor",
   "deutsch": "der Groll",
   "beispiel": "No le guardo rencor.",
-  "rang": 887
+  "rang": 887,
+  "id": "el-rencor"
  },
  {
   "fremdsprache": "el exilio",
   "deutsch": "das Exil",
   "beispiel": "Vivió en el exilio en México.",
-  "rang": 888
+  "rang": 888,
+  "id": "el-exilio"
  },
  {
   "fremdsprache": "el fundamento",
   "deutsch": "die Grundlage",
   "beispiel": "Sin fundamento.",
-  "rang": 889
+  "rang": 889,
+  "id": "el-fundamento"
  },
  {
   "fremdsprache": "la capilla",
   "deutsch": "die Kapelle",
   "beispiel": "Una pequeña capilla en la montaña.",
-  "rang": 890
+  "rang": 890,
+  "id": "la-capilla"
  },
  {
   "fremdsprache": "la mención",
   "deutsch": "die Erwähnung",
   "beispiel": "Hizo mención de tu trabajo.",
-  "rang": 891
+  "rang": 891,
+  "id": "la-mencion"
  },
  {
   "fremdsprache": "la ampliación",
   "deutsch": "die Erweiterung",
   "beispiel": "La ampliación de la planta empieza en 2027.",
-  "rang": 892
+  "rang": 892,
+  "id": "la-ampliacion"
  },
  {
   "fremdsprache": "imperial",
   "deutsch": "kaiserlich",
   "beispiel": "La Viena imperial.",
-  "rang": 893
+  "rang": 893,
+  "id": "imperial"
  },
  {
   "fremdsprache": "autonómico/a",
   "deutsch": "der autonomen Region",
   "beispiel": "Las elecciones autonómicas.",
-  "rang": 894
+  "rang": 894,
+  "id": "autonomico-a"
  },
  {
   "fremdsprache": "el espectro",
   "deutsch": "das Spektrum; das Gespenst",
   "beispiel": "Un amplio espectro de clientes.",
-  "rang": 895
+  "rang": 895,
+  "id": "el-espectro"
  },
  {
   "fremdsprache": "almacenar",
   "deutsch": "lagern, speichern",
   "beispiel": "Almacenamos las piezas en el almacén B.",
-  "rang": 896
+  "rang": 896,
+  "id": "almacenar"
  },
  {
   "fremdsprache": "el psicólogo / la psicóloga",
   "deutsch": "der Psychologe",
   "beispiel": "Va al psicólogo.",
-  "rang": 897
+  "rang": 897,
+  "id": "el-psicologo-la-psicologa"
  },
  {
   "fremdsprache": "debilitar",
   "deutsch": "schwächen",
   "beispiel": "La crisis debilitó la economía.",
-  "rang": 898
+  "rang": 898,
+  "id": "debilitar"
  },
  {
   "fremdsprache": "el cretino / la cretina",
   "deutsch": "der Trottel",
   "beispiel": "¡Qué cretino!",
-  "rang": 899
+  "rang": 899,
+  "id": "el-cretino-la-cretina"
  },
  {
   "fremdsprache": "generalizar",
   "deutsch": "verallgemeinern",
   "beispiel": "No hay que generalizar.",
-  "rang": 900
+  "rang": 900,
+  "id": "generalizar"
  },
  {
   "fremdsprache": "presenciar",
   "deutsch": "miterleben, Zeuge sein",
   "beispiel": "Presencié el accidente.",
-  "rang": 901
+  "rang": 901,
+  "id": "presenciar"
  },
  {
   "fremdsprache": "calibrar",
   "deutsch": "kalibrieren",
   "beispiel": "Hay que calibrar los instrumentos de medición.",
-  "rang": 902
+  "rang": 902,
+  "id": "calibrar"
  },
  {
   "fremdsprache": "la melodía",
   "deutsch": "die Melodie",
   "beispiel": "Una melodía pegadiza.",
-  "rang": 903
+  "rang": 903,
+  "id": "la-melodia"
  },
  {
   "fremdsprache": "la contaminación",
   "deutsch": "die Verschmutzung",
   "beispiel": "La contaminación del aire en las ciudades.",
-  "rang": 904
+  "rang": 904,
+  "id": "la-contaminacion"
  },
  {
   "fremdsprache": "la burla",
   "deutsch": "der Spott",
   "beispiel": "Fue objeto de burlas.",
-  "rang": 905
+  "rang": 905,
+  "id": "la-burla"
  },
  {
   "fremdsprache": "voltear",
   "deutsch": "umdrehen",
   "beispiel": "Voltea la tortilla con un plato.",
-  "rang": 906
+  "rang": 906,
+  "id": "voltear"
  },
  {
   "fremdsprache": "la estética",
   "deutsch": "die Ästhetik",
   "beispiel": "Cuida mucho la estética.",
-  "rang": 907
+  "rang": 907,
+  "id": "la-estetica"
  },
  {
   "fremdsprache": "la cría",
   "deutsch": "das Junge (Tier); die Zucht",
   "beispiel": "La gata tuvo crías.",
-  "rang": 908
+  "rang": 908,
+  "id": "la-cria"
  },
  {
   "fremdsprache": "la desesperación",
   "deutsch": "die Verzweiflung",
   "beispiel": "Lloraba de desesperación.",
-  "rang": 909
+  "rang": 909,
+  "id": "la-desesperacion"
  },
  {
   "fremdsprache": "confidencial",
   "deutsch": "vertraulich",
   "beispiel": "Este documento es confidencial.",
-  "rang": 910
+  "rang": 910,
+  "id": "confidencial"
  },
  {
-  "fremdsprache": "desvanecerse",
+  "fremdsprache": "desvanecerse (me desvanezco, te desvaneces, desvanecido)",
   "deutsch": "verschwinden; ohnmächtig werden",
   "beispiel": "Sus esperanzas se desvanecieron.",
-  "rang": 911
+  "rang": 911,
+  "id": "desvanecerse"
  },
  {
   "fremdsprache": "defensivo/a",
   "deutsch": "defensiv",
   "beispiel": "Se puso a la defensiva.",
-  "rang": 912
+  "rang": 912,
+  "id": "defensivo-a"
  },
  {
   "fremdsprache": "el respiro",
   "deutsch": "die Atempause",
   "beispiel": "Necesito un respiro.",
-  "rang": 913
+  "rang": 913,
+  "id": "el-respiro"
  },
  {
   "fremdsprache": "la descarga",
   "deutsch": "die Entladung; der Download; der Stromschlag",
   "beispiel": "Me dio una descarga eléctrica.",
-  "rang": 914
+  "rang": 914,
+  "id": "la-descarga"
  },
  {
   "fremdsprache": "los modales",
   "deutsch": "die Manieren",
   "beispiel": "¡Qué malos modales!",
-  "rang": 915
+  "rang": 915,
+  "id": "los-modales"
  },
  {
   "fremdsprache": "el infinito",
   "deutsch": "die Unendlichkeit",
   "beispiel": "Hasta el infinito y más allá.",
-  "rang": 916
+  "rang": 916,
+  "id": "el-infinito"
  },
  {
   "fremdsprache": "la restricción",
   "deutsch": "die Beschränkung",
   "beispiel": "Hay restricciones de agua.",
-  "rang": 917
+  "rang": 917,
+  "id": "la-restriccion"
  },
  {
   "fremdsprache": "ocasionar",
   "deutsch": "verursachen",
   "beispiel": "El temporal ocasionó daños.",
-  "rang": 918
+  "rang": 918,
+  "id": "ocasionar"
  },
  {
   "fremdsprache": "la porción",
   "deutsch": "die Portion, der Anteil",
   "beispiel": "Una porción de tarta.",
-  "rang": 919
+  "rang": 919,
+  "id": "la-porcion"
  },
  {
   "fremdsprache": "la convocatoria",
   "deutsch": "die Ausschreibung; die Einberufung",
   "beispiel": "Publicaron la convocatoria de empleo.",
-  "rang": 920
+  "rang": 920,
+  "id": "la-convocatoria"
  },
  {
   "fremdsprache": "sobrepasar",
   "deutsch": "überschreiten",
   "beispiel": "No sobrepase la velocidad máxima.",
-  "rang": 921
+  "rang": 921,
+  "id": "sobrepasar"
  },
  {
   "fremdsprache": "irrumpir",
   "deutsch": "hereinplatzen",
   "beispiel": "Irrumpió en la sala sin llamar.",
-  "rang": 922
+  "rang": 922,
+  "id": "irrumpir"
  },
  {
   "fremdsprache": "el panel",
   "deutsch": "die Tafel, das Panel",
   "beispiel": "Panel solar.",
-  "rang": 923
+  "rang": 923,
+  "id": "el-panel"
  },
  {
   "fremdsprache": "la trama",
   "deutsch": "die Handlung (Film)",
   "beispiel": "La trama de la novela es complicada.",
-  "rang": 924
+  "rang": 924,
+  "id": "la-trama"
  },
  {
   "fremdsprache": "teatral",
   "deutsch": "Theater-; theatralisch",
   "beispiel": "Es muy teatral cuando habla.",
-  "rang": 925
+  "rang": 925,
+  "id": "teatral"
  },
  {
   "fremdsprache": "el filósofo / la filósofa",
   "deutsch": "der Philosoph",
   "beispiel": "Un filósofo griego.",
-  "rang": 926
+  "rang": 926,
+  "id": "el-filosofo-la-filosofa"
  },
  {
   "fremdsprache": "resaltar",
   "deutsch": "hervorheben",
   "beispiel": "Quiero resaltar dos puntos.",
-  "rang": 927
+  "rang": 927,
+  "id": "resaltar"
  },
  {
   "fremdsprache": "glorioso/a",
   "deutsch": "glorreich",
   "beispiel": "Fue un día glorioso.",
-  "rang": 928
+  "rang": 928,
+  "id": "glorioso-a"
  },
  {
   "fremdsprache": "la planificación",
   "deutsch": "die Planung",
   "beispiel": "La planificación de la producción es mi tarea.",
-  "rang": 929
+  "rang": 929,
+  "id": "la-planificacion"
  },
  {
   "fremdsprache": "chiflado/a",
   "deutsch": "verrückt",
   "beispiel": "Está chiflado por el fútbol.",
-  "rang": 930
+  "rang": 930,
+  "id": "chiflado-a"
  },
  {
   "fremdsprache": "el aislamiento",
   "deutsch": "die Isolierung; die Isolation",
   "beispiel": "El aislamiento térmico de la casa.",
-  "rang": 931
+  "rang": 931,
+  "id": "el-aislamiento"
  },
  {
   "fremdsprache": "lamentable",
   "deutsch": "bedauerlich, erbärmlich",
   "beispiel": "Es lamentable.",
-  "rang": 932
+  "rang": 932,
+  "id": "lamentable"
  },
  {
   "fremdsprache": "la coordinación",
   "deutsch": "die Koordination",
   "beispiel": "Falta coordinación entre los departamentos.",
-  "rang": 933
+  "rang": 933,
+  "id": "la-coordinacion"
  },
  {
   "fremdsprache": "la vocación",
   "deutsch": "die Berufung",
   "beispiel": "Es médico por vocación.",
-  "rang": 934
+  "rang": 934,
+  "id": "la-vocacion"
  },
  {
-  "fremdsprache": "acertar",
+  "fremdsprache": "acertar (acierto, aciertas, acertado)",
   "deutsch": "richtig liegen, treffen",
   "beispiel": "Acertaste con el regalo.",
-  "rang": 935
+  "rang": 935,
+  "id": "acertar"
  },
  {
   "fremdsprache": "siniestro/a",
   "deutsch": "unheimlich; der Schadensfall",
   "beispiel": "Declaramos el siniestro al seguro.",
-  "rang": 936
+  "rang": 936,
+  "id": "siniestro-a"
  },
  {
-  "fremdsprache": "yacer",
+  "fremdsprache": "yacer (yazco, yaces, yacido)",
   "deutsch": "liegen (begraben)",
   "beispiel": "Aquí yace…",
-  "rang": 937
+  "rang": 937,
+  "id": "yacer"
  },
  {
   "fremdsprache": "indispensable",
   "deutsch": "unentbehrlich",
   "beispiel": "Es indispensable tu firma.",
-  "rang": 938
+  "rang": 938,
+  "id": "indispensable"
  },
  {
   "fremdsprache": "la linterna",
   "deutsch": "die Taschenlampe",
   "beispiel": "Trae una linterna.",
-  "rang": 939
+  "rang": 939,
+  "id": "la-linterna"
  },
  {
   "fremdsprache": "la distracción",
   "deutsch": "die Ablenkung",
   "beispiel": "Un momento de distracción.",
-  "rang": 940
+  "rang": 940,
+  "id": "la-distraccion"
  },
  {
   "fremdsprache": "la adopción",
   "deutsch": "die Adoption; die Übernahme",
   "beispiel": "La adopción de nuevas tecnologías.",
-  "rang": 941
+  "rang": 941,
+  "id": "la-adopcion"
  },
  {
   "fremdsprache": "la adaptación",
   "deutsch": "die Anpassung",
   "beispiel": "La adaptación al nuevo puesto.",
-  "rang": 942
+  "rang": 942,
+  "id": "la-adaptacion"
  },
  {
   "fremdsprache": "la rapidez",
   "deutsch": "die Schnelligkeit",
   "beispiel": "Gracias por la rapidez.",
-  "rang": 943
+  "rang": 943,
+  "id": "la-rapidez"
  },
  {
   "fremdsprache": "la reparación",
   "deutsch": "die Reparatur",
   "beispiel": "La reparación tarda una semana.",
-  "rang": 944
+  "rang": 944,
+  "id": "la-reparacion"
  },
  {
   "fremdsprache": "encarcelar",
   "deutsch": "einsperren",
   "beispiel": "Lo encarcelaron por fraude.",
-  "rang": 945
+  "rang": 945,
+  "id": "encarcelar"
  },
  {
-  "fremdsprache": "inducir",
+  "fremdsprache": "inducir (induzco, induces, inducido)",
   "deutsch": "verleiten, herbeiführen",
   "beispiel": "Indujo a error al cliente.",
-  "rang": 946
+  "rang": 946,
+  "id": "inducir"
  },
  {
   "fremdsprache": "vigente",
   "deutsch": "geltend, gültig",
   "beispiel": "La normativa vigente.",
-  "rang": 947
+  "rang": 947,
+  "id": "vigente"
  },
  {
   "fremdsprache": "oral",
   "deutsch": "mündlich",
   "beispiel": "Examen oral.",
-  "rang": 948
+  "rang": 948,
+  "id": "oral"
  },
  {
   "fremdsprache": "la proposición",
   "deutsch": "der Vorschlag, das Angebot",
   "beispiel": "Me hizo una proposición.",
-  "rang": 949
+  "rang": 949,
+  "id": "la-proposicion"
  },
  {
   "fremdsprache": "la donación",
   "deutsch": "die Spende",
   "beispiel": "Hizo una donación.",
-  "rang": 950
+  "rang": 950,
+  "id": "la-donacion"
  },
  {
   "fremdsprache": "atrevido/a",
   "deutsch": "mutig, gewagt",
   "beispiel": "Es una propuesta atrevida.",
-  "rang": 951
+  "rang": 951,
+  "id": "atrevido-a"
  },
  {
   "fremdsprache": "atormentar",
   "deutsch": "quälen",
   "beispiel": "Le atormenta su pasado.",
-  "rang": 952
+  "rang": 952,
+  "id": "atormentar"
  },
  {
   "fremdsprache": "el/la corresponsal",
   "deutsch": "der Korrespondent",
   "beispiel": "Es corresponsal en Berlín.",
-  "rang": 953
+  "rang": 953,
+  "id": "el-la-corresponsal"
  },
  {
   "fremdsprache": "las coordenadas",
   "deutsch": "die Koordinaten",
   "beispiel": "Mándame las coordenadas.",
-  "rang": 954
+  "rang": 954,
+  "id": "las-coordenadas"
  },
  {
   "fremdsprache": "el golfo",
   "deutsch": "der Golf; der Gauner",
   "beispiel": "El golfo de Vizcaya.",
-  "rang": 955
+  "rang": 955,
+  "id": "el-golfo"
  },
  {
   "fremdsprache": "el crío / la cría",
   "deutsch": "das Kind (ugs.)",
   "beispiel": "Los críos están jugando.",
-  "rang": 956
+  "rang": 956,
+  "id": "el-crio-la-cria"
  },
  {
   "fremdsprache": "territorial",
   "deutsch": "territorial",
   "beispiel": "Disputa territorial.",
-  "rang": 957
+  "rang": 957,
+  "id": "territorial"
  },
  {
   "fremdsprache": "el rigor",
   "deutsch": "die Strenge, die Genauigkeit",
   "beispiel": "Con rigor científico.",
-  "rang": 958
+  "rang": 958,
+  "id": "el-rigor"
  },
  {
   "fremdsprache": "la armonía",
   "deutsch": "die Harmonie",
   "beispiel": "Viven en armonía.",
-  "rang": 959
+  "rang": 959,
+  "id": "la-armonia"
  },
  {
   "fremdsprache": "revivir",
   "deutsch": "wiederbeleben; noch einmal erleben",
   "beispiel": "Revivimos viejos tiempos.",
-  "rang": 960
+  "rang": 960,
+  "id": "revivir"
  },
  {
   "fremdsprache": "la plaga",
   "deutsch": "die Plage",
   "beispiel": "Una plaga de mosquitos.",
-  "rang": 961
+  "rang": 961,
+  "id": "la-plaga"
  },
  {
   "fremdsprache": "naval",
   "deutsch": "Marine-, Schiffs-",
   "beispiel": "Industria naval.",
-  "rang": 962
+  "rang": 962,
+  "id": "naval"
  },
  {
   "fremdsprache": "potente",
   "deutsch": "leistungsstark",
   "beispiel": "Un motor muy potente.",
-  "rang": 963
+  "rang": 963,
+  "id": "potente"
  },
  {
   "fremdsprache": "alegar",
   "deutsch": "anführen, geltend machen",
   "beispiel": "Alegó problemas personales.",
-  "rang": 964
+  "rang": 964,
+  "id": "alegar"
  },
  {
-  "fremdsprache": "consolar",
+  "fremdsprache": "consolar (consuelo, consuelas, consolado)",
   "deutsch": "trösten",
   "beispiel": "Intenté consolarla.",
-  "rang": 965
+  "rang": 965,
+  "id": "consolar"
  },
  {
-  "fremdsprache": "florecer",
+  "fremdsprache": "florecer (florezco, floreces, florecido)",
   "deutsch": "blühen",
   "beispiel": "Los almendros florecen en febrero.",
-  "rang": 966
+  "rang": 966,
+  "id": "florecer"
  },
  {
   "fremdsprache": "el aroma",
   "deutsch": "das Aroma, der Duft",
   "beispiel": "Aroma a café.",
-  "rang": 967
+  "rang": 967,
+  "id": "el-aroma"
  },
  {
   "fremdsprache": "hostil",
   "deutsch": "feindselig",
   "beispiel": "Un ambiente hostil.",
-  "rang": 968
+  "rang": 968,
+  "id": "hostil"
  },
  {
   "fremdsprache": "el acta",
   "deutsch": "das Protokoll",
   "beispiel": "Levanta acta de la reunión.",
-  "rang": 969
+  "rang": 969,
+  "id": "el-acta"
  },
  {
   "fremdsprache": "la laguna",
   "deutsch": "die Lagune; die Lücke",
   "beispiel": "Tengo lagunas en gramática.",
-  "rang": 970
+  "rang": 970,
+  "id": "la-laguna"
  },
  {
   "fremdsprache": "resucitar",
   "deutsch": "wiederauferstehen",
   "beispiel": "Jesús resucitó.",
-  "rang": 971
+  "rang": 971,
+  "id": "resucitar"
  },
  {
   "fremdsprache": "el disfrute",
   "deutsch": "der Genuss",
   "beispiel": "Para el disfrute de todos.",
-  "rang": 972
+  "rang": 972,
+  "id": "el-disfrute"
  },
  {
   "fremdsprache": "la caña",
   "deutsch": "das kleine Bier; das Rohr; die Angel",
   "beispiel": "¿Tomamos una caña?",
-  "rang": 973
+  "rang": 973,
+  "id": "la-cana"
  },
  {
   "fremdsprache": "el alba",
   "deutsch": "die Morgendämmerung",
   "beispiel": "Nos levantamos al alba.",
-  "rang": 974
+  "rang": 974,
+  "id": "el-alba"
  },
  {
   "fremdsprache": "restar",
   "deutsch": "abziehen, subtrahieren",
   "beispiel": "Resta 5 de 10.",
-  "rang": 975
+  "rang": 975,
+  "id": "restar"
  },
  {
   "fremdsprache": "la propaganda",
   "deutsch": "die Propaganda; die Werbung",
   "beispiel": "Propaganda electoral.",
-  "rang": 976
+  "rang": 976,
+  "id": "la-propaganda"
  },
  {
   "fremdsprache": "protagonizar",
   "deutsch": "die Hauptrolle spielen",
   "beispiel": "Protagonizó la película.",
-  "rang": 977
+  "rang": 977,
+  "id": "protagonizar"
  },
  {
   "fremdsprache": "redactar",
   "deutsch": "verfassen",
   "beispiel": "Redacta un correo al cliente.",
-  "rang": 978
+  "rang": 978,
+  "id": "redactar"
  },
  {
   "fremdsprache": "posar",
   "deutsch": "posieren",
   "beispiel": "Posó para la foto.",
-  "rang": 979
+  "rang": 979,
+  "id": "posar"
  },
  {
   "fremdsprache": "el recorte",
   "deutsch": "die Kürzung; der Ausschnitt",
   "beispiel": "Recortes en sanidad.",
-  "rang": 980
+  "rang": 980,
+  "id": "el-recorte"
  },
  {
   "fremdsprache": "propiciar",
   "deutsch": "begünstigen",
   "beispiel": "Esto propicia el diálogo.",
-  "rang": 981
+  "rang": 981,
+  "id": "propiciar"
  },
  {
   "fremdsprache": "desnudarse",
   "deutsch": "sich ausziehen",
   "beispiel": "Se desnudó en el vestuario.",
-  "rang": 982
+  "rang": 982,
+  "id": "desnudarse"
  },
  {
   "fremdsprache": "honorable",
   "deutsch": "ehrenwert",
   "beispiel": "Un hombre honorable.",
-  "rang": 983
+  "rang": 983,
+  "id": "honorable"
  },
  {
   "fremdsprache": "callejero/a",
   "deutsch": "Straßen-",
   "beispiel": "Un perro callejero.",
-  "rang": 984
+  "rang": 984,
+  "id": "callejero-a"
  },
  {
   "fremdsprache": "la maldad",
   "deutsch": "die Bosheit",
   "beispiel": "Lo hizo sin maldad.",
-  "rang": 985
+  "rang": 985,
+  "id": "la-maldad"
  },
  {
   "fremdsprache": "experimental",
   "deutsch": "experimentell",
   "beispiel": "Fase experimental.",
-  "rang": 986
+  "rang": 986,
+  "id": "experimental"
  },
  {
   "fremdsprache": "petrolero/a",
   "deutsch": "Erdöl-; der Öltanker",
   "beispiel": "Industria petrolera.",
-  "rang": 987
+  "rang": 987,
+  "id": "petrolero-a"
  },
  {
   "fremdsprache": "peculiar",
   "deutsch": "eigenartig",
   "beispiel": "Tiene un humor peculiar.",
-  "rang": 988
+  "rang": 988,
+  "id": "peculiar"
  },
  {
   "fremdsprache": "el/la acompañante",
   "deutsch": "die Begleitperson",
   "beispiel": "Puede venir con un acompañante.",
-  "rang": 989
+  "rang": 989,
+  "id": "el-la-acompanante"
  },
  {
   "fremdsprache": "la velada",
   "deutsch": "der Abend (Veranstaltung)",
   "beispiel": "Fue una velada agradable.",
-  "rang": 990
+  "rang": 990,
+  "id": "la-velada"
  },
  {
   "fremdsprache": "la élite",
   "deutsch": "die Elite",
   "beispiel": "Deportistas de élite.",
-  "rang": 991
+  "rang": 991,
+  "id": "la-elite"
  },
  {
   "fremdsprache": "el sensor",
   "deutsch": "der Sensor",
   "beispiel": "El sensor de presión falla.",
-  "rang": 992
+  "rang": 992,
+  "id": "el-sensor"
  },
  {
-  "fremdsprache": "tentar",
+  "fremdsprache": "tentar (tiento, tientas, tentado)",
   "deutsch": "verlocken",
   "beispiel": "Me tienta la idea.",
-  "rang": 993
+  "rang": 993,
+  "id": "tentar"
  },
  {
   "fremdsprache": "la medicación",
   "deutsch": "die Medikation",
   "beispiel": "Toma medicación para la tensión.",
-  "rang": 994
+  "rang": 994,
+  "id": "la-medicacion"
  },
  {
   "fremdsprache": "el sustituto / la sustituta",
   "deutsch": "der Vertreter, der Ersatz",
   "beispiel": "Viene un sustituto del profesor.",
-  "rang": 995
+  "rang": 995,
+  "id": "el-sustituto-la-sustituta"
  },
  {
   "fremdsprache": "la continuidad",
   "deutsch": "die Kontinuität",
   "beispiel": "Hay que garantizar la continuidad.",
-  "rang": 996
+  "rang": 996,
+  "id": "la-continuidad"
  },
  {
   "fremdsprache": "resbalar",
   "deutsch": "ausrutschen",
   "beispiel": "Resbalé en el hielo.",
-  "rang": 997
+  "rang": 997,
+  "id": "resbalar"
  },
  {
   "fremdsprache": "dotado/a de",
   "deutsch": "ausgestattet mit",
   "beispiel": "Dotado de la última tecnología.",
-  "rang": 998
+  "rang": 998,
+  "id": "dotado-a-de"
  },
  {
   "fremdsprache": "por consiguiente",
   "deutsch": "folglich",
   "beispiel": "Por consiguiente, aplazamos la reunión.",
-  "rang": 999
+  "rang": 999,
+  "id": "por-consiguiente"
  },
  {
   "fremdsprache": "el/la terapeuta",
   "deutsch": "der Therapeut",
   "beispiel": "Mi terapeuta me ayuda mucho.",
-  "rang": 1000
+  "rang": 1000,
+  "id": "el-la-terapeuta"
  },
  {
   "fremdsprache": "insoportable",
   "deutsch": "unerträglich",
   "beispiel": "El calor es insoportable.",
-  "rang": 1001
+  "rang": 1001,
+  "id": "insoportable"
  },
  {
   "fremdsprache": "la patente",
   "deutsch": "das Patent",
   "beispiel": "Bosch tiene muchas patentes.",
-  "rang": 1002
+  "rang": 1002,
+  "id": "la-patente"
  },
  {
   "fremdsprache": "la sanidad",
   "deutsch": "das Gesundheitswesen",
   "beispiel": "La sanidad pública.",
-  "rang": 1003
+  "rang": 1003,
+  "id": "la-sanidad"
  },
  {
   "fremdsprache": "el veredicto",
   "deutsch": "das Urteil",
   "beispiel": "El jurado dio su veredicto.",
-  "rang": 1004
+  "rang": 1004,
+  "id": "el-veredicto"
  },
  {
   "fremdsprache": "argumentar",
   "deutsch": "argumentieren",
   "beispiel": "Argumentó bien su postura.",
-  "rang": 1005
+  "rang": 1005,
+  "id": "argumentar"
  },
  {
   "fremdsprache": "la doctrina",
   "deutsch": "die Lehre, die Doktrin",
   "beispiel": "Doctrina católica.",
-  "rang": 1006
+  "rang": 1006,
+  "id": "la-doctrina"
  },
  {
   "fremdsprache": "el/la militante",
   "deutsch": "das Parteimitglied, der Aktivist",
   "beispiel": "Es militante del partido.",
-  "rang": 1007
+  "rang": 1007,
+  "id": "el-la-militante"
  },
  {
   "fremdsprache": "la eliminación",
   "deutsch": "die Beseitigung",
   "beispiel": "Eliminación de residuos.",
-  "rang": 1008
+  "rang": 1008,
+  "id": "la-eliminacion"
  },
  {
   "fremdsprache": "el hacha",
   "deutsch": "die Axt",
   "beispiel": "Corta leña con un hacha.",
-  "rang": 1009
+  "rang": 1009,
+  "id": "el-hacha"
  },
  {
   "fremdsprache": "la integridad",
   "deutsch": "die Integrität, die Unversehrtheit",
   "beispiel": "La integridad de los datos.",
-  "rang": 1010
+  "rang": 1010,
+  "id": "la-integridad"
  },
  {
   "fremdsprache": "el cobre",
   "deutsch": "das Kupfer",
   "beispiel": "Cables de cobre.",
-  "rang": 1011
+  "rang": 1011,
+  "id": "el-cobre"
  },
  {
   "fremdsprache": "el tramo",
   "deutsch": "der Abschnitt",
   "beispiel": "Un tramo de la autopista está cortado.",
-  "rang": 1012
+  "rang": 1012,
+  "id": "el-tramo"
  },
  {
   "fremdsprache": "aparente",
   "deutsch": "scheinbar",
   "beispiel": "Sin motivo aparente.",
-  "rang": 1013
+  "rang": 1013,
+  "id": "aparente"
  },
  {
   "fremdsprache": "el referente",
   "deutsch": "das Vorbild, der Maßstab",
   "beispiel": "Es un referente en el sector.",
-  "rang": 1014
+  "rang": 1014,
+  "id": "el-referente"
  },
  {
   "fremdsprache": "inmortal",
   "deutsch": "unsterblich",
   "beispiel": "Nadie es inmortal.",
-  "rang": 1015
+  "rang": 1015,
+  "id": "inmortal"
  },
  {
   "fremdsprache": "la injusticia",
   "deutsch": "die Ungerechtigkeit",
   "beispiel": "¡Es una injusticia!",
-  "rang": 1016
+  "rang": 1016,
+  "id": "la-injusticia"
  },
  {
   "fremdsprache": "la magnitud",
   "deutsch": "das Ausmaß",
   "beispiel": "La magnitud del problema.",
-  "rang": 1017
+  "rang": 1017,
+  "id": "la-magnitud"
  },
  {
   "fremdsprache": "el recinto",
   "deutsch": "das Gelände",
   "beispiel": "El recinto ferial.",
-  "rang": 1018
+  "rang": 1018,
+  "id": "el-recinto"
  },
  {
   "fremdsprache": "integral",
   "deutsch": "ganzheitlich; Vollkorn-",
   "beispiel": "Pan integral.",
-  "rang": 1019
+  "rang": 1019,
+  "id": "integral"
  },
  {
   "fremdsprache": "la exhibición",
   "deutsch": "die Ausstellung, die Vorführung",
   "beispiel": "Una exhibición de coches antiguos.",
-  "rang": 1020
+  "rang": 1020,
+  "id": "la-exhibicion"
  },
  {
   "fremdsprache": "el agradecimiento",
   "deutsch": "der Dank",
   "beispiel": "Mi agradecimiento a todos.",
-  "rang": 1021
+  "rang": 1021,
+  "id": "el-agradecimiento"
  },
  {
   "fremdsprache": "la garra",
   "deutsch": "die Kralle; der Biss (Einsatz)",
   "beispiel": "Juega con garra.",
-  "rang": 1022
+  "rang": 1022,
+  "id": "la-garra"
  },
  {
   "fremdsprache": "lamentablemente",
   "deutsch": "bedauerlicherweise",
   "beispiel": "Lamentablemente, no podemos ayudarle.",
-  "rang": 1023
+  "rang": 1023,
+  "id": "lamentablemente"
  },
  {
   "fremdsprache": "fugarse",
   "deutsch": "fliehen, ausbrechen",
   "beispiel": "Se fugó de la cárcel.",
-  "rang": 1024
+  "rang": 1024,
+  "id": "fugarse"
  },
  {
   "fremdsprache": "toparse con",
   "deutsch": "stoßen auf",
   "beispiel": "Me topé con mi jefe en el súper.",
-  "rang": 1025
+  "rang": 1025,
+  "id": "toparse-con"
  },
  {
   "fremdsprache": "la regulación",
   "deutsch": "die Regelung, die Regulierung",
   "beispiel": "La regulación de la UE.",
-  "rang": 1026
+  "rang": 1026,
+  "id": "la-regulacion"
  },
  {
   "fremdsprache": "la decepción",
   "deutsch": "die Enttäuschung",
   "beispiel": "Fue una decepción.",
-  "rang": 1027
+  "rang": 1027,
+  "id": "la-decepcion"
  },
  {
   "fremdsprache": "cabalgar",
   "deutsch": "reiten",
   "beispiel": "Cabalgaron por la playa.",
-  "rang": 1028
+  "rang": 1028,
+  "id": "cabalgar"
  },
  {
   "fremdsprache": "progresar",
   "deutsch": "Fortschritte machen",
   "beispiel": "Estás progresando mucho en español.",
-  "rang": 1029
+  "rang": 1029,
+  "id": "progresar"
  },
  {
   "fremdsprache": "la bacteria",
   "deutsch": "das Bakterium",
   "beispiel": "Las bacterias del yogur.",
-  "rang": 1030
+  "rang": 1030,
+  "id": "la-bacteria"
  },
  {
   "fremdsprache": "reclutar",
   "deutsch": "anwerben",
   "beispiel": "Reclutan ingenieros.",
-  "rang": 1031
+  "rang": 1031,
+  "id": "reclutar"
  }
 ]
