@@ -51475,6 +51475,131 @@
             }
         }
         // =================== ENDE VOKABELPOOL ===================
+        // =====================================================================
+        // ======================= LERNSTATISTIK (Firestore) ===================
+        // Pro Lerntag ein Dokument "lernstatistik/JJJJ-MM-TT":
+        //   karten, aufgedeckt, richtig, falsch, sekunden (aktive Lernzeit),
+        //   stunden {"07": n}, listen {"Wortschatz Hendrik": n}, sprachen {"Spanisch": n},
+        //   woerter [verschiedene Vokabeln], erste/letzte (Zeitstempel)
+        // Gesammelt wird lokal (localStorage) und gebündelt gespeichert – nur mit Anmeldung.
+        // =====================================================================
+        const STAT_COLL = 'lernstatistik';
+        const STAT_KEY = 'lernstatistik-puffer';
+        const STAT_PAUSE_S = 120;        // längere Pausen zählen nicht als Lernzeit
+        const STAT_FLUSH_KARTEN = 20;    // nach so vielen Karten speichern
+        let statLetzteAktion = 0;
+        let statBereit = false;          // erst nach dem App-Start zählen (Start lädt selbst Karten)
+        let statFlushLaeuft = false;
+
+        function statTag(d) {
+            d = d || new Date();
+            return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+        }
+
+        function statPufferLesen() {
+            try { return JSON.parse(localStorage.getItem(STAT_KEY) || '{}') || {}; } catch (e) { return {}; }
+        }
+        function statPufferSchreiben(p) {
+            try { localStorage.setItem(STAT_KEY, JSON.stringify(p)); } catch (e) { /* Speicher voll/gesperrt */ }
+        }
+
+        function statListenName() {
+            const sel = document.getElementById('listeAuswahl');
+            const opt = sel && sel.options[sel.selectedIndex];
+            return opt ? opt.text.replace(/\s*\(\d+\)\s*$/, '').trim() : 'unbekannt';
+        }
+
+        // Ein Ereignis in den Puffer des heutigen Tages schreiben
+        function statErfassen(art, vok) {
+            if (!statBereit) return;
+            try {
+                const jetzt = Date.now();
+                const tag = statTag();
+                const p = statPufferLesen();
+                const t = p[tag] || (p[tag] = { karten: 0, aufgedeckt: 0, richtig: 0, falsch: 0, sekunden: 0, stunden: {}, listen: {}, sprachen: {}, woerter: [], erste: jetzt, letzte: jetzt });
+                const pause = (jetzt - statLetzteAktion) / 1000;
+                if (statLetzteAktion && pause > 0 && pause <= STAT_PAUSE_S) t.sekunden = Math.round((t.sekunden + pause) * 10) / 10;
+                statLetzteAktion = jetzt;
+                t.letzte = jetzt;
+                if (art === 'karte') {
+                    t.karten++;
+                    const h = String(new Date().getHours()).padStart(2, '0');
+                    t.stunden[h] = (t.stunden[h] || 0) + 1;
+                    const liste = statListenName();
+                    t.listen[liste] = (t.listen[liste] || 0) + 1;
+                    const sprache = document.getElementById('sprache').value || 'unbekannt';
+                    t.sprachen[sprache] = (t.sprachen[sprache] || 0) + 1;
+                    if (vok && vok.fremdsprache && !t.woerter.includes(vok.fremdsprache)) t.woerter.push(vok.fremdsprache);
+                } else if (art === 'aufgedeckt') t.aufgedeckt++;
+                else if (art === 'richtig') t.richtig++;
+                else if (art === 'falsch') t.falsch++;
+                statPufferSchreiben(p);
+                if (art === 'karte' && t.karten % STAT_FLUSH_KARTEN === 0) statSpeichern();
+            } catch (e) {
+                console.warn('[Statistik] Erfassen fehlgeschlagen', e);
+            }
+        }
+
+        // Puffer nach Firestore übertragen (Zähler werden addiert, Wörter vereinigt)
+        async function statSpeichern() {
+            if (statFlushLaeuft || !poolAuth.currentUser) return;
+            const p = statPufferLesen();
+            const tage = Object.keys(p);
+            if (!tage.length) return;
+            statFlushLaeuft = true;
+            const FV = firebase.firestore.FieldValue;
+            try {
+                const batch = firestoreDB.batch();
+                tage.forEach(tag => {
+                    const t = p[tag];
+                    const inc = obj => Object.fromEntries(Object.entries(obj || {}).map(([k, v]) => [k, FV.increment(v)]));
+                    const daten = {
+                        tag: tag,
+                        karten: FV.increment(t.karten || 0),
+                        aufgedeckt: FV.increment(t.aufgedeckt || 0),
+                        richtig: FV.increment(t.richtig || 0),
+                        falsch: FV.increment(t.falsch || 0),
+                        sekunden: FV.increment(t.sekunden || 0),
+                        stunden: inc(t.stunden),
+                        listen: inc(t.listen),
+                        sprachen: inc(t.sprachen),
+                        letzte: new Date(t.letzte || Date.now()),
+                        aktualisiert: FV.serverTimestamp()
+                    };
+                    if (t.woerter && t.woerter.length) daten.woerter = FV.arrayUnion(...t.woerter);
+                    batch.set(firestoreDB.collection(STAT_COLL).doc(tag), daten, { merge: true });
+                });
+                await batch.commit();
+                // nur die übertragenen Tage aus dem Puffer nehmen (währenddessen Erfasstes bleibt)
+                const aktuell = statPufferLesen();
+                tage.forEach(tag => {
+                    const alt = p[tag], neu = aktuell[tag];
+                    if (!neu) return;
+                    if (JSON.stringify(alt) === JSON.stringify(neu)) { delete aktuell[tag]; return; }
+                    // Differenz behalten
+                    ['karten', 'aufgedeckt', 'richtig', 'falsch', 'sekunden'].forEach(k => neu[k] = (neu[k] || 0) - (alt[k] || 0));
+                    ['stunden', 'listen', 'sprachen'].forEach(k => Object.keys(neu[k] || {}).forEach(x => {
+                        neu[k][x] -= ((alt[k] || {})[x] || 0);
+                        if (neu[k][x] <= 0) delete neu[k][x];
+                    }));
+                    neu.woerter = (neu.woerter || []).filter(w => !(alt.woerter || []).includes(w));
+                });
+                statPufferSchreiben(aktuell);
+                console.log('[Statistik] gespeichert: ' + tage.join(', '));
+            } catch (e) {
+                console.warn('[Statistik] Speichern fehlgeschlagen, bleibt im Puffer:', e);
+            } finally {
+                statFlushLaeuft = false;
+            }
+        }
+
+        // beim Verlassen, alle 2 Minuten und nach dem Anmelden speichern
+        window.addEventListener('pagehide', statSpeichern);
+        document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') statSpeichern(); });
+        setInterval(statSpeichern, 2 * 60 * 1000);
+        poolAuth.onAuthStateChanged(u => { if (u) statSpeichern(); });
+        // ===================== ENDE LERNSTATISTIK =====================
+
 
 
         //////////////////////////////////////////////////////////////////////////
@@ -51749,6 +51874,7 @@
                 vokabelHistory = vokabelHistory.slice(0, historyIndex + 1);
                 vokabelHistory.push(currentVokabel);
                 historyIndex = vokabelHistory.length - 1;
+                statErfassen('karte', currentVokabel);
 
                 displayVokabel(currentVokabel, richtung);
 
@@ -51956,6 +52082,7 @@
         }
 
         function showSolution() {
+            statErfassen('aufgedeckt');
             const richtung = document.getElementById("lernrichtung").value;
             let correctAnswer;
         
@@ -52034,8 +52161,10 @@
             const ohneKlammern = s => s.replace(/\s*\([^)]*\)/g, '').replace(/\s+/g, ' ').trim();
             if (userAnswer === correctAnswer || (ohneKlammern(correctAnswer) !== '' && ohneKlammern(userAnswer) === ohneKlammern(correctAnswer))) {
                 points++;
+                statErfassen('richtig');
                 alert('🏆 Richtig!' + beispielText());
             } else {
+                statErfassen('falsch');
                 alert(`🦊 Bedeutung(en): ${correctAnswer}` + beispielText());
             }
 
@@ -52131,6 +52260,7 @@
             });
 
             document.getElementById('solution-btn-light').addEventListener('click', () => {
+                if (document.getElementById('solution-word-light').style.display !== 'block') statErfassen('aufgedeckt');
                 document.getElementById('solution-word-light').style.display = 'block';
             });
 
@@ -52202,6 +52332,9 @@
             // Eulen-Button Event
             const owlBtn = document.querySelector(".owl-button");
             if (owlBtn) owlBtn.onclick = saveCurrentVokabelAsSchwierig;
+
+            // ab jetzt zählt die Lernstatistik (Karten des App-Starts nicht)
+            setTimeout(() => { statBereit = true; }, 1500);
 
             // Zustand beim Verlassen der App automatisch sichern
             window.addEventListener("pagehide", saveState);
