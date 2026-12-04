@@ -50959,6 +50959,7 @@
             if (!user) { poolRenderLogin(); return; }
             poolRenderTabs();
             if (poolTab === 'eigene') { poolRenderEigene(); return; }
+            if (poolTab === 'statistik') { statRender(true); return; }
             poolBody().innerHTML = '<p class="vp-info">Lade Vokabelpool …</p>';
             try {
                 await poolDatenLaden();
@@ -51300,8 +51301,9 @@
             document.getElementById('vp-tabs').innerHTML = `
                 <div class="vp-tabbar">
                     <div class="vp-tabs" role="tablist">
-                        <button role="tab" aria-selected="${on('sortieren')}" class="${on('sortieren') ? 'vp-tab-on' : ''}" onclick="poolTabWechseln('sortieren')">Pool sortieren</button>
-                        <button role="tab" aria-selected="${on('eigene')}" class="${on('eigene') ? 'vp-tab-on' : ''}" onclick="poolTabWechseln('eigene')">Eigene Vokabel</button>
+                        <button role="tab" aria-selected="${on('sortieren')}" class="${on('sortieren') ? 'vp-tab-on' : ''}" onclick="poolTabWechseln('sortieren')">Pool</button>
+                        <button role="tab" aria-selected="${on('eigene')}" class="${on('eigene') ? 'vp-tab-on' : ''}" onclick="poolTabWechseln('eigene')">Eigene</button>
+                        <button role="tab" aria-selected="${on('statistik')}" class="${on('statistik') ? 'vp-tab-on' : ''}" onclick="poolTabWechseln('statistik')">Statistik</button>
                     </div>
                     <button class="vp-close" aria-label="Schließen" onclick="closeVokabelpool()">✕</button>
                 </div>`;
@@ -51598,6 +51600,189 @@
         document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') statSpeichern(); });
         setInterval(statSpeichern, 2 * 60 * 1000);
         poolAuth.onAuthStateChanged(u => { if (u) statSpeichern(); });
+
+        // ---------- Statistik-Ansicht (Tab "Statistik" im 📚-Fenster) ----------
+        let statZeitraum = 'woche';   // 'woche' | 'monat' | 'jahr'
+        let statVersatz = 0;          // 0 = aktueller Zeitraum, -1 = davor …
+        let statDaten = null;         // { 'JJJJ-MM-TT': {...} } aus Firestore + lokalem Puffer
+
+        const STAT_WT = ['Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa', 'So'];
+        const STAT_MON = ['Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember'];
+
+        function statDatum(tag) { const [j, m, d] = tag.split('-').map(Number); return new Date(j, m - 1, d); }
+        function statPlusTage(d, n) { const x = new Date(d); x.setDate(x.getDate() + n); return x; }
+        function statMontag(d) { const x = new Date(d.getFullYear(), d.getMonth(), d.getDate()); x.setDate(x.getDate() - ((x.getDay() + 6) % 7)); return x; }
+        function statKW(d) {
+            const t = new Date(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()));
+            const wt = t.getUTCDay() || 7; t.setUTCDate(t.getUTCDate() + 4 - wt);
+            return Math.ceil(((t - Date.UTC(t.getUTCFullYear(), 0, 1)) / 864e5 + 1) / 7);
+        }
+        function statZahl(n) { return Math.round(n).toLocaleString('de-DE'); }
+        function statDauer(sek) {
+            const min = Math.round((sek || 0) / 60);
+            return min < 60 ? min + ' min' : Math.floor(min / 60) + ' h ' + String(min % 60).padStart(2, '0') + ' min';
+        }
+        function statTrend(neu, alt, einheit) {
+            if (!alt) return { text: neu ? 'noch kein Vergleichswert' : '–', art: '' };
+            const p = Math.round((neu - alt) / alt * 100);
+            return { text: (p >= 0 ? '+' : '') + p + ' % ' + einheit, art: p >= 0 ? 'vp-plus' : 'vp-minus' };
+        }
+
+        async function statDatenLaden() {
+            const daten = {};
+            const snap = await firestoreDB.collection(STAT_COLL).get();
+            snap.forEach(doc => { daten[doc.id] = { ...doc.data() }; });
+            // noch nicht übertragene Daten dieses Geräts dazurechnen
+            const puffer = statPufferLesen();
+            Object.entries(puffer).forEach(([tag, t]) => {
+                const d = daten[tag] || (daten[tag] = { karten: 0, aufgedeckt: 0, sekunden: 0, stunden: {}, woerter: [] });
+                d.karten = (d.karten || 0) + (t.karten || 0);
+                d.aufgedeckt = (d.aufgedeckt || 0) + (t.aufgedeckt || 0);
+                d.sekunden = (d.sekunden || 0) + (t.sekunden || 0);
+                d.stunden = { ...(d.stunden || {}) };
+                Object.entries(t.stunden || {}).forEach(([h, n]) => d.stunden[h] = (d.stunden[h] || 0) + n);
+                d.woerter = [...new Set([...(d.woerter || []), ...(t.woerter || [])])];
+            });
+            return daten;
+        }
+
+        // Summe über einen Zeitraum [von, bis)
+        function statSumme(von, bis) {
+            const s = { karten: 0, sekunden: 0, tage: 0, woerter: new Set() };
+            for (let d = new Date(von); d < bis; d = statPlusTage(d, 1)) {
+                const t = statDaten[statTag(d)];
+                if (!t || !t.karten) continue;
+                s.karten += t.karten; s.sekunden += t.sekunden || 0; s.tage++;
+                (t.woerter || []).forEach(w => s.woerter.add(w));
+            }
+            return s;
+        }
+
+        function statSerie() {
+            const gelernt = d => { const t = statDaten[statTag(d)]; return t && t.karten > 0; };
+            let d = new Date();
+            if (!gelernt(d)) d = statPlusTage(d, -1);
+            let serie = 0;
+            while (gelernt(d)) { serie++; d = statPlusTage(d, -1); }
+            let rekord = 0, lauf = 0, vorher = null;
+            Object.keys(statDaten).filter(k => statDaten[k].karten > 0).sort().forEach(k => {
+                const d2 = statDatum(k);
+                lauf = (vorher && Math.round((d2 - vorher) / 864e5) === 1) ? lauf + 1 : 1;
+                rekord = Math.max(rekord, lauf); vorher = d2;
+            });
+            return { serie, rekord };
+        }
+
+        function statZeitraumBerechnen() {
+            const heute = new Date(); heute.setHours(0, 0, 0, 0);
+            let von, bis, vorVon, titel, balken = [], balkenTitel, einheit;
+            if (statZeitraum === 'woche') {
+                von = statPlusTage(statMontag(heute), statVersatz * 7); bis = statPlusTage(von, 7); vorVon = statPlusTage(von, -7);
+                titel = `KW ${statKW(von)} · ${von.toLocaleDateString('de-DE', { day: '2-digit', month: '2-digit' })}–${statPlusTage(bis, -1).toLocaleDateString('de-DE', { day: '2-digit', month: '2-digit' })}`;
+                balkenTitel = 'Karten pro Tag'; einheit = 'zur Vorwoche';
+                for (let i = 0; i < 7; i++) { const d = statPlusTage(von, i); balken.push({ label: STAT_WT[i], wert: (statDaten[statTag(d)] || {}).karten || 0, zukunft: d > heute }); }
+            } else if (statZeitraum === 'monat') {
+                von = new Date(heute.getFullYear(), heute.getMonth() + statVersatz, 1); bis = new Date(von.getFullYear(), von.getMonth() + 1, 1);
+                vorVon = new Date(von.getFullYear(), von.getMonth() - 1, 1);
+                titel = `${STAT_MON[von.getMonth()]} ${von.getFullYear()}`; balkenTitel = 'Karten pro Woche'; einheit = 'zum Vormonat';
+                for (let w = statMontag(von); w < bis; w = statPlusTage(w, 7)) {
+                    const a = w < von ? von : w, e = statPlusTage(w, 7) > bis ? bis : statPlusTage(w, 7);
+                    balken.push({ label: 'KW ' + statKW(w), wert: statSumme(a, e).karten, zukunft: a > heute });
+                }
+            } else {
+                von = new Date(heute.getFullYear() + statVersatz, 0, 1); bis = new Date(von.getFullYear() + 1, 0, 1);
+                vorVon = new Date(von.getFullYear() - 1, 0, 1);
+                titel = String(von.getFullYear()); balkenTitel = 'Karten pro Monat'; einheit = 'zum Vorjahr';
+                for (let m = 0; m < 12; m++) {
+                    const a = new Date(von.getFullYear(), m, 1);
+                    balken.push({ label: 'JFMAMJJASOND'[m], wert: statSumme(a, new Date(von.getFullYear(), m + 1, 1)).karten, zukunft: a > heute });
+                }
+            }
+            // laufender Zeitraum: mit dem gleich langen Abschnitt des Vorzeitraums vergleichen (z. B. 1.–4. Dez. mit 1.–4. Nov.)
+            const morgen = statPlusTage(heute, 1);
+            const vorBis = bis > morgen ? statPlusTage(vorVon, Math.round((morgen - von) / 864e5)) : von;
+            const s = statSumme(von, bis), v = statSumme(vorVon, vorBis < von ? vorBis : von);
+            const tageGesamt = Math.round((Math.min(bis, statPlusTage(heute, 1)) - von) / 864e5);
+            const { serie, rekord } = statSerie();
+            const kt = statTrend(s.karten, v.karten, einheit);
+            const lz = s.sekunden - v.sekunden;
+            const kacheln = [
+                { label: 'Karten', wert: statZahl(s.karten), ...kt },
+                { label: 'Lernzeit', wert: statDauer(s.sekunden), text: v.sekunden ? (lz >= 0 ? '+' : '−') + statDauer(Math.abs(lz)) : '–', art: v.sekunden ? (lz >= 0 ? 'vp-plus' : 'vp-minus') : '' },
+                { label: 'Lerntage', wert: `${s.tage} von ${Math.max(tageGesamt, 0)}`, text: s.tage ? 'Ø ' + statZahl(s.karten / s.tage) + ' Karten pro Lerntag' : '–', art: '' },
+                statZeitraum === 'woche'
+                    ? { label: 'Serie', wert: serie + (serie === 1 ? ' Tag' : ' Tage'), text: 'Rekord: ' + rekord + (rekord === 1 ? ' Tag' : ' Tage'), art: '' }
+                    : { label: 'Verschiedene', wert: statZahl(s.woerter.size), text: 'Vokabeln gesehen', art: '' }
+            ];
+            return { titel, balken, balkenTitel, kacheln };
+        }
+
+        // Kalender der letzten 15 Wochen (Spalten = Wochen, Zeilen = Mo–So)
+        function statKalenderHtml() {
+            const heute = new Date(); heute.setHours(0, 0, 0, 0);
+            const start = statPlusTage(statMontag(heute), -14 * 7);
+            const werte = [];
+            for (let i = 0; i < 105; i++) { const d = statPlusTage(start, i); werte.push({ d, n: d > heute ? -1 : ((statDaten[statTag(d)] || {}).karten || 0) }); }
+            const max = Math.max(1, ...werte.map(w => w.n));
+            const stufe = n => n < 0 ? 'vp-k-leer' : n === 0 ? 'vp-k0' : n <= max / 3 ? 'vp-k1' : n <= max * 2 / 3 ? 'vp-k2' : 'vp-k3';
+            return werte.map(w => `<span class="${stufe(w.n)}" title="${w.d.toLocaleDateString('de-DE')}: ${Math.max(w.n, 0)} Karten"></span>`).join('');
+        }
+
+        function statTageszeitText() {
+            const heute = new Date();
+            const stunden = {};
+            for (let i = 0; i < 30; i++) {
+                const t = statDaten[statTag(statPlusTage(heute, -i))];
+                Object.entries((t && t.stunden) || {}).forEach(([h, n]) => stunden[h] = (stunden[h] || 0) + n);
+            }
+            const top = Object.entries(stunden).sort((a, b) => b[1] - a[1])[0];
+            if (!top) return 'Noch keine Daten zur Tageszeit.';
+            const h = Number(top[0]);
+            return `Meist gelernt (letzte 30 Tage): ${h}–${h + 1} Uhr`;
+        }
+
+        async function statRender(neuLaden) {
+            if (neuLaden || !statDaten) {
+                poolBody().innerHTML = '<p class="vp-info">Lade Statistik …</p>';
+                try {
+                    await statSpeichern();
+                    statDaten = await statDatenLaden();
+                } catch (e) {
+                    poolBody().innerHTML = `<p class="vp-error">Statistik konnte nicht geladen werden: ${poolEsc(e.message)}</p>
+                        <p class="vp-info">Steht die Firestore-Regel für <b>lernstatistik</b>?</p>`;
+                    return;
+                }
+            }
+            const z = statZeitraumBerechnen();
+            const max = Math.max(1, ...z.balken.map(b => b.wert));
+            const zr = (id, label) => `<button aria-pressed="${statZeitraum === id}" class="${statZeitraum === id ? 'vp-seg-on' : ''}" onclick="statZeitraumWaehlen('${id}')">${label}</button>`;
+            const leer = !Object.values(statDaten).some(t => t.karten > 0);
+            poolBody().innerHTML = `
+                <div class="vp-seg">${zr('woche', 'Woche')}${zr('monat', 'Monat')}${zr('jahr', 'Jahr')}</div>
+                <div class="vp-periode">
+                    <button class="vp-pfeil" aria-label="Vorheriger Zeitraum" onclick="statBlaettern(-1)">‹</button>
+                    <span>${z.titel}</span>
+                    <button class="vp-pfeil" aria-label="Nächster Zeitraum" ${statVersatz >= 0 ? 'disabled' : ''} onclick="statBlaettern(1)">›</button>
+                </div>
+                ${leer ? '<p class="vp-info">Noch keine Lerndaten. Ab jetzt wird jede Karte mitgezählt.</p>' : ''}
+                <div class="vp-kacheln">
+                    ${z.kacheln.map(k => `<div class="vp-kachel"><div class="vp-k-label">${k.label}</div><div class="vp-k-wert">${k.wert}</div><div class="vp-k-trend ${k.art}">${k.text}</div></div>`).join('')}
+                </div>
+                <div class="vp-box">
+                    <div class="vp-box-kopf"><span>${z.balkenTitel}</span><span>max. ${statZahl(max)}</span></div>
+                    <div class="vp-balken">${z.balken.map(b => `<div title="${b.label}: ${statZahl(b.wert)}"><i class="${b.wert ? '' : 'vp-b-null'}" style="height:${Math.max(3, Math.round(b.wert / max * 110))}px"></i></div>`).join('')}</div>
+                    <div class="vp-balken-label">${z.balken.map(b => `<span>${b.label}</span>`).join('')}</div>
+                </div>
+                <div class="vp-box">
+                    <div class="vp-box-kopf"><span>Letzte 15 Wochen</span>
+                        <span class="vp-legende">weniger <i class="vp-k0"></i><i class="vp-k1"></i><i class="vp-k2"></i><i class="vp-k3"></i> mehr</span></div>
+                    <div class="vp-kalender">${statKalenderHtml()}</div>
+                </div>
+                <p class="vp-leer">${statTageszeitText()}</p>`;
+        }
+
+        function statZeitraumWaehlen(id) { statZeitraum = id; statVersatz = 0; statRender(); }
+        function statBlaettern(r) { statVersatz = Math.min(0, statVersatz + r); statRender(); }
         // ===================== ENDE LERNSTATISTIK =====================
 
 
@@ -53456,7 +53641,7 @@
         #vokabelpool-body .vp-info{line-height:1.5;margin:0 0 12px}
         #vokabelpool-body .vp-error{color:#ff8a80;margin:0 0 12px}
         #vokabelpool-body .vp-tabbar{display:flex;gap:8px;align-items:center;margin-bottom:14px}
-        #vokabelpool-body .vp-tabs{flex:1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;padding:4px;background:#1f1f1f;border-radius:8px}
+        #vokabelpool-body .vp-tabs{flex:1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;padding:4px;background:#1f1f1f;border-radius:8px}
         #vokabelpool-body .vp-tabs button{height:40px;border:none;background:transparent;color:#c8c8c8;font-size:.9em;width:100%}
         #vokabelpool-body .vp-tabs .vp-tab-on{background:#1e6fb8;color:#fff;font-weight:bold}
         #vokabelpool-body .vp-close{width:40px;height:40px;flex-shrink:0;background:none;border:none;color:#a0a0a0;font-size:1.1em}
@@ -53470,6 +53655,36 @@
         #vokabelpool-body .vp-item-de{font-size:.85em;color:#64b5f6}
         #vokabelpool-body .vp-icon{width:44px;height:44px;flex-shrink:0;background:none;border:none;color:#a0a0a0;font-size:1.05em}
         #vokabelpool-body .vp-leer{font-size:.85em;color:#a0a0a0}
+        #vokabelpool-body .vp-seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;padding:4px;background:#1f1f1f;border-radius:8px;margin-bottom:6px}
+        #vokabelpool-body .vp-seg button{height:38px;border:none;background:transparent;color:#c8c8c8;font-size:.85em;width:100%}
+        #vokabelpool-body .vp-seg .vp-seg-on{background:#424242;color:#fff;font-weight:bold}
+        #vokabelpool-body .vp-periode{display:flex;align-items:center;justify-content:space-between;font-weight:bold;font-size:.95em;margin-bottom:10px}
+        #vokabelpool-body .vp-pfeil{width:44px;height:36px;background:none;border:none;color:#c8c8c8;font-size:1.5em;line-height:1}
+        #vokabelpool-body .vp-pfeil:disabled{opacity:.25}
+        #vokabelpool-body .vp-kacheln{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:12px}
+        #vokabelpool-body .vp-kachel{background:#1f1f1f;border-radius:8px;padding:10px 12px;min-width:0}
+        #vokabelpool-body .vp-k-label{font-size:.75em;color:#b0b0b0}
+        #vokabelpool-body .vp-k-wert{font-size:1.35em;font-weight:bold;margin-top:2px}
+        #vokabelpool-body .vp-k-trend{font-size:.75em;color:#b0b0b0;margin-top:2px}
+        #vokabelpool-body .vp-plus{color:#81c784}
+        #vokabelpool-body .vp-minus{color:#ffb74d}
+        #vokabelpool-body .vp-box{background:#1f1f1f;border-radius:8px;padding:12px;margin-bottom:12px}
+        #vokabelpool-body .vp-box-kopf{display:flex;justify-content:space-between;align-items:center;font-size:.75em;color:#b0b0b0;margin-bottom:8px}
+        #vokabelpool-body .vp-balken{height:120px;display:flex;align-items:flex-end;gap:4px}
+        #vokabelpool-body .vp-balken div{flex:1;display:flex;justify-content:center;align-items:flex-end;height:100%}
+        #vokabelpool-body .vp-balken i{display:block;width:100%;max-width:30px;border-radius:4px 4px 0 0;background:#1e6fb8}
+        #vokabelpool-body .vp-balken i.vp-b-null{background:#333}
+        #vokabelpool-body .vp-balken-label{display:flex;gap:4px;margin-top:6px}
+        #vokabelpool-body .vp-balken-label span{flex:1;text-align:center;font-size:.65em;color:#b0b0b0;white-space:nowrap;overflow:hidden}
+        #vokabelpool-body .vp-kalender{display:grid;grid-template-columns:repeat(15,minmax(0,1fr));grid-template-rows:repeat(7,15px);grid-auto-flow:column;gap:4px}
+        #vokabelpool-body .vp-kalender span,#vokabelpool-body .vp-legende i{border-radius:3px;display:inline-block}
+        #vokabelpool-body .vp-legende{display:flex;align-items:center;gap:3px}
+        #vokabelpool-body .vp-legende i{width:10px;height:10px}
+        #vokabelpool-body .vp-k0{background:#333}
+        #vokabelpool-body .vp-k1{background:#1c4a70}
+        #vokabelpool-body .vp-k2{background:#2a6fa8}
+        #vokabelpool-body .vp-k3{background:#64b5f6}
+        #vokabelpool-body .vp-k-leer{background:transparent}
         #vokabelpool-body .vp-or{text-align:center;font-size:.85em;color:#a0a0a0;margin:4px 0 8px}
         #vokabelpool-body input{width:100%;box-sizing:border-box;padding:10px;margin:0 0 8px;border-radius:6px;border:1px solid #555;background:#1f1f1f;color:#fff;font-size:1em}
         #vokabelpool-body textarea{width:100%;height:220px;box-sizing:border-box;background:#1f1f1f;color:#ddd;border:1px solid #555;border-radius:6px;font-family:monospace;font-size:.75em;margin-bottom:10px}
