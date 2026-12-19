@@ -50959,6 +50959,7 @@
             if (!user) { poolRenderLogin(); return; }
             poolRenderTabs();
             if (poolTab === 'eigene') { poolRenderEigene(); return; }
+            poolModal().classList.toggle('vp-kompakt', poolTab === 'statistik');
             if (poolTab === 'statistik') { statRender(true); return; }
             poolBody().innerHTML = '<p class="vp-info">Lade Vokabelpool …</p>';
             try {
@@ -51618,6 +51619,8 @@
             return Math.ceil(((t - Date.UTC(t.getUTCFullYear(), 0, 1)) / 864e5 + 1) / 7);
         }
         function statZahl(n) { return Math.round(n).toLocaleString('de-DE'); }
+        // kurze Zahl für die Balkenbeschriftung: 1.955 → 2,0k
+        function statKurz(n) { return n >= 1000 ? (n / 1000).toLocaleString('de-DE', { maximumFractionDigits: 1, minimumFractionDigits: 1 }) + 'k' : String(Math.round(n)); }
         function statDauer(sek) {
             const min = Math.round((sek || 0) / 60);
             return min < 60 ? min + ' min' : Math.floor(min / 60) + ' h ' + String(min % 60).padStart(2, '0') + ' min';
@@ -51709,7 +51712,7 @@
             const kacheln = [
                 { label: 'Karten', wert: statZahl(s.karten), ...kt },
                 { label: 'Lernzeit', wert: statDauer(s.sekunden), text: v.sekunden ? (lz >= 0 ? '+' : '−') + statDauer(Math.abs(lz)) : '–', art: v.sekunden ? (lz >= 0 ? 'vp-plus' : 'vp-minus') : '' },
-                { label: 'Lerntage', wert: `${s.tage} von ${Math.max(tageGesamt, 0)}`, text: s.tage ? 'Ø ' + statZahl(s.karten / s.tage) + ' Karten pro Lerntag' : '–', art: '' },
+                { label: 'Lerntage', wert: `${s.tage} von ${Math.max(tageGesamt, 0)}`, text: s.tage ? 'Ø ' + statZahl(s.karten / s.tage) + ' pro Lerntag' : '–', art: '' },
                 statZeitraum === 'woche'
                     ? { label: 'Serie', wert: serie + (serie === 1 ? ' Tag' : ' Tage'), text: 'Rekord: ' + rekord + (rekord === 1 ? ' Tag' : ' Tage'), art: '' }
                     : { label: 'Verschiedene', wert: statZahl(s.woerter.size), text: 'Vokabeln gesehen', art: '' }
@@ -51770,7 +51773,7 @@
                 </div>
                 <div class="vp-box">
                     <div class="vp-box-kopf"><span>${z.balkenTitel}</span><span>max. ${statZahl(max)}</span></div>
-                    <div class="vp-balken">${z.balken.map(b => `<div title="${b.label}: ${statZahl(b.wert)}"><i class="${b.wert ? '' : 'vp-b-null'}" style="height:${Math.max(3, Math.round(b.wert / max * 110))}px"></i></div>`).join('')}</div>
+                    <div class="vp-balken">${z.balken.map(b => `<div title="${b.label}: ${statZahl(b.wert)}"><b>${b.wert ? statKurz(b.wert) : ''}</b><i class="${b.wert ? '' : 'vp-b-null'}" style="height:${Math.max(3, Math.round(b.wert / max * 78))}px"></i></div>`).join('')}</div>
                     <div class="vp-balken-label">${z.balken.map(b => `<span>${b.label}</span>`).join('')}</div>
                 </div>
                 <div class="vp-box">
@@ -51778,7 +51781,7 @@
                         <span class="vp-legende">weniger <i class="vp-k0"></i><i class="vp-k1"></i><i class="vp-k2"></i><i class="vp-k3"></i> mehr</span></div>
                     <div class="vp-kalender">${statKalenderHtml()}</div>
                 </div>
-                <p class="vp-leer">${statTageszeitText()}</p>`;
+                <p class="vp-leer" style="margin:0">${statTageszeitText()}</p>`;
         }
 
         function statZeitraumWaehlen(id) { statZeitraum = id; statVersatz = 0; statRender(); }
@@ -53655,31 +53658,38 @@
         #vokabelpool-body .vp-item-de{font-size:.85em;color:#64b5f6}
         #vokabelpool-body .vp-icon{width:44px;height:44px;flex-shrink:0;background:none;border:none;color:#a0a0a0;font-size:1.05em}
         #vokabelpool-body .vp-leer{font-size:.85em;color:#a0a0a0}
-        #vokabelpool-body .vp-seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;padding:4px;background:#1f1f1f;border-radius:8px;margin-bottom:6px}
-        #vokabelpool-body .vp-seg button{height:38px;border:none;background:transparent;color:#c8c8c8;font-size:.85em;width:100%}
+        /* Statistik: kompakt, damit sie auf kleinen Handys (360 × 640) ohne Scrollen passt */
+        #vokabelpool-modal.vp-kompakt{padding:6px}
+        #vokabelpool-modal.vp-kompakt #vokabelpool-body{padding:10px 12px}
+        #vokabelpool-modal.vp-kompakt .vp-tabbar{margin-bottom:8px}
+        #vokabelpool-modal.vp-kompakt .vp-tabs button{height:34px}
+        #vokabelpool-modal.vp-kompakt .vp-close{height:34px}
+        #vokabelpool-body .vp-seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;padding:3px;background:#1f1f1f;border-radius:8px;margin-bottom:2px}
+        #vokabelpool-body .vp-seg button{height:32px;border:none;background:transparent;color:#c8c8c8;font-size:.85em;width:100%}
         #vokabelpool-body .vp-seg .vp-seg-on{background:#424242;color:#fff;font-weight:bold}
-        #vokabelpool-body .vp-periode{display:flex;align-items:center;justify-content:space-between;font-weight:bold;font-size:.95em;margin-bottom:10px}
-        #vokabelpool-body .vp-pfeil{width:44px;height:36px;background:none;border:none;color:#c8c8c8;font-size:1.5em;line-height:1}
+        #vokabelpool-body .vp-periode{display:flex;align-items:center;justify-content:space-between;font-weight:bold;font-size:.9em;margin-bottom:6px}
+        #vokabelpool-body .vp-pfeil{width:44px;height:30px;background:none;border:none;color:#c8c8c8;font-size:1.4em;line-height:1}
         #vokabelpool-body .vp-pfeil:disabled{opacity:.25}
-        #vokabelpool-body .vp-kacheln{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:12px}
-        #vokabelpool-body .vp-kachel{background:#1f1f1f;border-radius:8px;padding:10px 12px;min-width:0}
-        #vokabelpool-body .vp-k-label{font-size:.75em;color:#b0b0b0}
-        #vokabelpool-body .vp-k-wert{font-size:1.35em;font-weight:bold;margin-top:2px}
-        #vokabelpool-body .vp-k-trend{font-size:.75em;color:#b0b0b0;margin-top:2px}
+        #vokabelpool-body .vp-kacheln{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-bottom:8px}
+        #vokabelpool-body .vp-kachel{background:#1f1f1f;border-radius:8px;padding:6px 10px;min-width:0}
+        #vokabelpool-body .vp-k-label{font-size:.72em;color:#b0b0b0}
+        #vokabelpool-body .vp-k-wert{font-size:1.2em;font-weight:bold;line-height:1.25}
+        #vokabelpool-body .vp-k-trend{font-size:.7em;color:#b0b0b0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
         #vokabelpool-body .vp-plus{color:#81c784}
         #vokabelpool-body .vp-minus{color:#ffb74d}
-        #vokabelpool-body .vp-box{background:#1f1f1f;border-radius:8px;padding:12px;margin-bottom:12px}
-        #vokabelpool-body .vp-box-kopf{display:flex;justify-content:space-between;align-items:center;font-size:.75em;color:#b0b0b0;margin-bottom:8px}
-        #vokabelpool-body .vp-balken{height:120px;display:flex;align-items:flex-end;gap:4px}
-        #vokabelpool-body .vp-balken div{flex:1;display:flex;justify-content:center;align-items:flex-end;height:100%}
+        #vokabelpool-body .vp-box{background:#1f1f1f;border-radius:8px;padding:8px 10px;margin-bottom:8px}
+        #vokabelpool-body .vp-box-kopf{display:flex;justify-content:space-between;align-items:center;font-size:.72em;color:#b0b0b0;margin-bottom:4px}
+        #vokabelpool-body .vp-balken{height:94px;display:flex;align-items:flex-end;gap:3px}
+        #vokabelpool-body .vp-balken div{flex:1;min-width:0;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%}
+        #vokabelpool-body .vp-balken b{font-size:.62em;font-weight:normal;color:#e0e0e0;line-height:1;margin-bottom:2px;white-space:nowrap}
         #vokabelpool-body .vp-balken i{display:block;width:100%;max-width:30px;border-radius:4px 4px 0 0;background:#1e6fb8}
         #vokabelpool-body .vp-balken i.vp-b-null{background:#333}
-        #vokabelpool-body .vp-balken-label{display:flex;gap:4px;margin-top:6px}
-        #vokabelpool-body .vp-balken-label span{flex:1;text-align:center;font-size:.65em;color:#b0b0b0;white-space:nowrap;overflow:hidden}
-        #vokabelpool-body .vp-kalender{display:grid;grid-template-columns:repeat(15,minmax(0,1fr));grid-template-rows:repeat(7,15px);grid-auto-flow:column;gap:4px}
-        #vokabelpool-body .vp-kalender span,#vokabelpool-body .vp-legende i{border-radius:3px;display:inline-block}
+        #vokabelpool-body .vp-balken-label{display:flex;gap:3px;margin-top:4px}
+        #vokabelpool-body .vp-balken-label span{flex:1;min-width:0;text-align:center;font-size:.62em;color:#b0b0b0;white-space:nowrap;overflow:hidden}
+        #vokabelpool-body .vp-kalender{display:grid;grid-template-columns:repeat(15,minmax(0,1fr));grid-template-rows:repeat(7,11px);grid-auto-flow:column;gap:3px}
+        #vokabelpool-body .vp-kalender span,#vokabelpool-body .vp-legende i{border-radius:2px;display:inline-block}
         #vokabelpool-body .vp-legende{display:flex;align-items:center;gap:3px}
-        #vokabelpool-body .vp-legende i{width:10px;height:10px}
+        #vokabelpool-body .vp-legende i{width:9px;height:9px}
         #vokabelpool-body .vp-k0{background:#333}
         #vokabelpool-body .vp-k1{background:#1c4a70}
         #vokabelpool-body .vp-k2{background:#2a6fa8}
