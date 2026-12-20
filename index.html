@@ -51968,8 +51968,7 @@
             const pille = document.getElementById('sprach-btn-light');
             const flaggen = ['flagge-es', 'flagge-en', 'flagge-sonst'];
             if (pille) {
-                pille.textContent = info.kurz;
-                pille.classList.remove(...flaggen); pille.classList.add(info.flagge);
+                pille.innerHTML = `<span class="sprach-punkt ${info.flagge}"></span>${info.kurz}`;
             }
             const box = document.getElementById('vocab-container-light');
             if (box) { box.classList.remove(...flaggen); box.classList.add(info.flagge); }
@@ -53927,13 +53926,12 @@
         /* 📚 oben rechts in der Ecke */
         #vocab-container-light #vokabelpool-btn-light{position:absolute;top:12px;right:10px;width:38px;height:38px;padding:0;display:flex;align-items:center;justify-content:center}
         /* Sprach-Pille und Listen-Chip */
-        /* Sprach-Pille in Flaggenfarben */
-        #vocab-container-light #sprach-btn-light{position:absolute;top:12px;right:56px;height:38px;min-width:54px;padding:0 10px;border-radius:19px;border:2px solid #444;background:#1f1f1f;color:#fff;font-weight:900;font-size:14px;letter-spacing:.5px;display:flex;align-items:center;justify-content:center;touch-action:none;user-select:none;-webkit-user-select:none}
-        #vocab-container-light #sprach-btn-light.flagge-es{background:linear-gradient(to bottom,#c60b1e 0 25%,#f1bf00 25% 75%,#c60b1e 75% 100%);border-color:#c60b1e;color:#8b0000}
-        #vocab-container-light #sprach-btn-light.flagge-en{background:#fff;border-color:#cf142b;color:#cf142b}
-        .sprach-punkt{width:12px;height:12px;border-radius:50%;display:inline-block;flex-shrink:0;background:#8e6bd8}
-        .sprach-punkt.flagge-es{background:linear-gradient(to bottom,#c60b1e 0 25%,#f1bf00 25% 75%,#c60b1e 75% 100%)}
-        .sprach-punkt.flagge-en{background:linear-gradient(to right,transparent 0 40%,#cf142b 40% 60%,transparent 60% 100%),linear-gradient(to bottom,#fff 0 40%,#cf142b 40% 60%,#fff 60% 100%)}
+        /* Sprach-Button: wie die anderen Buttons, kleiner Punkt in Flaggenfarben */
+        #vocab-container-light #sprach-btn-light{position:absolute;top:12px;right:56px;height:38px;min-width:56px;padding:0 10px;border-radius:5px;border:1px solid #444;background:#424242;color:#d6d6d6;font-weight:bold;font-size:13px;display:flex;align-items:center;justify-content:center;gap:6px;touch-action:none;user-select:none;-webkit-user-select:none}
+        .sprach-punkt{width:8px;height:8px;border-radius:50%;display:inline-block;flex-shrink:0;background:#8e6bd8}
+        .sprach-punkt.flagge-es{background:linear-gradient(to bottom,#c60b1e 0 30%,#f1bf00 30% 70%,#c60b1e 70% 100%)}
+        .sprach-punkt.flagge-en{background:linear-gradient(to right,#cf142b 0 50%,#ffffff 50% 100%)}
+        #schnellwahl .sprach-punkt{width:10px;height:10px}
         #schnellwahl{display:none;position:fixed;inset:0;background:rgba(0,0,0,.62);z-index:4500;align-items:flex-end;justify-content:center;font-family:'Roboto',sans-serif}
         #schnellwahl-inhalt{width:100%;max-width:480px;max-height:88vh;overflow-y:auto;box-sizing:border-box;padding:10px 16px 20px;background:#2b2b2b;color:#f5f5f5;border-top:1px solid #444;border-radius:16px 16px 0 0;display:flex;flex-direction:column;gap:8px}
         #schnellwahl .sw-griff{width:40px;height:4px;border-radius:2px;background:#5a5a5a;align-self:center}
