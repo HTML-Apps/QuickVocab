@@ -51520,8 +51520,14 @@
                 const tag = statTag();
                 const p = statPufferLesen();
                 const t = p[tag] || (p[tag] = { karten: 0, aufgedeckt: 0, richtig: 0, falsch: 0, sekunden: 0, stunden: {}, listen: {}, sprachen: {}, woerter: [], erste: jetzt, letzte: jetzt });
+                t.sprachSek = t.sprachSek || {};
+                t.sprachWoerter = t.sprachWoerter || {};
+                const sprAkt = document.getElementById('sprache').value || 'unbekannt';
                 const pause = (jetzt - statLetzteAktion) / 1000;
-                if (statLetzteAktion && pause > 0 && pause <= STAT_PAUSE_S) t.sekunden = Math.round((t.sekunden + pause) * 10) / 10;
+                if (statLetzteAktion && pause > 0 && pause <= STAT_PAUSE_S) {
+                    t.sekunden = Math.round((t.sekunden + pause) * 10) / 10;
+                    t.sprachSek[sprAkt] = Math.round(((t.sprachSek[sprAkt] || 0) + pause) * 10) / 10;
+                }
                 statLetzteAktion = jetzt;
                 t.letzte = jetzt;
                 if (art === 'karte') {
@@ -51533,6 +51539,8 @@
                     const sprache = document.getElementById('sprache').value || 'unbekannt';
                     t.sprachen[sprache] = (t.sprachen[sprache] || 0) + 1;
                     if (vok && vok.fremdsprache && !t.woerter.includes(vok.fremdsprache)) t.woerter.push(vok.fremdsprache);
+                    const sw = t.sprachWoerter[sprache] = t.sprachWoerter[sprache] || [];
+                    if (vok && vok.fremdsprache && !sw.includes(vok.fremdsprache)) sw.push(vok.fremdsprache);
                 } else if (art === 'aufgedeckt') t.aufgedeckt++;
                 else if (art === 'richtig') t.richtig++;
                 else if (art === 'falsch') t.falsch++;
@@ -51566,10 +51574,13 @@
                         stunden: inc(t.stunden),
                         listen: inc(t.listen),
                         sprachen: inc(t.sprachen),
+                        sprachSek: inc(t.sprachSek),
                         letzte: new Date(t.letzte || Date.now()),
                         aktualisiert: FV.serverTimestamp()
                     };
                     if (t.woerter && t.woerter.length) daten.woerter = FV.arrayUnion(...t.woerter);
+                    const sw = Object.entries(t.sprachWoerter || {}).filter(([, l]) => l && l.length);
+                    if (sw.length) daten.sprachWoerter = Object.fromEntries(sw.map(([k, l]) => [k, FV.arrayUnion(...l)]));
                     batch.set(firestoreDB.collection(STAT_COLL).doc(tag), daten, { merge: true });
                 });
                 await batch.commit();
@@ -51581,11 +51592,14 @@
                     if (JSON.stringify(alt) === JSON.stringify(neu)) { delete aktuell[tag]; return; }
                     // Differenz behalten
                     ['karten', 'aufgedeckt', 'richtig', 'falsch', 'sekunden'].forEach(k => neu[k] = (neu[k] || 0) - (alt[k] || 0));
-                    ['stunden', 'listen', 'sprachen'].forEach(k => Object.keys(neu[k] || {}).forEach(x => {
+                    ['stunden', 'listen', 'sprachen', 'sprachSek'].forEach(k => Object.keys(neu[k] || {}).forEach(x => {
                         neu[k][x] -= ((alt[k] || {})[x] || 0);
                         if (neu[k][x] <= 0) delete neu[k][x];
                     }));
                     neu.woerter = (neu.woerter || []).filter(w => !(alt.woerter || []).includes(w));
+                    Object.keys(neu.sprachWoerter || {}).forEach(k => {
+                        neu.sprachWoerter[k] = neu.sprachWoerter[k].filter(w => !((alt.sprachWoerter || {})[k] || []).includes(w));
+                    });
                 });
                 statPufferSchreiben(aktuell);
                 console.log('[Statistik] gespeichert: ' + tage.join(', '));
@@ -51606,6 +51620,20 @@
         let statZeitraum = 'woche';   // 'woche' | 'monat' | 'jahr'
         let statVersatz = 0;          // 0 = aktueller Zeitraum, -1 = davor …
         let statDaten = null;         // { 'JJJJ-MM-TT': {...} } aus Firestore + lokalem Puffer
+        let statFilter = null;        // null = alle Sprachen, sonst 'Spanisch' | 'Englisch'
+
+        // Werte eines Tages, ggf. nur für die gefilterte Sprache
+        function statTagWerte(t) {
+            if (!t) return { karten: 0, sekunden: 0, woerter: [] };
+            if (!statFilter) return { karten: t.karten || 0, sekunden: t.sekunden || 0, woerter: t.woerter || [] };
+            const sp = t.sprachen || {};
+            const nurDiese = Object.keys(sp).filter(k => sp[k] > 0).every(k => k === statFilter);
+            return {
+                karten: sp[statFilter] || 0,
+                sekunden: (t.sprachSek && t.sprachSek[statFilter] != null) ? t.sprachSek[statFilter] : (nurDiese ? t.sekunden || 0 : 0),
+                woerter: (t.sprachWoerter && t.sprachWoerter[statFilter]) || (nurDiese ? t.woerter || [] : [])
+            };
+        }
 
         const STAT_WT = ['Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa', 'So'];
         const STAT_MON = ['Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember'];
@@ -51645,6 +51673,12 @@
                 d.stunden = { ...(d.stunden || {}) };
                 Object.entries(t.stunden || {}).forEach(([h, n]) => d.stunden[h] = (d.stunden[h] || 0) + n);
                 d.woerter = [...new Set([...(d.woerter || []), ...(t.woerter || [])])];
+                ['sprachen', 'sprachSek'].forEach(k => {
+                    d[k] = { ...(d[k] || {}) };
+                    Object.entries(t[k] || {}).forEach(([x, n]) => d[k][x] = (d[k][x] || 0) + n);
+                });
+                d.sprachWoerter = { ...(d.sprachWoerter || {}) };
+                Object.entries(t.sprachWoerter || {}).forEach(([x, l]) => d.sprachWoerter[x] = [...new Set([...(d.sprachWoerter[x] || []), ...l])]);
             });
             return daten;
         }
@@ -51653,22 +51687,22 @@
         function statSumme(von, bis) {
             const s = { karten: 0, sekunden: 0, tage: 0, woerter: new Set() };
             for (let d = new Date(von); d < bis; d = statPlusTage(d, 1)) {
-                const t = statDaten[statTag(d)];
-                if (!t || !t.karten) continue;
-                s.karten += t.karten; s.sekunden += t.sekunden || 0; s.tage++;
-                (t.woerter || []).forEach(w => s.woerter.add(w));
+                const t = statTagWerte(statDaten[statTag(d)]);
+                if (!t.karten) continue;
+                s.karten += t.karten; s.sekunden += t.sekunden; s.tage++;
+                t.woerter.forEach(w => s.woerter.add(w));
             }
             return s;
         }
 
         function statSerie() {
-            const gelernt = d => { const t = statDaten[statTag(d)]; return t && t.karten > 0; };
+            const gelernt = d => statTagWerte(statDaten[statTag(d)]).karten > 0;
             let d = new Date();
             if (!gelernt(d)) d = statPlusTage(d, -1);
             let serie = 0;
             while (gelernt(d)) { serie++; d = statPlusTage(d, -1); }
             let rekord = 0, lauf = 0, vorher = null;
-            Object.keys(statDaten).filter(k => statDaten[k].karten > 0).sort().forEach(k => {
+            Object.keys(statDaten).filter(k => statTagWerte(statDaten[k]).karten > 0).sort().forEach(k => {
                 const d2 = statDatum(k);
                 lauf = (vorher && Math.round((d2 - vorher) / 864e5) === 1) ? lauf + 1 : 1;
                 rekord = Math.max(rekord, lauf); vorher = d2;
@@ -51683,7 +51717,7 @@
                 von = statPlusTage(statMontag(heute), statVersatz * 7); bis = statPlusTage(von, 7); vorVon = statPlusTage(von, -7);
                 titel = `KW ${statKW(von)} · ${von.toLocaleDateString('de-DE', { day: '2-digit', month: '2-digit' })}–${statPlusTage(bis, -1).toLocaleDateString('de-DE', { day: '2-digit', month: '2-digit' })}`;
                 balkenTitel = 'Karten pro Tag'; einheit = 'zur Vorwoche';
-                for (let i = 0; i < 7; i++) { const d = statPlusTage(von, i); balken.push({ label: STAT_WT[i], wert: (statDaten[statTag(d)] || {}).karten || 0, zukunft: d > heute }); }
+                for (let i = 0; i < 7; i++) { const d = statPlusTage(von, i); balken.push({ label: STAT_WT[i], wert: statTagWerte(statDaten[statTag(d)]).karten, zukunft: d > heute }); }
             } else if (statZeitraum === 'monat') {
                 von = new Date(heute.getFullYear(), heute.getMonth() + statVersatz, 1); bis = new Date(von.getFullYear(), von.getMonth() + 1, 1);
                 vorVon = new Date(von.getFullYear(), von.getMonth() - 1, 1);
@@ -51725,7 +51759,7 @@
             const heute = new Date(); heute.setHours(0, 0, 0, 0);
             const start = statPlusTage(statMontag(heute), -14 * 7);
             const werte = [];
-            for (let i = 0; i < 105; i++) { const d = statPlusTage(start, i); werte.push({ d, n: d > heute ? -1 : ((statDaten[statTag(d)] || {}).karten || 0) }); }
+            for (let i = 0; i < 105; i++) { const d = statPlusTage(start, i); werte.push({ d, n: d > heute ? -1 : statTagWerte(statDaten[statTag(d)]).karten }); }
             const max = Math.max(1, ...werte.map(w => w.n));
             const stufe = n => n < 0 ? 'vp-k-leer' : n === 0 ? 'vp-k0' : n <= max / 3 ? 'vp-k1' : n <= max * 2 / 3 ? 'vp-k2' : 'vp-k3';
             return werte.map(w => `<span class="${stufe(w.n)}" title="${w.d.toLocaleDateString('de-DE')}: ${Math.max(w.n, 0)} Karten"></span>`).join('');
@@ -51759,9 +51793,10 @@
             const z = statZeitraumBerechnen();
             const max = Math.max(1, ...z.balken.map(b => b.wert));
             const zr = (id, label) => `<button aria-pressed="${statZeitraum === id}" class="${statZeitraum === id ? 'vp-seg-on' : ''}" onclick="statZeitraumWaehlen('${id}')">${label}</button>`;
-            const leer = !Object.values(statDaten).some(t => t.karten > 0);
+            const sf = (id, label, cls) => `<button aria-pressed="${statFilter === id}" class="${cls || ''} ${statFilter === id ? 'vp-seg-on' : ''}" onclick="statFilterWaehlen(${id ? `'${id}'` : 'null'})">${label}</button>`;
+            const leer = !Object.values(statDaten).some(t => statTagWerte(t).karten > 0);
             poolBody().innerHTML = `
-                <div class="vp-seg">${zr('woche', 'Woche')}${zr('monat', 'Monat')}${zr('jahr', 'Jahr')}</div>
+                <div class="vp-seg vp-seg6">${zr('woche', 'Woche')}${zr('monat', 'Monat')}${zr('jahr', 'Jahr')}${sf(null, 'Alle', 'vp-seg-trenn')}${sf('Spanisch', 'ES')}${sf('Englisch', 'EN')}</div>
                 <div class="vp-periode">
                     <button class="vp-pfeil" aria-label="Vorheriger Zeitraum" onclick="statBlaettern(-1)">‹</button>
                     <span>${z.titel}</span>
@@ -51785,8 +51820,226 @@
         }
 
         function statZeitraumWaehlen(id) { statZeitraum = id; statVersatz = 0; statRender(); }
+        function statFilterWaehlen(f) { statFilter = f; statRender(); }
         function statBlaettern(r) { statVersatz = Math.min(0, statVersatz + r); statRender(); }
         // ===================== ENDE LERNSTATISTIK =====================
+        // =====================================================================
+        // ===================== SPRACHWECHSEL (Kompaktansicht) ================
+        // Sprach-Pille: Tippen = Spanisch ↔ Englisch, lange drücken = Schnellwahl.
+        // Pro Sprache gemerkt: Hauptliste, aktive Liste, Modus, Lernrichtung;
+        // pro Liste: Position in der Auflistung.
+        // =====================================================================
+        const SPRACH_KEY = 'qv-sprachstand';
+        const SPRACH_INFO = {
+            Spanisch: { kurz: 'ES', farbe: '#1e6fb8', start: 'Wortschatz Hendrik' },
+            Englisch: { kurz: 'EN', farbe: '#2e9e4f', start: 'Spezialwortschatz' }
+        };
+        const SCHWIERIG = 'Schwierige Vokabel';
+        let sprachWechselLaeuft = false;
+
+        function sprachStandLesen() {
+            try { const s = JSON.parse(localStorage.getItem(SPRACH_KEY) || '{}') || {}; s.pos = s.pos || {}; return s; }
+            catch (e) { return { pos: {} }; }
+        }
+        function sprachStandSchreiben(s) { try { localStorage.setItem(SPRACH_KEY, JSON.stringify(s)); } catch (e) { /* egal */ } }
+        function sprachAktuell() { return document.getElementById('sprache').value; }
+        function sprachInfo(sprache) { return SPRACH_INFO[sprache] || { kurz: (sprache || '?').slice(0, 2).toUpperCase(), farbe: '#8e6bd8', start: null }; }
+
+        // Name der aktiven Liste ('Schwierige Vokabel' für die schwierigen)
+        function listeAktuell() {
+            const sel = document.getElementById('listeAuswahl');
+            const opt = sel && sel.options[sel.selectedIndex];
+            if (!opt) return null;
+            return opt.value === SCHWIERIG ? SCHWIERIG : opt.text.replace(/\s*\(\d+\)\s*$/, '').trim();
+        }
+        function listeAnzeigename(name) { return name === SCHWIERIG ? 'Schwierige Vokabeln' : name; }
+
+        function listeWaehlen(name) {
+            const sel = document.getElementById('listeAuswahl');
+            const opt = Array.from(sel.options).find(o => name === SCHWIERIG ? o.value === SCHWIERIG
+                : o.value !== SCHWIERIG && o.text.replace(/\s*\(\d+\)\s*$/, '').trim() === name);
+            if (!opt) return false;
+            sel.value = opt.value;
+            return true;
+        }
+
+        function hauptliste(sprache) {
+            const st = sprachStandLesen();
+            const s = st[sprache] || {};
+            const kandidat = s.hauptliste || sprachInfo(sprache).start;
+            const listen = vokabellisten[sprache] || [];
+            return listen.some(l => l.name === kandidat) ? kandidat : (listen[0] && listen[0].name);
+        }
+
+        // aktuellen Stand der Sprache und die Position der Liste merken
+        function sprachStandMerken() {
+            const sprache = sprachAktuell(), liste = listeAktuell();
+            if (!sprache || !liste) return;
+            const st = sprachStandLesen();
+            const s = st[sprache] = st[sprache] || {};
+            s.liste = liste;
+            s.random = !!isRandomMode;
+            s.richtung = document.getElementById('lernrichtung').value;
+            if (liste !== SCHWIERIG) s.hauptliste = liste;
+            if (!isRandomMode && currentIndex >= 0) st.pos[sprache + '|' + liste] = currentIndex;
+            sprachStandSchreiben(st);
+        }
+
+        function modusButtonsSetzen() {
+            const r = document.getElementById('random-mode-btn-light'), l = document.getElementById('list-mode-btn-light');
+            if (r) r.classList.toggle('active', !!isRandomMode);
+            if (l) l.classList.toggle('active', !isRandomMode);
+        }
+
+        // Liste aktivieren und an der gemerkten Position weitermachen
+        async function listeStarten(sprache, liste) {
+            const st = sprachStandLesen();
+            const pos = st.pos[sprache + '|' + liste];
+            usedVokabeln = [];
+            currentIndex = (!isRandomMode && pos > 0) ? pos - 1 : -1;
+            modusButtonsSetzen();
+            await loadNewVokabel();
+        }
+
+        async function sprachWechseln(ziel, listeWunsch) {
+            if (sprachWechselLaeuft) return;
+            sprachWechselLaeuft = true;
+            try {
+                sprachStandMerken();
+                const st = sprachStandLesen();
+                const s = st[ziel] || {};
+                const gleicheSprache = sprachAktuell() === ziel;
+                if (!gleicheSprache) {
+                    document.getElementById('sprache').value = ziel;
+                    const vorher = isRestoringState;
+                    isRestoringState = true;          // verhindert doppeltes Laden
+                    try {
+                        await updateVokabellisten();
+                        await updateLernrichtung();
+                    } finally { isRestoringState = vorher; }
+                    updateMainImage();
+                    updateButtonColor();
+                    if (s.richtung) {
+                        const lr = document.getElementById('lernrichtung');
+                        if (Array.from(lr.options).some(o => o.value === s.richtung)) lr.value = s.richtung;
+                    }
+                    if (typeof s.random === 'boolean') isRandomMode = s.random;
+                }
+                let liste = listeWunsch || s.liste || hauptliste(ziel);
+                if (!listeWaehlen(liste)) { liste = hauptliste(ziel); listeWaehlen(liste); }
+                isSchwierigListActive = liste === SCHWIERIG;
+                await listeStarten(ziel, liste);
+                sprachUIAktualisieren();
+                sprachStandMerken();
+                saveState();
+                showSubtleToast(`${sprachInfo(ziel).kurz} · ${listeAnzeigename(liste)}`);
+            } catch (e) {
+                console.error('[Sprachwechsel]', e);
+                alert('⚠️ Wechsel fehlgeschlagen: ' + e.message);
+            } finally {
+                sprachWechselLaeuft = false;
+            }
+        }
+
+        function sprachUmschalten() {
+            sprachWechseln(sprachAktuell() === 'Spanisch' ? 'Englisch' : 'Spanisch');
+        }
+
+        // ⚡ (lange drücken): Hauptliste ↔ schwierige Vokabeln der aktuellen Sprache
+        async function toggleHendrikSchwierigLists() {
+            if (sprachWechselLaeuft) return;
+            const sprache = sprachAktuell();
+            const ziel = listeAktuell() === SCHWIERIG ? hauptliste(sprache) : SCHWIERIG;
+            sprachStandMerken();
+            if (!listeWaehlen(ziel)) {
+                alert(ziel === SCHWIERIG ? `Keine schwierigen Vokabeln für ${sprache} vorhanden.` : `Die Liste „${ziel}“ wurde nicht gefunden.`);
+                return;
+            }
+            isSchwierigListActive = ziel === SCHWIERIG;
+            await listeStarten(sprache, ziel);
+            sprachUIAktualisieren();
+            sprachStandMerken();
+            saveState();
+            showSubtleToast(`⚡ ${listeAnzeigename(ziel)} (${sprachInfo(sprache).kurz})`);
+        }
+
+        function sprachUIAktualisieren() {
+            const sprache = sprachAktuell(), info = sprachInfo(sprache);
+            const pille = document.getElementById('sprach-btn-light');
+            if (pille) {
+                pille.innerHTML = `<span class="sprach-punkt" style="background:${info.farbe}"></span>${info.kurz}`;
+                pille.style.borderColor = info.farbe;
+            }
+            const box = document.getElementById('vocab-container-light');
+            if (box) box.style.borderTopColor = info.farbe;
+            const chip = document.getElementById('liste-chip-light');
+            if (chip) chip.textContent = `${listeAnzeigename(listeAktuell() || '')} · ${isRandomMode ? 'Zufall' : 'Auflistung'}`;
+            const pool = document.getElementById('vokabelpool-btn-light');
+            if (pool) {
+                const aus = sprache !== 'Spanisch';
+                pool.style.opacity = aus ? '0.35' : '';
+                pool.title = aus ? 'Vokabelpool (nur Spanisch) – Statistik und eigene Vokabeln trotzdem erreichbar' : 'Vokabelpool: 20 neue Vokabeln pro Woche';
+            }
+        }
+
+        // ---------- Schnellwahl ----------
+        function schnellwahlOeffnen() {
+            sprachStandMerken();
+            const aktivSprache = sprachAktuell(), aktivListe = listeAktuell();
+            const zeile = (sprache, liste) => {
+                const on = sprache === aktivSprache && liste === aktivListe;
+                const l = (vokabellisten[sprache] || []).find(x => x.name === liste);
+                const farbe = sprachInfo(sprache).farbe;
+                return `<button class="sw-zeile${on ? ' sw-on' : ''}" style="${on ? 'border-color:' + farbe : ''}" onclick="schnellwahlWaehlen('${sprache}', ${JSON.stringify(liste).replace(/"/g, '&quot;')})">
+                    <span class="sw-name">${poolEsc(listeAnzeigename(liste))}</span>
+                    <span class="sw-zahl">${l ? l.vokabeln.length.toLocaleString('de-DE') : ''}</span>
+                    <span class="sw-haken" style="${on ? 'background:' + farbe : ''}">${on ? '✓' : ''}</span></button>`;
+            };
+            const gruppe = sprache => `
+                <div class="sw-gruppe"><span class="sprach-punkt" style="background:${sprachInfo(sprache).farbe}"></span>${sprache}</div>
+                ${zeile(sprache, hauptliste(sprache))}${zeile(sprache, SCHWIERIG)}`;
+            const enHaupt = hauptliste('Englisch');
+            const chips = (vokabellisten.Englisch || []).filter(l => l.name !== enHaupt)
+                .map(l => `<button class="sw-chip" onclick="schnellwahlEnglisch(${JSON.stringify(l.name).replace(/"/g, '&quot;')})">${poolEsc(l.name)}</button>`).join('');
+            document.getElementById('schnellwahl-inhalt').innerHTML = `
+                <div class="sw-griff"></div>
+                <div class="sw-kopf"><h3>Schnellwahl</h3><button class="sw-x" aria-label="Schließen" onclick="schnellwahlSchliessen()">✕</button></div>
+                ${gruppe('Spanisch')}${gruppe('Englisch')}
+                <div class="sw-gruppe">Weitere englische Listen</div>
+                <div class="sw-chips">${chips}</div>
+                <p class="sw-hinweis">Jede Liste startet dort, wo du zuletzt aufgehört hast.</p>`;
+            document.getElementById('schnellwahl').style.display = 'flex';
+        }
+        function schnellwahlSchliessen() { document.getElementById('schnellwahl').style.display = 'none'; }
+        function schnellwahlWaehlen(sprache, liste) { schnellwahlSchliessen(); sprachWechseln(sprache, liste); }
+        function schnellwahlEnglisch(liste) {
+            const st = sprachStandLesen();
+            st.Englisch = st.Englisch || {};
+            st.Englisch.hauptliste = liste;   // wird neue Englisch-Liste für Pille und ⚡
+            sprachStandSchreiben(st);
+            schnellwahlWaehlen('Englisch', liste);
+        }
+
+        // Pille: kurz tippen = wechseln, lange drücken = Schnellwahl
+        function sprachPilleEinrichten() {
+            const pille = document.getElementById('sprach-btn-light');
+            if (!pille || pille.dataset.bereit) return;
+            pille.dataset.bereit = '1';
+            let timer = null, lang = false;
+            const start = e => { e.preventDefault(); lang = false; clearTimeout(timer); timer = setTimeout(() => { lang = true; timer = null; schnellwahlOeffnen(); }, LONG_PRESS_DURATION || 500); };
+            const ende = e => { e.preventDefault(); if (timer) { clearTimeout(timer); timer = null; if (!lang) sprachUmschalten(); } };
+            const abbruch = () => { clearTimeout(timer); timer = null; };
+            pille.addEventListener('pointerdown', start);
+            pille.addEventListener('pointerup', ende);
+            pille.addEventListener('pointerleave', abbruch);
+            pille.addEventListener('pointercancel', abbruch);
+            pille.addEventListener('contextmenu', e => e.preventDefault());
+            sprachUIAktualisieren();
+        }
+        window.addEventListener('pagehide', sprachStandMerken);
+        document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') sprachStandMerken(); });
+        // =================== ENDE SPRACHWECHSEL ===================
+
 
 
 
@@ -51823,6 +52076,7 @@
                     document.getElementById('solution-word-light').appendChild(bsp);
                 }
                 document.getElementById('solution-word-light').style.display = 'none';
+                if (typeof sprachUIAktualisieren === 'function') sprachUIAktualisieren();
                 
                 // Zähler auch aktualisieren
                 let vokabelCountFormatted = vokabelCount.toString().padStart(1, '0');
@@ -52521,6 +52775,8 @@
             const owlBtn = document.querySelector(".owl-button");
             if (owlBtn) owlBtn.onclick = saveCurrentVokabelAsSchwierig;
 
+            sprachPilleEinrichten();
+
             // ab jetzt zählt die Lernstatistik (Karten des App-Starts nicht)
             setTimeout(() => { statBereit = true; }, 1500);
 
@@ -52678,44 +52934,6 @@
         }
 
         // NEUE FUNKTION: Schaltet zwischen der "Schwierige Vokabel Liste" und "Wortschatz Hendrik Liste" um.
-        async function toggleHendrikSchwierigLists() {
-            // 1. Sprache auf Spanisch setzen und UI aktualisieren, um sicherzustellen, dass alle Listen geladen sind.
-            document.getElementById('sprache').value = 'Spanisch';
-            await updateVokabellisten();
-            await updateLernrichtung();
-            updateMainImage();
-            updateButtonColor();
-
-            const listeAuswahl = document.getElementById('listeAuswahl');
-
-            // 2. Entscheiden, welche Liste als Nächstes geladen wird.
-            if (!isSchwierigListActive) {
-                // Zustand ist NICHT "Schwierig" -> zu "Schwierig" wechseln
-                const schwierigeOption = Array.from(listeAuswahl.options).find(o => o.value === 'Schwierige Vokabel');
-
-                if (schwierigeOption) {
-                    listeAuswahl.value = schwierigeOption.value;
-                    await loadNewVokabel();
-                    showSubtleToast("⚡ Schwierige Spanisch-Vokabeln geladen");
-                    isSchwierigListActive = true; // Zustand für den nächsten Klick umkehren
-                } else {
-                    alert("Keine 'Schwierigen Vokabeln' für Spanisch vorhanden.");
-                }
-            } else {
-                // Zustand ist "Schwierig" -> zu "Hendrik" wechseln
-                const hendrikOption = Array.from(listeAuswahl.options).find(opt => opt.text.startsWith('Wortschatz Hendrik'));
-
-                if (hendrikOption) {
-                    listeAuswahl.value = hendrikOption.value;
-                    await loadNewVokabel();
-                    showSubtleToast("📋 Wortschatz Hendrik geladen");
-                    isSchwierigListActive = false; // Zustand für den nächsten Klick umkehren
-                } else {
-                    alert("Die Liste 'Wortschatz Hendrik' wurde nicht gefunden.");
-                }
-            }
-        }
-
         function showSubtleToast(message) {
             // Erstelle Toast Element
             const toast = document.createElement('div');
@@ -53667,6 +53885,9 @@
         #vokabelpool-body .vp-seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;padding:3px;background:#1f1f1f;border-radius:8px;margin-bottom:2px}
         #vokabelpool-body .vp-seg button{height:32px;border:none;background:transparent;color:#c8c8c8;font-size:.85em;width:100%}
         #vokabelpool-body .vp-seg .vp-seg-on{background:#424242;color:#fff;font-weight:bold}
+        #vokabelpool-body .vp-seg6{grid-template-columns:repeat(3,minmax(0,1.25fr)) repeat(3,minmax(0,1fr))}
+        #vokabelpool-body .vp-seg6 button{font-size:.78em;padding:0}
+        #vokabelpool-body .vp-seg6 .vp-seg-trenn{margin-left:6px;width:calc(100% - 6px);box-shadow:-4px 0 0 -2px #555}
         #vokabelpool-body .vp-periode{display:flex;align-items:center;justify-content:space-between;font-weight:bold;font-size:.9em;margin-bottom:6px}
         #vokabelpool-body .vp-pfeil{width:44px;height:30px;background:none;border:none;color:#c8c8c8;font-size:1.4em;line-height:1}
         #vokabelpool-body .vp-pfeil:disabled{opacity:.25}
@@ -53701,6 +53922,26 @@
         .beispiel-light{font-size:.8em;color:#bdbdbd;font-style:italic;margin-top:6px}
         /* 📚 oben rechts in der Ecke */
         #vocab-container-light #vokabelpool-btn-light{position:absolute;top:10px;right:10px;width:38px;height:38px;padding:0;display:flex;align-items:center;justify-content:center}
+        /* Sprach-Pille und Listen-Chip */
+        #vocab-container-light{border-top:3px solid #1e6fb8}
+        #vocab-container-light #sprach-btn-light{position:absolute;top:10px;right:56px;height:38px;min-width:58px;padding:0 10px;border-radius:19px;border:2px solid #1e6fb8;background:#1f1f1f;color:#fff;font-weight:bold;font-size:14px;display:flex;align-items:center;justify-content:center;gap:6px;touch-action:none;user-select:none;-webkit-user-select:none}
+        .sprach-punkt{width:9px;height:9px;border-radius:50%;display:inline-block;flex-shrink:0}
+        #liste-chip-light{display:inline-block;max-width:calc(100% - 130px);font-size:12px;color:#c8c8c8;background:#1f1f1f;border-radius:10px;padding:3px 9px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;vertical-align:top}
+        #schnellwahl{display:none;position:fixed;inset:0;background:rgba(0,0,0,.62);z-index:4500;align-items:flex-end;justify-content:center;font-family:'Roboto',sans-serif}
+        #schnellwahl-inhalt{width:100%;max-width:480px;max-height:88vh;overflow-y:auto;box-sizing:border-box;padding:10px 16px 20px;background:#2b2b2b;color:#f5f5f5;border-top:1px solid #444;border-radius:16px 16px 0 0;display:flex;flex-direction:column;gap:8px}
+        #schnellwahl .sw-griff{width:40px;height:4px;border-radius:2px;background:#5a5a5a;align-self:center}
+        #schnellwahl .sw-kopf{display:flex;justify-content:space-between;align-items:center}
+        #schnellwahl h3{margin:0;font-size:1.15em}
+        #schnellwahl .sw-x{width:40px;height:40px;background:none;border:none;color:#a0a0a0;font-size:1.1em;margin:0;padding:0}
+        #schnellwahl .sw-gruppe{display:flex;align-items:center;gap:8px;font-size:.82em;color:#c8c8c8;font-weight:bold;margin-top:6px}
+        #schnellwahl .sw-zeile{width:100%;min-height:46px;display:flex;align-items:center;gap:10px;padding:0 12px;margin:0;border-radius:8px;font-size:.95em;color:#fff;background:transparent;border:1px solid #444;text-align:left}
+        #schnellwahl .sw-zeile.sw-on{background:#1f1f1f;border-width:2px}
+        #schnellwahl .sw-name{flex:1}
+        #schnellwahl .sw-zahl{font-size:.78em;color:#b0b0b0}
+        #schnellwahl .sw-haken{width:22px;height:22px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.8em}
+        #schnellwahl .sw-chips{display:flex;flex-wrap:wrap;gap:6px}
+        #schnellwahl .sw-chip{width:auto;display:inline-flex;align-items:center;min-height:36px;padding:0 12px;margin:0;border-radius:18px;font-size:.82em;color:#fff;background:#1f1f1f;border:1px solid #555}
+        #schnellwahl .sw-hinweis{margin:6px 0 0;font-size:.8em;color:#b0b0b0}
         /* alle Buttons der unteren Leiste quadratisch und gleich groß */
         #vocab-container-light .buttons-min button{width:38px;height:38px;padding:0;display:flex;align-items:center;justify-content:center;flex-shrink:0}
         #vocab-container-light .buttons-min .nav-btn,
@@ -53872,20 +54113,27 @@
     </div>
     <input type="file" id="vokabelpool-file" accept=".json,application/json" style="display:none" onchange="poolImportDatei(this)">
 
+    <!-- Schnellwahl Sprache/Liste -->
+    <div id="schnellwahl" onclick="if(event.target===this) schnellwahlSchliessen()">
+        <div id="schnellwahl-inhalt"></div>
+    </div>
+
     <!-- Light-Mode Overlay Popup -->
     <div id="lightModeOverlay">
         
         <div id="vocab-container-light">
+            <button id="sprach-btn-light" title="Tippen: Sprache wechseln · Lange drücken: Schnellwahl"></button>
             <button id="vokabelpool-btn-light" title="Vokabelpool: 20 neue Vokabeln pro Woche" onclick="openVokabelpool()">📚</button>
             <div>
-                <p id="prompt-word-light" style="padding-right: 50px;"></p>
+                <span id="liste-chip-light"></span>
+                <p id="prompt-word-light" style="padding-right: 110px;"></p>
                 <p id="solution-word-light"></p>
             </div>
             <div class="buttons-min">
                 <button id="random-mode-btn-light" class="mode-btn">🎲</button>
                 <button id="list-mode-btn-light" class="mode-btn active">📋</button>
                 <button id="button-eule-light" style="display: none;" onclick="saveCurrentVokabelAsSchwierig()">🦉</button>
-                <button id="schwierig-spanisch-btn-light" title="Lange drücken zum Umschalten: Schwierige Vokabeln / Wortschatz Hendrik">⚡</button>
+                <button id="schwierig-spanisch-btn-light" title="Lange drücken: Liste ↔ schwierige Vokabeln der aktuellen Sprache">⚡</button>
                 <span id="vocab-counter-light"></span>
                 <div style="flex-grow: 1;"></div>
                 <button id="prev-btn-light" class="nav-btn">&lt;</button>
