@@ -50779,8 +50779,7 @@
         // =====================================================================
         const POOL_COLL = 'vokabelpool';
         const POOL_META_REF = () => firestoreDB.collection('vokabelpoolMeta').doc('status');
-        const POOL_ZIEL = 20;                              // Vokabeln pro Runde
-        const POOL_SPERRE_MS = 7 * 24 * 60 * 60 * 1000;    // 7 Tage nach letzter Runde
+        // keine Wochengrenze mehr: übernehmen, so viele man möchte
         const POOL_SPRACHE = 'Spanisch';
         const POOL_LISTE = 'Wortschatz Hendrik';
 
@@ -50788,6 +50787,7 @@
         let poolQueue = [];          // offene Pool-Vokabeln, nach Rang sortiert
         let poolStats = { pool: 0, aktiv: 0, bekannt: 0, eigene: 0 };
         let poolMeta = { rundeAnzahl: 0, letzteUebernahme: null };
+        let poolSitzung = 0;         // in diesem Durchgang übernommen (keine Wochengrenze mehr)
         let poolLetzteAktion = null; // für "Rückgängig"
         let poolBusy = false;
 
@@ -50954,6 +50954,7 @@
         }
 
         async function openVokabelpool() {
+            if (poolModal().style.display !== 'flex') poolSitzung = 0;
             poolModal().style.display = 'flex';
             const user = poolAuth.currentUser;
             if (!user) { poolRenderLogin(); return; }
@@ -50993,26 +50994,12 @@
             };
         }
 
-        function poolNaechsteFreigabe() {
-            if (!poolMeta.letzteUebernahme) return null;
-            const frei = new Date(poolMeta.letzteUebernahme.getTime() + POOL_SPERRE_MS);
-            return frei > new Date() ? frei : null;
-        }
 
         function poolEntscheideAnsicht() {
             const total = poolStats.pool + poolStats.aktiv + poolStats.bekannt;
             if (total === 0) {
                 poolBody().innerHTML = `<h3>📚 Vokabelpool</h3>
                     <p class="vp-info">Der Pool ist noch leer. Tippe einmalig auf „Pool importieren“.</p>` + poolFooterHtml();
-                return;
-            }
-            const frei = poolNaechsteFreigabe();
-            if (poolMeta.rundeAnzahl === 0 && frei) {
-                const datum = frei.toLocaleDateString('de-DE', { weekday: 'long', day: '2-digit', month: '2-digit' });
-                const zeit = frei.toLocaleTimeString('de-DE', { hour: '2-digit', minute: '2-digit' });
-                poolBody().innerHTML = `<h3>📚 Vokabelpool</h3>
-                    <p class="vp-info">✅ Diese Woche sind deine ${POOL_ZIEL} neuen Vokabeln schon übernommen.<br>
-                    Nächster Pool ab <b>${datum}, ${zeit} Uhr</b>.</p>` + poolStatsHtml() + poolFooterHtml();
                 return;
             }
             if (poolQueue.length === 0) {
@@ -51025,10 +51012,8 @@
         function poolRenderKarte() {
             const v = poolQueue[0];
             if (!v) { poolEntscheideAnsicht(); return; }
-            const fortschritt = Math.round(poolMeta.rundeAnzahl / POOL_ZIEL * 100);
             poolBody().innerHTML = `
-                <h3>📚 Vokabelpool <span class="vp-count">${poolMeta.rundeAnzahl} / ${POOL_ZIEL} übernommen</span></h3>
-                <div class="vp-progress"><div style="width:${fortschritt}%"></div></div>
+                <h3>📚 Vokabelpool <span class="vp-count">${poolSitzung ? poolSitzung + ' neu übernommen' : 'so viele du willst'}</span></h3>
                 <div class="vp-card">
                     <div class="vp-es">${poolEsc(v.fremdsprache)}</div>
                     <div class="vp-de">${poolEsc(v.deutsch)}</div>
@@ -51041,7 +51026,7 @@
                 </div>
                 <div class="vp-sub">
                     <button class="vp-btn-link" ${poolLetzteAktion ? '' : 'disabled'} onclick="poolRueckgaengig()">↶ Rückgängig</button>
-                    <button class="vp-btn-link" onclick="closeVokabelpool()">Später weitermachen</button>
+                    <button class="vp-btn-link" onclick="closeVokabelpool()">Fertig</button>
                 </div>` + poolStatsHtml() + poolFooterHtml();
         }
 
@@ -51062,18 +51047,7 @@
 
                 if (status === 'aktiv') {
                     poolInHendrikListe(v);
-                    poolMeta.rundeAnzahl++;
-                    if (poolMeta.rundeAnzahl >= POOL_ZIEL) {
-                        await POOL_META_REF().set({ rundeAnzahl: 0, letzteUebernahme: firebase.firestore.FieldValue.serverTimestamp() }, { merge: true });
-                        poolMeta = { rundeAnzahl: 0, letzteUebernahme: new Date() };
-                        poolLetzteAktion = null;
-                        poolBody().innerHTML = `<h3>📚 Vokabelpool</h3>
-                            <p class="vp-info">🎉 Geschafft! ${POOL_ZIEL} neue Vokabeln sind jetzt in „${POOL_LISTE}“.<br>
-                            Der nächste Pool ist in 7 Tagen verfügbar.</p>` + poolStatsHtml() + poolFooterHtml();
-                        showSubtleToast(`📚 ${POOL_ZIEL} neue Vokabeln übernommen`);
-                        return;
-                    }
-                    await POOL_META_REF().set({ rundeAnzahl: poolMeta.rundeAnzahl }, { merge: true });
+                    poolSitzung++;
                 }
                 poolRenderKarte();
             } catch (e) {
@@ -51106,8 +51080,7 @@
                             poolCacheSchreiben();
                         }
                     }
-                    poolMeta.rundeAnzahl = Math.max(0, poolMeta.rundeAnzahl - 1);
-                    await POOL_META_REF().set({ rundeAnzahl: poolMeta.rundeAnzahl }, { merge: true });
+                    poolSitzung = Math.max(0, poolSitzung - 1);
                 }
                 poolLetzteAktion = null;
                 poolRenderKarte();
