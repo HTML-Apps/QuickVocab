@@ -50569,6 +50569,18 @@
         let historyIndex = -1;
 
         let vokabelCount = 0;           // Initialer Vokabelzähler
+        // Zähler gilt pro Tag: bei Beginn eines neuen Tages automatisch wieder 0
+        function zaehlerHeute(d) { d = d ? new Date(d) : new Date(); return d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate(); }
+        let vokabelCountTag = zaehlerHeute();
+        function zaehlerTagPruefen() {
+            const heute = zaehlerHeute();
+            if (vokabelCountTag !== heute) {
+                vokabelCountTag = heute;
+                vokabelCount = 0;
+                if (typeof updateDisplay === 'function') updateDisplay();
+            }
+        }
+        document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') zaehlerTagPruefen(); });
         let seconds = 0;                // Zeit in Sekunden
         let timerInterval = null;       // Timer-Intervall
         let timerStarted = false;       // Flag, ob der Timer gestartet ist  
@@ -50641,6 +50653,7 @@
                     lightModeOpen:   document.getElementById("lightModeOverlay")?.style.display === "flex",
                     currentVokabel:  { deutsch: currentVokabel.deutsch, fremdsprache: currentVokabel.fremdsprache },
                     vokabelCount:    vokabelCount,
+                    vokabelCountTag: vokabelCountTag,
                     timestamp:       Date.now()
                 };
                 localStorage.setItem("vokabeltrainer-state", JSON.stringify(state));
@@ -50704,7 +50717,9 @@
 
                 // Vokabelzähler wiederherstellen
                 if (state.vokabelCount != null) {
-                    vokabelCount = state.vokabelCount;
+                    const tag = state.vokabelCountTag || (state.timestamp ? zaehlerHeute(state.timestamp) : null);
+                    vokabelCount = tag === zaehlerHeute() ? state.vokabelCount : 0;
+                    vokabelCountTag = zaehlerHeute();
                 }
 
                 // Flag zurücksetzen
@@ -52111,6 +52126,7 @@
         }
         
         function incrementVokabelCount() {
+            zaehlerTagPruefen();
             vokabelCount++;
             updateDisplay();
         }
@@ -52528,6 +52544,7 @@
             }
 
             // Zähler erhöhen und aktualisieren
+            zaehlerTagPruefen();
             vokabelCount++;
             totalQuestions++;
 
@@ -52584,6 +52601,7 @@
             loadNewVokabel();
 
             // Zähler erhöhen und aktualisieren
+            zaehlerTagPruefen();
             vokabelCount++;
             totalQuestions++;
 
